@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceMode": "real",
   "timeZone": "Asia/Tokyo",
-  "generatedAt": "2026-11-28T13:32:32+09:00",
-  "windowStart": "2026-11-28T00:00:00+09:00",
-  "windowEnd": "2026-12-05T00:00:00+09:00",
+  "generatedAt": "2026-11-30T07:00:50+09:00",
+  "windowStart": "2026-11-30T00:00:00+09:00",
+  "windowEnd": "2026-12-07T00:00:00+09:00",
   "updateStatus": "ok",
   "notice": "対象局の全番組を網羅するものではありません。",
   "genres": [
@@ -213,7 +213,7 @@
       "station": "NHK総合",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -221,7 +221,7 @@
       "station": "NHK Eテレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -229,7 +229,7 @@
       "station": "フジテレビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -237,7 +237,7 @@
       "station": "日本テレビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -245,7 +245,7 @@
       "station": "TBS",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -253,7 +253,7 @@
       "station": "テレビ朝日",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -261,7 +261,7 @@
       "station": "テレビ東京",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -269,7 +269,7 @@
       "station": "チバテレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -277,7 +277,7 @@
       "station": "BSテレ東",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -285,7 +285,7 @@
       "station": "BS-TBS",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -293,7 +293,7 @@
       "station": "BSフジ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -301,7 +301,7 @@
       "station": "BS朝日",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -309,7 +309,7 @@
       "station": "TOKYO MX",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -317,7 +317,7 @@
       "station": "BS日テレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -325,7 +325,7 @@
       "station": "BS11イレブン",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -333,7 +333,7 @@
       "station": "BS12トゥエルビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -341,7 +341,7 @@
       "station": "TOKYO MX2",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-11-28T13:32:32+09:00",
+      "animeCheckedAt": "2026-11-30T07:00:50+09:00",
       "complete": false
     },
     {
@@ -435,2814 +435,9 @@
   ],
   "programs": [
     {
-      "id": "muse-20261126-20261128-1350-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-スポヂカラ！なでしこたちが咲きほこる町にヴィアマテラス宮崎と新富町",
-      "title": "スポヂカラ！なでしこたちが咲きほこる町にヴィアマテラス宮崎と新富町",
-      "stationId": "nhk_bs",
-      "start": "2026-11-28T13:50:00+09:00",
-      "end": "2026-11-28T14:00:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1350-nhk_g",
-      "seriesId": "muse-series-nhk_g-2026NHK杯フィギュア ペア フリー",
-      "title": "2026NHK杯フィギュア ペア フリー",
-      "stationId": "nhk_g",
-      "start": "2026-11-28T13:50:00+09:00",
-      "end": "2026-11-28T15:40:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "chatgpt-nhkbs-20261128-1400-j1-shimizu-urawa",
-      "seriesId": "chatgpt-series-nhkbs-jleague-j1",
-      "title": "Ｊリーグ J1第17節 清水エスパルス対浦和レッズ",
-      "stationId": "nhk_bs",
-      "start": "2026-11-28T14:00:00+09:00",
-      "end": "2026-11-28T16:00:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-24T06:59:13+09:00",
-      "updatedAt": "2026-11-24T06:59:13+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1400-tbs",
-      "seriesId": "muse-series-tbs-カシオワールドオープンゴルフトーナメント2026 第3日",
-      "title": "カシオワールドオープンゴルフトーナメント2026 第3日",
-      "stationId": "tbs",
-      "start": "2026-11-28T14:00:00+09:00",
-      "end": "2026-11-28T15:24:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1500-ntv",
-      "seriesId": "muse-series-ntv-JLPGAツアーチャンピオンシップリコーカップ2026 第3日",
-      "title": "JLPGAツアーチャンピオンシップリコーカップ2026 第3日",
-      "stationId": "ntv",
-      "start": "2026-11-28T15:00:00+09:00",
-      "end": "2026-11-28T15:55:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1540-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-2026NHK杯フィギュア アイスダンス フリーダンス ハイライト",
-      "title": "2026NHK杯フィギュア アイスダンス フリーダンス ハイライト",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-11-28T15:40:00+09:00",
-      "end": "2026-11-28T16:30:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1540-nhk_g",
-      "seriesId": "muse-series-nhk_g-2026NHK杯フィギュア アイスダンス ハイライト",
-      "title": "2026NHK杯フィギュア アイスダンス ハイライト",
-      "stationId": "nhk_g",
-      "start": "2026-11-28T15:40:00+09:00",
-      "end": "2026-11-28T16:30:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "syobocal-722385",
-      "seriesId": "syobocal-title-8074",
-      "title": "しろたん",
-      "stationId": "tvasahi",
-      "start": "2026-11-28T16:29:00+09:00",
-      "end": "2026-11-28T16:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1630-bs10",
-      "seriesId": "muse-series-bs10-Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"（3ホール目）",
-      "title": "Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"（3ホール目）",
-      "stationId": "bs10",
-      "start": "2026-11-28T16:30:00+09:00",
-      "end": "2026-11-28T17:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1630-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-2026NHK杯フィギュア 女子シングル フリー",
-      "title": "2026NHK杯フィギュア 女子シングル フリー",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-11-28T16:30:00+09:00",
-      "end": "2026-11-28T18:45:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1630-nhk_g",
-      "seriesId": "muse-series-nhk_g-2026NHK杯フィギュア 女子シングル フリー",
-      "title": "2026NHK杯フィギュア 女子シングル フリー",
-      "stationId": "nhk_g",
-      "start": "2026-11-28T16:30:00+09:00",
-      "end": "2026-11-28T18:45:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1630-tvasahi",
-      "seriesId": "muse-series-tvasahi-クレヨンしんちゃん 第1363話",
-      "title": "クレヨンしんちゃん「小さいマサオくんだゾ」",
-      "stationId": "tvasahi",
-      "start": "2026-11-28T16:30:00+09:00",
-      "end": "2026-11-28T17:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1700-bsntv",
-      "seriesId": "muse-series-bsntv-夢釣行「土佐清水の荒磯から狙うヒラスズキ〜サラシに潜む難敵を誘い出す〜」",
-      "title": "夢釣行「土佐清水の荒磯から狙うヒラスズキ〜サラシに潜む難敵を誘い出す〜」",
-      "stationId": "bsntv",
-      "start": "2026-11-28T17:00:00+09:00",
-      "end": "2026-11-28T17:30:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1700-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-GG.LEAGUE2026 presented by TETRIX #8",
-      "title": "GG.LEAGUE2026 presented by TETRIX #8",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-28T17:00:00+09:00",
-      "end": "2026-11-28T17:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1700-teletama",
-      "seriesId": "muse-series-teletama-てつやとエンジョイゴルフ シーズン2",
-      "title": "てつやとエンジョイゴルフ シーズン2",
-      "stationId": "teletama",
-      "start": "2026-11-28T17:00:00+09:00",
-      "end": "2026-11-28T17:15:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1700-tvasahi",
-      "seriesId": "muse-series-tvasahi-ドラえもん（2005） 第943話",
-      "title": "ドラえもん「のび太のシール増殖計画」「トランポリンゲン」",
-      "stationId": "tvasahi",
-      "start": "2026-11-28T17:00:00+09:00",
-      "end": "2026-11-28T17:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1725-nhk_e",
-      "seriesId": "muse-series-nhk_e-アニメ きかんしゃトーマス「せんろをはしるスキフ」ほか",
-      "title": "アニメ きかんしゃトーマス「せんろをはしるスキフ」ほか",
-      "stationId": "nhk_e",
-      "start": "2026-11-28T17:25:00+09:00",
-      "end": "2026-11-28T17:45:00+09:00",
-      "genreIds": [
-        "anime",
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1730-bs10",
-      "seriesId": "muse-series-bs10-Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"第4ホール",
-      "title": "Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"第4ホール",
-      "stationId": "bs10",
-      "start": "2026-11-28T17:30:00+09:00",
-      "end": "2026-11-28T18:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1730-bsntv",
-      "seriesId": "muse-series-bsntv-ゴルフの翼 NEXT AGE『1日福嶋浩子塾』ガチンコ対決〜贈る言葉",
-      "title": "ゴルフの翼 NEXT AGE『1日福嶋浩子塾』ガチンコ対決〜贈る言葉",
-      "stationId": "bsntv",
-      "start": "2026-11-28T17:30:00+09:00",
-      "end": "2026-11-28T18:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-722457",
-      "seriesId": "syobocal-title-8076",
-      "title": "朱色の仮面",
-      "stationId": "ntv",
-      "start": "2026-11-28T17:30:00+09:00",
-      "end": "2026-11-28T18:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1730-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-THEフィッシング",
-      "title": "THEフィッシング ロッド1本でわがままに釣る 佐渡島ランガン旅",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T17:30:00+09:00",
-      "end": "2026-11-28T18:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "syobocal-719406",
-      "seriesId": "syobocal-title-518",
-      "title": "名探偵コナン",
-      "stationId": "ntv",
-      "start": "2026-11-28T18:00:00+09:00",
-      "end": "2026-11-28T18:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-719888",
-      "seriesId": "syobocal-title-8048",
-      "title": "マロニエ王国の七人の騎士",
-      "stationId": "nhk_e",
-      "start": "2026-11-28T18:25:00+09:00",
-      "end": "2026-11-28T18:50:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1830-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-土曜は寅さん！『男はつらいよ 旅と女と寅次郎』",
-      "title": "土曜は寅さん！『男はつらいよ 旅と女と寅次郎』",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-28T18:30:00+09:00",
-      "end": "2026-11-28T20:54:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1830-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-出川哲朗の充電させてもらえませんか？SP",
-      "title": "出川哲朗の充電させてもらえませんか？SP",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T18:30:00+09:00",
-      "end": "2026-11-28T20:55:00+09:00",
-      "genreIds": [
-        "onsen",
-        "travel"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1854-bsntv",
-      "seriesId": "muse-series-bsntv-吉川鉄道研究部（東京モノレール）",
-      "title": "吉川鉄道研究部（東京モノレール）",
-      "stationId": "bsntv",
-      "start": "2026-11-28T18:54:00+09:00",
-      "end": "2026-11-28T19:00:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1900-bs12",
-      "seriesId": "muse-series-bs12-土曜洋画劇場『ダーティハリー4』",
-      "title": "土曜洋画劇場『ダーティハリー4』",
-      "stationId": "bs12",
-      "start": "2026-11-28T19:00:00+09:00",
-      "end": "2026-11-28T21:15:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1900-bsntv",
-      "seriesId": "muse-series-bsntv-映画「メカニック：ワールドミッション」",
-      "title": "映画「メカニック：ワールドミッション」",
-      "stationId": "bsntv",
-      "start": "2026-11-28T19:00:00+09:00",
-      "end": "2026-11-28T20:54:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1900-chiba",
-      "seriesId": "muse-series-chiba-千葉県ボーイズリーグダイジェスト2026・秋",
-      "title": "千葉県ボーイズリーグダイジェスト2026・秋",
-      "stationId": "chiba",
-      "start": "2026-11-28T19:00:00+09:00",
-      "end": "2026-11-28T19:55:00+09:00",
-      "genreIds": [
-        "baseball"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-1900-ntv",
-      "seriesId": "muse-series-ntv-ベストアーティスト2026（東京ディズニーシーでのディズニー名曲ステージあり）",
-      "title": "ベストアーティスト2026（東京ディズニーシーでのディズニー名曲ステージあり）",
-      "stationId": "ntv",
-      "start": "2026-11-28T19:00:00+09:00",
-      "end": "2026-11-28T22:54:00+09:00",
-      "genreIds": [
-        "disney"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1930-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-2026NHK杯フィギュア 男子シングル フリー",
-      "title": "2026NHK杯フィギュア 男子シングル フリー",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-11-28T19:30:00+09:00",
-      "end": "2026-11-28T21:45:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-1930-nhk_g",
-      "seriesId": "muse-series-nhk_g-2026NHK杯フィギュア 男子シングル フリー",
-      "title": "2026NHK杯フィギュア 男子シングル フリー",
-      "stationId": "nhk_g",
-      "start": "2026-11-28T19:30:00+09:00",
-      "end": "2026-11-28T21:45:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2000-bs11",
-      "seriesId": "muse-series-bs11-ディスカバリー傑作選 名車再生！「ポルシェ911」",
-      "title": "ディスカバリー傑作選 名車再生！「ポルシェ911」",
-      "stationId": "bs11",
-      "start": "2026-11-28T20:00:00+09:00",
-      "end": "2026-11-28T20:55:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2000-nhk_e",
-      "seriesId": "muse-series-nhk_e-沼にハマってきいてみた選▼日向坂46金村＆上村が宮崎に！▼ドリフト＆古墳",
-      "title": "沼にハマってきいてみた選▼日向坂46金村＆上村が宮崎に！▼ドリフト＆古墳",
-      "stationId": "nhk_e",
-      "start": "2026-11-28T20:00:00+09:00",
-      "end": "2026-11-28T20:30:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2100-bsntv",
-      "seriesId": "muse-series-bsntv-おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
-      "title": "おぎやはぎの愛車遍歴▽富士モータースポーツミュージアムに潜入！",
-      "stationId": "bsntv",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T21:54:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2100-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-向井長田のくるま温泉ちゃんねる #87",
-      "title": "向井長田のくるま温泉ちゃんねる #87",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T21:30:00+09:00",
-      "genreIds": [
-        "onsen",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2100-fuji",
-      "seriesId": "muse-series-fuji-土曜プレミアム「東京リベンジャーズ」",
-      "title": "土曜プレミアム「東京リベンジャーズ」",
-      "stationId": "fuji",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T23:30:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "chatgpt-nhkbs-20261128-2100-temariuta",
-      "seriesId": "chatgpt-nhkbs-akuma-no-temariuta-2026",
-      "title": "悪魔の手毬唄 前編",
-      "stationId": "nhk_bs",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T22:29:00+09:00",
-      "genreIds": [
-        "ufo"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T09:42:05.198Z",
-      "updatedAt": "2026-11-26T09:42:05.198Z"
-    },
-    {
-      "id": "muse-20261126-20261128-2100-tvk",
-      "seriesId": "muse-series-tvk-クルマでいこう！▽比べて納得！今こそハイブリッド",
-      "title": "クルマでいこう！▽比べて納得！今こそハイブリッド",
-      "stationId": "tvk",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T21:30:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2100-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-出没！アド街ック天国",
-      "title": "出没！アド街ック天国",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T21:00:00+09:00",
-      "end": "2026-11-28T21:54:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2130-bs10",
-      "seriesId": "muse-series-bs10-Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"（3ホール目）",
-      "title": "Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"（3ホール目）",
-      "stationId": "bs10",
-      "start": "2026-11-28T21:30:00+09:00",
-      "end": "2026-11-28T22:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717635",
-      "seriesId": "syobocal-title-8014",
-      "title": "転生した大聖女は、聖女であることをひた隠す",
-      "stationId": "bs11",
-      "start": "2026-11-28T22:00:00+09:00",
-      "end": "2026-11-28T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2200-bstvtokyo",
-      "seriesId": "chatgpt-series-kasuga-jibasen",
-      "title": "オードリー春日の知らない街で自腹せんべろ「横浜・京急鶴見駅」",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-28T22:00:00+09:00",
-      "end": "2026-11-28T22:30:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T06:59:52+09:00",
-      "updatedAt": "2026-11-23T06:59:52+09:00"
-    },
-    {
-      "id": "syobocal-717647",
-      "seriesId": "syobocal-title-8014",
-      "title": "転生した大聖女は、聖女であることをひた隠す",
-      "stationId": "mx",
-      "start": "2026-11-28T22:00:00+09:00",
-      "end": "2026-11-28T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2200-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-新美の巨人たち「特急ラピート」",
-      "title": "新美の巨人たち「特急ラピート」",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T22:00:00+09:00",
-      "end": "2026-11-28T22:30:00+09:00",
-      "genreIds": [
-        "architecture",
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2230-bs10",
-      "seriesId": "muse-series-bs10-Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"第4ホール",
-      "title": "Go!Go!ゴルフ女子▼ティアラ争奪戦\"スーパージュニアSP\"第4ホール",
-      "stationId": "bs10",
-      "start": "2026-11-28T22:30:00+09:00",
-      "end": "2026-11-28T23:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2230-bs11",
-      "seriesId": "muse-series-bs11-グロウアップショウ 〜ひまわりのサーカス団〜 #9",
-      "title": "グロウアップショウ 〜ひまわりのサーカス団〜 #9",
-      "stationId": "bs11",
-      "start": "2026-11-28T22:30:00+09:00",
-      "end": "2026-11-28T23:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717753",
-      "seriesId": "syobocal-title-8021",
-      "title": "野生のラスボスが現れた！(第2期)",
-      "stationId": "mx",
-      "start": "2026-11-28T22:30:00+09:00",
-      "end": "2026-11-28T23:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2254-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-わたしのヒュッゲ",
-      "title": "わたしのヒュッゲ「妖怪画家・柳生忠平（後編）」",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-28T22:54:00+09:00",
-      "end": "2026-11-28T23:00:00+09:00",
-      "genreIds": [
-        "ufo"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2300-bs10",
-      "seriesId": "muse-series-bs10-全力応援！シント＝トロイデン",
-      "title": "全力応援！シント＝トロイデン",
-      "stationId": "bs10",
-      "start": "2026-11-28T23:00:00+09:00",
-      "end": "2026-11-28T23:30:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T08:54:24+09:00",
-      "updatedAt": "2026-11-23T08:54:24+09:00"
-    },
-    {
-      "id": "syobocal-718768",
-      "seriesId": "syobocal-title-8025",
-      "title": "薬屋のひとりごと(第3期)",
-      "stationId": "bsntv",
-      "start": "2026-11-28T23:00:00+09:00",
-      "end": "2026-11-28T23:28:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2300-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-大徳寺〜名宝が物語る禅の神髄〜",
-      "title": "大徳寺〜名宝が物語る禅の神髄〜",
-      "stationId": "nhk_bs",
-      "start": "2026-11-28T23:00:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-720260",
-      "seriesId": "syobocal-title-8026",
-      "title": "ブラッククローバー 2nd Season",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T23:00:00+09:00",
-      "end": "2026-11-28T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-720675",
-      "seriesId": "syobocal-title-7626",
-      "title": "元祖！バンドリちゃん",
-      "stationId": "bsntv",
-      "start": "2026-11-28T23:28:00+09:00",
-      "end": "2026-11-28T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-717589",
-      "seriesId": "syobocal-title-8020",
-      "title": "バーテックスフォース",
-      "stationId": "bs11",
-      "start": "2026-11-28T23:30:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261128-2330-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-新美の巨人たち▼古民家が国宝に！築700年の箱木家住宅×高橋光臣",
-      "title": "新美の巨人たち▼古民家が国宝に！築700年の箱木家住宅×高橋光臣",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-28T23:30:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717566",
-      "seriesId": "syobocal-title-8020",
-      "title": "バーテックスフォース",
-      "stationId": "mx",
-      "start": "2026-11-28T23:30:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718268",
-      "seriesId": "syobocal-title-8028",
-      "title": "#ゾンビさがしてます",
-      "stationId": "tvasahi",
-      "start": "2026-11-28T23:30:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261123-20261128-2330-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-サタデーナイトJ",
-      "title": "サタデーナイトＪ 近藤千尋初の国立J観戦リポ完結編！▼柏×広島を李忠成が解説！",
-      "stationId": "tvtokyo",
-      "start": "2026-11-28T23:30:00+09:00",
-      "end": "2026-11-29T00:00:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "syobocal-719900",
-      "seriesId": "syobocal-title-8049",
-      "title": "恐怖コレクター",
-      "stationId": "nhk_g",
-      "start": "2026-11-28T23:45:00+09:00",
-      "end": "2026-11-29T00:10:00+09:00",
-      "genreIds": [
-        "anime",
-        "ufo"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-716858",
-      "seriesId": "syobocal-title-8006",
-      "title": "マジカル★エクスプローラー",
-      "stationId": "bs11",
-      "start": "2026-11-29T00:00:00+09:00",
-      "end": "2026-11-29T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-716728",
-      "seriesId": "syobocal-title-8006",
-      "title": "マジカル★エクスプローラー",
-      "stationId": "mx",
-      "start": "2026-11-29T00:00:00+09:00",
-      "end": "2026-11-29T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0000-nhk_e",
-      "seriesId": "muse-series-nhk_e-デザイン・ストーリーズ 進化するリノベーション🈞",
-      "title": "デザイン・ストーリーズ 進化するリノベーション🈞",
-      "stationId": "nhk_e",
-      "start": "2026-11-29T00:00:00+09:00",
-      "end": "2026-11-29T00:30:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0000-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-RACING LABO「SUPER GT300もてぎ決戦 序章」",
-      "title": "RACING LABO「SUPER GT300もてぎ決戦 序章」",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T00:00:00+09:00",
-      "end": "2026-11-29T00:25:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "syobocal-716948",
-      "seriesId": "syobocal-title-8005",
-      "title": "生徒会にも穴はある！",
-      "stationId": "bs11",
-      "start": "2026-11-29T00:30:00+09:00",
-      "end": "2026-11-29T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-716716",
-      "seriesId": "syobocal-title-8005",
-      "title": "生徒会にも穴はある！",
-      "stationId": "mx",
-      "start": "2026-11-29T00:30:00+09:00",
-      "end": "2026-11-29T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0058-tbs",
-      "seriesId": "muse-series-tbs-BREAK〜バレーボール 深津英臣×サッカー 柿谷曜一朗〜",
-      "title": "BREAK〜バレーボール 深津英臣×サッカー 柿谷曜一朗〜",
-      "stationId": "tbs",
-      "start": "2026-11-29T00:58:00+09:00",
-      "end": "2026-11-29T01:28:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0100-bs11",
-      "seriesId": "muse-series-bs11-「きみが死ぬまで恋をしたい」セレクション放送 第8話",
-      "title": "「きみが死ぬまで恋をしたい」セレクション放送 第8話",
-      "stationId": "bs11",
-      "start": "2026-11-29T01:00:00+09:00",
-      "end": "2026-11-29T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-718239",
-      "seriesId": "syobocal-title-8028",
-      "title": "#ゾンビさがしてます",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T01:00:00+09:00",
-      "end": "2026-11-29T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0130-bsasahi",
-      "seriesId": "muse-series-bsasahi-とっておき 車窓紀行 mini #3「大分 温泉・絶景・廃線をめぐる 日豊本線＆耶馬渓線の旅」",
-      "title": "とっておき 車窓紀行 mini #3「大分 温泉・絶景・廃線をめぐる 日豊本線＆耶馬渓線の旅」",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T01:30:00+09:00",
-      "end": "2026-11-29T02:00:00+09:00",
-      "genreIds": [
-        "onsen",
-        "railway",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0130-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-Dの旋律〜ダンスと音楽のシンフォニー〜（社交ダンス「Jalousie」）",
-      "title": "Dの旋律〜ダンスと音楽のシンフォニー〜（社交ダンス「Jalousie」）",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-29T01:30:00+09:00",
-      "end": "2026-11-29T01:35:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "syobocal-716486",
-      "seriesId": "syobocal-title-7999",
-      "title": "貸した魔力は【リボ払い】で強制徴収",
-      "stationId": "tvasahi",
-      "start": "2026-11-29T01:30:00+09:00",
-      "end": "2026-11-29T02:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718415",
-      "seriesId": "syobocal-title-8031",
-      "title": "dreamland",
-      "stationId": "tvasahi",
-      "start": "2026-11-29T02:00:00+09:00",
-      "end": "2026-11-29T02:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0230-bsasahi",
-      "seriesId": "muse-series-bsasahi-アニメA・メダリスト score09「西の強豪（後）」",
-      "title": "アニメA・メダリスト score09「西の強豪（後）」",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T02:30:00+09:00",
-      "end": "2026-11-29T03:00:00+09:00",
-      "genreIds": [
-        "anime",
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0500-teletama",
-      "seriesId": "muse-series-teletama-真・ゴルフの王様",
-      "title": "真・ゴルフの王様",
-      "stationId": "teletama",
-      "start": "2026-11-29T05:00:00+09:00",
-      "end": "2026-11-29T05:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0515-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-パラ道 華麗な舞",
-      "title": "パラ道 華麗な舞",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T05:15:00+09:00",
-      "end": "2026-11-29T06:00:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0540-fuji",
-      "seriesId": "muse-series-fuji-スワローズ キッズアカデミー",
-      "title": "スワローズ キッズアカデミー",
-      "stationId": "fuji",
-      "start": "2026-11-29T05:40:00+09:00",
-      "end": "2026-11-29T05:45:00+09:00",
-      "genreIds": [
-        "baseball"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0600-chiba",
-      "seriesId": "muse-series-chiba-田村亮の釣りならまかせろ！「大型サイズのブランドマスを狙え！エリアトラウトならまかせろ！後編」",
-      "title": "田村亮の釣りならまかせろ！「大型サイズのブランドマスを狙え！エリアトラウトならまかせろ！後編」",
-      "stationId": "chiba",
-      "start": "2026-11-29T06:00:00+09:00",
-      "end": "2026-11-29T06:30:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0625-nhk_e",
-      "seriesId": "muse-series-nhk_e-テレビ体操",
-      "title": "テレビ体操",
-      "stationId": "nhk_e",
-      "start": "2026-11-29T06:25:00+09:00",
-      "end": "2026-11-29T06:35:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0630-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-釣りびと万歳「船で\"エギ\"遊び 秋のアオリイカ釣り〜大東駿介 福井・敦賀〜」（再放送）",
-      "title": "釣りびと万歳「船で\"エギ\"遊び 秋のアオリイカ釣り〜大東駿介 福井・敦賀〜」（再放送）",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T06:30:00+09:00",
-      "end": "2026-11-29T07:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0630-ntv",
-      "seriesId": "muse-series-ntv-遠くへ行きたい 第2838回",
-      "title": "遠くへ行きたい #2838「田中要次の新潟」",
-      "stationId": "ntv",
-      "start": "2026-11-29T06:30:00+09:00",
-      "end": "2026-11-29T07:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "syobocal-720578",
-      "seriesId": "syobocal-title-6694",
-      "title": "ポケットモンスター(2023)",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0700-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-向井長田のくるま温泉ちゃんねる #87",
-      "title": "向井長田のくるま温泉ちゃんねる #87",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "onsen",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0700-tbs",
-      "seriesId": "muse-series-tbs-健康カプセル！ゲンキの時間「目の総点検」",
-      "title": "健康カプセル！ゲンキの時間「目の総点検」",
-      "stationId": "tbs",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0700-teletama",
-      "seriesId": "muse-series-teletama-ゴルフ★パラダイス THE GAME CHANGER",
-      "title": "ゴルフ★パラダイス THE GAME CHANGER",
-      "stationId": "teletama",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0700-tvk",
-      "seriesId": "muse-series-tvk-ルアルアチャンネル「広瀬達樹さんとショアジギング」",
-      "title": "ルアルアチャンネル「広瀬達樹さんとショアジギング」",
-      "stationId": "tvk",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0700-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-アニもり！",
-      "title": "アニもり！",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T07:00:00+09:00",
-      "end": "2026-11-29T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0730-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-ゴルフ交遊抄",
-      "title": "ゴルフ交遊抄【前田智徳×川上憲伸】",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-29T07:30:00+09:00",
-      "end": "2026-11-29T08:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0730-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-亜生とナダルがゆる〜く釣りとかやっちゃいます #84（再放送）",
-      "title": "亜生とナダルがゆる〜く釣りとかやっちゃいます #84（再放送）",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-29T07:30:00+09:00",
-      "end": "2026-11-29T08:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0730-tvk",
-      "seriesId": "muse-series-tvk-田村亮の釣りならまかせろ！「多彩な魚種で賑やかな釣行！相模湾でSLJならまかせろ！」",
-      "title": "田村亮の釣りならまかせろ！「多彩な魚種で賑やかな釣行！相模湾でSLJならまかせろ！」",
-      "stationId": "tvk",
-      "start": "2026-11-29T07:30:00+09:00",
-      "end": "2026-11-29T08:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0800-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-ゴルフ侍、見参！（#687推定）",
-      "title": "ゴルフ侍、見参！【真剣勝負！プロvsトップアマチュア】",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T09:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0800-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-田村亮の釣りならまかせろ！ #187「大型サイズのブランドマスを狙え！エリアトラウトならまかせろ！後編」",
-      "title": "田村亮の釣りならまかせろ！ #187「大型サイズのブランドマスを狙え！エリアトラウトならまかせろ！後編」",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T08:30:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0800-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-小泉孝太郎が女子プロと本気（マジ）ゴルフ！〜本日の相棒は…〜 #29",
-      "title": "小泉孝太郎が女子プロと本気（マジ）ゴルフ！〜本日の相棒は…〜 #29",
-      "stationId": "jcom_bs",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T08:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0800-mx",
-      "seriesId": "muse-series-mx-テリー土屋のくるまの話（歴代スープラ大集合！ゲスト片山右京）",
-      "title": "テリー土屋のくるまの話",
-      "stationId": "mx",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T08:30:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0800-nhk_g",
-      "seriesId": "muse-series-nhk_g-小さな旅",
-      "title": "小さな旅",
-      "stationId": "nhk_g",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T08:25:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-721020",
-      "seriesId": "syobocal-title-7442",
-      "title": "コウペンちゃん",
-      "stationId": "tvasahi",
-      "start": "2026-11-29T08:00:00+09:00",
-      "end": "2026-11-29T08:01:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0830-bsasahi",
-      "seriesId": "muse-series-bsasahi-建もの探訪「レトロ×モダン 古民家リノベーション」神奈川県鎌倉市・中塚邸",
-      "title": "建もの探訪「レトロ×モダン 古民家リノベーション」神奈川県鎌倉市・中塚邸",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T08:30:00+09:00",
-      "end": "2026-11-29T09:00:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-724224",
-      "seriesId": "syobocal-title-7731",
-      "title": "名探偵プリキュア！",
-      "stationId": "tvasahi",
-      "start": "2026-11-29T08:30:00+09:00",
-      "end": "2026-11-29T09:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-0900-bstvtokyo",
-      "seriesId": "muse-series-bstvtokyo-孝太郎の爽快ゴルフバトル！",
-      "title": "孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！第3戦】",
-      "stationId": "bstvtokyo",
-      "start": "2026-11-29T09:00:00+09:00",
-      "end": "2026-11-29T09:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "syobocal-722282",
-      "seriesId": "syobocal-title-8064",
-      "title": "僕らが選んだベストアドベンチャー",
-      "stationId": "fuji",
-      "start": "2026-11-29T09:00:00+09:00",
-      "end": "2026-11-29T09:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0900-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-内藤雄士のテクゴル #223",
-      "title": "内藤雄士のテクゴル #223",
-      "stationId": "jcom_bs",
-      "start": "2026-11-29T09:00:00+09:00",
-      "end": "2026-11-29T09:15:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-722825",
-      "seriesId": "syobocal-title-7055",
-      "title": "ギャビーのドールハウス",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T09:00:00+09:00",
-      "end": "2026-11-29T09:15:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0915-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-内藤雄士のテクゴル #224",
-      "title": "内藤雄士のテクゴル #224",
-      "stationId": "jcom_bs",
-      "start": "2026-11-29T09:15:00+09:00",
-      "end": "2026-11-29T09:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-721185",
-      "seriesId": "syobocal-title-8065",
-      "title": "ぷにるんず ぷに4",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T09:15:00+09:00",
-      "end": "2026-11-29T09:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0930-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-ニューヨーク屋敷のゴルフ交友録 #16",
-      "title": "ニューヨーク屋敷のゴルフ交友録 #16",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-29T09:30:00+09:00",
-      "end": "2026-11-29T10:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-0930-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-“いけず”な京都旅（10）“攻めすぎ”？の都",
-      "title": "“いけず”な京都旅（10）“攻めすぎ”？の都",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T09:30:00+09:00",
-      "end": "2026-11-29T11:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-722650",
-      "seriesId": "syobocal-title-7782",
-      "title": "おねがいアイプリ",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T09:30:00+09:00",
-      "end": "2026-11-29T10:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1000-bsfuji",
-      "seriesId": "muse-series-bsfuji-鉄道伝説 第196回「国鉄211系電車〜新・三種の神器の設計〜」",
-      "title": "鉄道伝説 第196回「国鉄211系電車〜新・三種の神器の設計〜」",
-      "stationId": "bsfuji",
-      "start": "2026-11-29T10:00:00+09:00",
-      "end": "2026-11-29T10:30:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1000-bsntv",
-      "seriesId": "muse-series-bsntv-小さな村の物語 イタリア アンコール 第449回トリソッビオ／ピエモンテ州",
-      "title": "小さな村の物語 イタリア アンコール 第449回トリソッビオ／ピエモンテ州",
-      "stationId": "bsntv",
-      "start": "2026-11-29T10:00:00+09:00",
-      "end": "2026-11-29T10:54:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1000-fuji",
-      "seriesId": "muse-series-fuji-かのサンド◆熱海の商店街で絶品グルメ＆パワースポットで運試し露天風呂も満喫SP",
-      "title": "かのサンド◆熱海の商店街で絶品グルメ＆パワースポットで運試し露天風呂も満喫SP",
-      "stationId": "fuji",
-      "start": "2026-11-29T10:00:00+09:00",
-      "end": "2026-11-29T11:15:00+09:00",
-      "genreIds": [
-        "onsen",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-722363",
-      "seriesId": "syobocal-title-8075",
-      "title": "ポップパップポルターズ",
-      "stationId": "tvasahi",
-      "start": "2026-11-29T10:00:00+09:00",
-      "end": "2026-11-29T10:05:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1000-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-武井壮のゴルフバッグ担いでください",
-      "title": "武井壮のゴルフバッグ担いでください",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T10:00:00+09:00",
-      "end": "2026-11-29T10:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1030-bsfuji",
-      "seriesId": "muse-series-bsfuji-The Classic Car▼BMW ISETTA 300 Export",
-      "title": "The Classic Car▼BMW ISETTA 300 Export",
-      "stationId": "bsfuji",
-      "start": "2026-11-29T10:30:00+09:00",
-      "end": "2026-11-29T11:00:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1030-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-タカトシ＆ライオンの！新ゴルフやろうぜ！ #38",
-      "title": "タカトシ＆ライオンの！新ゴルフやろうぜ！ #38",
-      "stationId": "bsyoshimoto",
-      "start": "2026-11-29T10:30:00+09:00",
-      "end": "2026-11-29T11:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1030-chiba",
-      "seriesId": "muse-series-chiba-トラック人生1本道 ＃5 京極運輸商事",
-      "title": "トラック人生1本道 ＃5 京極運輸商事",
-      "stationId": "chiba",
-      "start": "2026-11-29T10:30:00+09:00",
-      "end": "2026-11-29T11:00:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1200-fuji",
-      "seriesId": "muse-series-fuji-なりゆき街道旅",
-      "title": "なりゆき街道旅 麻布十番",
-      "stationId": "fuji",
-      "start": "2026-11-29T12:00:00+09:00",
-      "end": "2026-11-29T13:40:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1300-bs10",
-      "seriesId": "muse-series-bs10-マネして踊って！DANCE TRAIN",
-      "title": "マネして踊って！DANCE TRAIN【EXILE MAKIDAIがジャック！】",
-      "stationId": "bs10",
-      "start": "2026-11-29T13:00:00+09:00",
-      "end": "2026-11-29T13:25:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1305-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-2026NHK杯フィギュア エキシビション",
-      "title": "2026NHK杯フィギュア エキシビション",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-11-29T13:05:00+09:00",
-      "end": "2026-11-29T15:30:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1305-nhk_g",
-      "seriesId": "muse-series-nhk_g-2026NHK杯フィギュア エキシビション",
-      "title": "2026NHK杯フィギュア エキシビション",
-      "stationId": "nhk_g",
-      "start": "2026-11-29T13:05:00+09:00",
-      "end": "2026-11-29T15:30:00+09:00",
-      "genreIds": [
-        "winter_sports"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1330-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-六角精児の呑み鉄本線・日本旅「秋・芸備線、木次線、一畑電車を呑む！」（再放送）",
-      "title": "六角精児の呑み鉄本線・日本旅「秋・芸備線、木次線、一畑電車を呑む！」（再放送）",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T13:30:00+09:00",
-      "end": "2026-11-29T14:30:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1355-ntv",
-      "seriesId": "muse-series-ntv-MIZUHO BLUE CHALLENGE なでしこ日本×ブラジル",
-      "title": "サッカー女子代表 なでしこジャパン×ブラジル",
-      "stationId": "ntv",
-      "start": "2026-11-29T13:55:00+09:00",
-      "end": "2026-11-29T15:55:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1400-tvk",
-      "seriesId": "muse-series-tvk-日本医師会スペシャル 赤ひげ大賞ルポ拡大版「赤ひげのいるまち」",
-      "title": "日本医師会スペシャル 赤ひげ大賞ルポ拡大版「赤ひげのいるまち」「団地を駆ける〜神奈川の地域医療〜」",
-      "stationId": "tvk",
-      "start": "2026-11-29T14:00:00+09:00",
-      "end": "2026-11-29T15:00:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T08:54:24+09:00",
-      "updatedAt": "2026-11-23T08:54:24+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1430-bs10",
-      "seriesId": "muse-series-bs10-映画「金融腐蝕列島 呪縛」",
-      "title": "金融腐蝕列島 呪縛",
-      "stationId": "bs10",
-      "start": "2026-11-29T14:30:00+09:00",
-      "end": "2026-11-29T16:44:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1430-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-驚き！ニッポンの底力「鉄道王国物語6」",
-      "title": "驚き！ニッポンの底力「鉄道王国物語6」",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T14:30:00+09:00",
-      "end": "2026-11-29T16:00:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1500-bsntv",
-      "seriesId": "muse-series-bsntv-第20回JLPGA全日本小学生ゴルフトーナメントinふくしま",
-      "title": "第20回JLPGA全日本小学生ゴルフトーナメントinふくしま",
-      "stationId": "bsntv",
-      "start": "2026-11-29T15:00:00+09:00",
-      "end": "2026-11-29T16:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1500-tbs",
-      "seriesId": "muse-series-tbs-カシオワールドオープンゴルフトーナメント2026 最終日",
-      "title": "カシオワールドオープンゴルフトーナメント2026 最終日",
-      "stationId": "tbs",
-      "start": "2026-11-29T15:00:00+09:00",
-      "end": "2026-11-29T16:24:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1600-bsasahi",
-      "seriesId": "muse-series-bsasahi-大改造！！劇的ビフォーアフター スペシャル「やかましい家」",
-      "title": "大改造！！劇的ビフォーアフター スペシャル「やかましい家」",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T16:00:00+09:00",
-      "end": "2026-11-29T18:00:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1600-ntv",
-      "seriesId": "muse-series-ntv-JLPGAツアーチャンピオンシップリコーカップ2026 最終日",
-      "title": "JLPGAツアーチャンピオンシップリコーカップ2026 最終日",
-      "stationId": "ntv",
-      "start": "2026-11-29T16:00:00+09:00",
-      "end": "2026-11-29T17:25:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1625-nhk_g",
-      "seriesId": "muse-series-nhk_g-鉄オタ選手権 嵐電＆叡電の陣",
-      "title": "鉄オタ選手権 嵐電＆叡電の陣",
-      "stationId": "nhk_g",
-      "start": "2026-11-29T16:25:00+09:00",
-      "end": "2026-11-29T17:10:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-716739",
-      "seriesId": "syobocal-title-8007",
-      "title": "アオのハコ Season2",
-      "stationId": "tbs",
-      "start": "2026-11-29T16:30:00+09:00",
-      "end": "2026-11-29T17:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718256",
-      "seriesId": "syobocal-title-8029",
-      "title": "アオアシ Season2",
-      "stationId": "nhk_e",
-      "start": "2026-11-29T17:00:00+09:00",
-      "end": "2026-11-29T17:25:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-717137",
-      "seriesId": "syobocal-title-8011",
-      "title": "夜桜さんちの大作戦(第2期)第2クール",
-      "stationId": "tbs",
-      "start": "2026-11-29T17:00:00+09:00",
-      "end": "2026-11-29T17:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1730-bs10",
-      "seriesId": "muse-series-bs10-鈴木拓とマルコスの釣りわっしょい！ #190「ヨーロッパオオナマズを狙いスペイン上陸！その8」",
-      "title": "鈴木拓とマルコスの釣りわっしょい！ #190",
-      "stationId": "bs10",
-      "start": "2026-11-29T17:30:00+09:00",
-      "end": "2026-11-29T18:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:27:25+09:00",
-      "updatedAt": "2026-11-26T18:27:25+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1730-bs11",
-      "seriesId": "muse-series-bs11-飯島茜のアカネ式！大学女子ゴルフ部",
-      "title": "飯島茜のアカネ式！大学女子ゴルフ部",
-      "stationId": "bs11",
-      "start": "2026-11-29T17:30:00+09:00",
-      "end": "2026-11-29T18:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1730-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-釣りびと万歳",
-      "title": "釣りびと万歳",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T17:30:00+09:00",
-      "end": "2026-11-29T18:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-720247",
-      "seriesId": "syobocal-title-8054",
-      "title": "ダイヤのA actII -Second Season-(第2クール)",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T17:30:00+09:00",
-      "end": "2026-11-29T18:00:00+09:00",
-      "genreIds": [
-        "anime",
-        "baseball"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1800-bs12",
-      "seriesId": "muse-series-bs12-湯めぐり鉄道 #28 羽越本線 特急いなほで行く湯田川温泉",
-      "title": "湯めぐり鉄道 #28 羽越本線 特急いなほで行く湯田川温泉",
-      "stationId": "bs12",
-      "start": "2026-11-29T18:00:00+09:00",
-      "end": "2026-11-29T18:30:00+09:00",
-      "genreIds": [
-        "onsen",
-        "railway",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1800-bsasahi",
-      "seriesId": "muse-series-bsasahi-鉄道・絶景の旅 特別編 常盤貴子が行く 四国めぐり「香川〜徳島〜高知」",
-      "title": "鉄道・絶景の旅 特別編 常盤貴子が行く 四国めぐり「香川〜徳島〜高知」",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T18:00:00+09:00",
-      "end": "2026-11-29T18:54:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1800-fuji",
-      "seriesId": "muse-series-fuji-ちびまる子ちゃん 第1665話",
-      "title": "ちびまる子ちゃん",
-      "stationId": "fuji",
-      "start": "2026-11-29T18:00:00+09:00",
-      "end": "2026-11-29T18:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:35:40+09:00",
-      "updatedAt": "2026-11-23T07:35:40+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1800-tbs",
-      "seriesId": "muse-series-tbs-世界遺産 アマゾン太古の森・マヌー国立公園",
-      "title": "世界遺産 アマゾン太古の森・マヌー国立公園",
-      "stationId": "tbs",
-      "start": "2026-11-29T18:00:00+09:00",
-      "end": "2026-11-29T18:30:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1845-bsntv",
-      "seriesId": "muse-series-bsntv-映画「大脱出」",
-      "title": "大脱出",
-      "stationId": "bsntv",
-      "start": "2026-11-29T18:45:00+09:00",
-      "end": "2026-11-29T20:54:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1845-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-おいち不思議がたり（5）「姉」",
-      "title": "おいち不思議がたり（5）「姉」",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T18:45:00+09:00",
-      "end": "2026-11-29T19:30:00+09:00",
-      "genreIds": [
-        "ghost"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1900-bs10",
-      "seriesId": "muse-series-bs10-GOLF JOKER #205",
-      "title": "GOLF JOKER #205",
-      "stationId": "bs10",
-      "start": "2026-11-29T19:00:00+09:00",
-      "end": "2026-11-29T20:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-1900-bs12",
-      "seriesId": "muse-series-bs12-映画「名探偵コナン 緋色の不在証明」",
-      "title": "TVシリーズ特別編集版『名探偵コナン 緋色の不在証明』",
-      "stationId": "bs12",
-      "start": "2026-11-29T19:00:00+09:00",
-      "end": "2026-11-29T20:55:00+09:00",
-      "genreIds": [
-        "movie",
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1900-mx",
-      "seriesId": "muse-series-mx-『ニンジャ・アベンジャーズ』",
-      "title": "『ニンジャ・アベンジャーズ』",
-      "stationId": "mx",
-      "start": "2026-11-29T19:00:00+09:00",
-      "end": "2026-11-29T20:45:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-1900-nhk_e",
-      "seriesId": "muse-series-nhk_e-未病息災を願います",
-      "title": "未病息災を願います",
-      "stationId": "nhk_e",
-      "start": "2026-11-29T19:00:00+09:00",
-      "end": "2026-11-29T19:45:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2000-bs10",
-      "seriesId": "muse-series-bs10-蛍原徹の真剣ゴルフ部! ホトオープン #231",
-      "title": "蛍原徹の真剣ゴルフ部! ホトオープン #231",
-      "stationId": "bs10",
-      "start": "2026-11-29T20:00:00+09:00",
-      "end": "2026-11-29T21:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2100-bs10",
-      "seriesId": "muse-series-bs10-サッカー・ベルギーリーグ生中継 シント＝トロイデンVV×ゲンク 第13節",
-      "title": "サッカー・ベルギーリーグ生中継 シント＝トロイデンVV×ゲンク 第13節",
-      "stationId": "bs10",
-      "start": "2026-11-29T21:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T08:54:24+09:00",
-      "updatedAt": "2026-11-23T08:54:24+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2100-bstbs",
-      "seriesId": "muse-series-bstbs-永野映画CHANNEL「リトル・ニッキー」",
-      "title": "永野映画CHANNEL「リトル・ニッキー」",
-      "stationId": "bstbs",
-      "start": "2026-11-29T21:00:00+09:00",
-      "end": "2026-11-29T23:00:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2100-mx",
-      "seriesId": "muse-series-mx-ぐらぶるTVちゃんねるっ！",
-      "title": "ぐらぶるTVちゃんねるっ！",
-      "stationId": "mx",
-      "start": "2026-11-29T21:00:00+09:00",
-      "end": "2026-11-29T21:30:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2100-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-球辞苑〜プロ野球が100倍楽しくなるキーワードたち〜「移動」",
-      "title": "球辞苑〜プロ野球が100倍楽しくなるキーワードたち〜「移動」",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T21:00:00+09:00",
-      "end": "2026-11-29T21:50:00+09:00",
-      "genreIds": [
-        "baseball"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2130-bs11",
-      "seriesId": "muse-series-bs11-MOTORISE バイク“街乗り”乗り比べ",
-      "title": "MOTORISE バイク“街乗り”乗り比べ",
-      "stationId": "bs11",
-      "start": "2026-11-29T21:30:00+09:00",
-      "end": "2026-11-29T22:00:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2130-chiba",
-      "seriesId": "muse-series-chiba-牧野裕のEnjoy Golf グリーン周りのアプローチについてレッスン",
-      "title": "牧野裕のEnjoy Golf グリーン周りのアプローチについてレッスン",
-      "stationId": "chiba",
-      "start": "2026-11-29T21:30:00+09:00",
-      "end": "2026-11-29T22:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-718537",
-      "seriesId": "syobocal-title-8035",
-      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-      "stationId": "mx",
-      "start": "2026-11-29T21:30:00+09:00",
-      "end": "2026-11-29T22:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2200-chiba",
-      "seriesId": "muse-series-chiba-里崎智也のゴルフ直球勝負！▽荒井舞プロ",
-      "title": "里崎智也のゴルフ直球勝負！▽荒井舞プロ",
-      "stationId": "chiba",
-      "start": "2026-11-29T22:00:00+09:00",
-      "end": "2026-11-29T22:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717437",
-      "seriesId": "syobocal-title-8018",
-      "title": "おじさんはカワイイものがお好き。",
-      "stationId": "mx",
-      "start": "2026-11-29T22:00:00+09:00",
-      "end": "2026-11-29T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2200-teletama",
-      "seriesId": "muse-series-teletama-鈴木福 ゴルフはじめました",
-      "title": "鈴木福 ゴルフはじめました",
-      "stationId": "teletama",
-      "start": "2026-11-29T22:00:00+09:00",
-      "end": "2026-11-29T22:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2200-tvk",
-      "seriesId": "muse-series-tvk-クルマでいこう！▽2026－2027日本カー・オブ・ザ・イヤーを占う",
-      "title": "クルマでいこう！▽2026－2027日本カー・オブ・ザ・イヤーを占う",
-      "stationId": "tvk",
-      "start": "2026-11-29T22:00:00+09:00",
-      "end": "2026-11-29T22:30:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:33:42+09:00",
-      "updatedAt": "2026-11-23T07:33:42+09:00"
-    },
-    {
-      "id": "muse-20261123-20261129-2200-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-有吉ぃぃeeeee！〜そうだ！今からお前んチでゲームしない？",
-      "title": "有吉ぃぃeeeee！〜そうだ！今からお前んチでゲームしない？",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T22:00:00+09:00",
-      "end": "2026-11-29T22:48:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-23T07:08:21+09:00",
-      "updatedAt": "2026-11-23T07:08:21+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2230-chiba",
-      "seriesId": "muse-series-chiba-塩谷育代のベストショット",
-      "title": "塩谷育代のベストショット",
-      "stationId": "chiba",
-      "start": "2026-11-29T22:30:00+09:00",
-      "end": "2026-11-29T23:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-716522",
-      "seriesId": "syobocal-title-8002",
-      "title": "魔法の姉妹ルルットリリィ(第2クール)",
-      "stationId": "mx",
-      "start": "2026-11-29T22:30:00+09:00",
-      "end": "2026-11-29T23:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2230-tvk",
-      "seriesId": "muse-series-tvk-クルマの沼",
-      "title": "クルマの沼",
-      "stationId": "tvk",
-      "start": "2026-11-29T22:30:00+09:00",
-      "end": "2026-11-29T23:00:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2250-nhk_g",
-      "seriesId": "muse-series-nhk_g-10分で巡るふるさとの鉄道 東北 前編",
-      "title": "10分で巡るふるさとの鉄道 東北 前編",
-      "stationId": "nhk_g",
-      "start": "2026-11-29T22:50:00+09:00",
-      "end": "2026-11-29T23:00:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-718677",
-      "seriesId": "syobocal-title-8035",
-      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-      "stationId": "bs11",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-717841",
-      "seriesId": "syobocal-title-8021",
-      "title": "野生のラスボスが現れた！(第2期)",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-722636",
-      "seriesId": "syobocal-title-8076",
-      "title": "朱色の仮面",
-      "stationId": "bsntv",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2300-bstbs",
-      "seriesId": "muse-series-bstbs-麺鉄 台湾一周 西部幹線、屏東線、南廻線編",
-      "title": "麺鉄 台湾一周 西部幹線、屏東線、南廻線編",
-      "stationId": "bstbs",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:54:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-718281",
-      "seriesId": "syobocal-title-8027",
-      "title": "TANK CHAIR-戦車椅子-",
-      "stationId": "mx",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2300-tvk",
-      "seriesId": "muse-series-tvk-ゴルフ★パラダイス－THE GAME CHANGER－ #23",
-      "title": "ゴルフ★パラダイス－THE GAME CHANGER－ #23",
-      "stationId": "tvk",
-      "start": "2026-11-29T23:00:00+09:00",
-      "end": "2026-11-29T23:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2315-fuji",
-      "seriesId": "muse-series-fuji-ドラゴンボール超 ビルス ＃8",
-      "title": "ドラゴンボール超 ビルス ＃8",
-      "stationId": "fuji",
-      "start": "2026-11-29T23:15:00+09:00",
-      "end": "2026-11-29T23:45:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2320-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-Jリーグタイム『J1 第16、17節』",
-      "title": "Jリーグタイム『J1 第16、17節』",
-      "stationId": "nhk_bs",
-      "start": "2026-11-29T23:20:00+09:00",
-      "end": "2026-11-30T00:05:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2325-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-Weekly女子ゴルフ",
-      "title": "Weekly女子ゴルフ",
-      "stationId": "tvtokyo",
-      "start": "2026-11-29T23:25:00+09:00",
-      "end": "2026-11-29T23:50:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717888",
-      "seriesId": "syobocal-title-8024",
-      "title": "信者ゼロの女神サマと始める異世界攻略",
-      "stationId": "bsasahi",
-      "start": "2026-11-29T23:30:00+09:00",
-      "end": "2026-11-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-720726",
-      "seriesId": "syobocal-title-7943",
-      "title": "刃牙道",
-      "stationId": "bsntv",
-      "start": "2026-11-29T23:30:00+09:00",
-      "end": "2026-11-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261129-2330-chiba",
-      "seriesId": "muse-series-chiba-週刊バイクTV▽スズキで骨太な秋散歩",
-      "title": "週刊バイクTV▽スズキで骨太な秋散歩",
-      "stationId": "chiba",
-      "start": "2026-11-29T23:30:00+09:00",
-      "end": "2026-11-30T00:00:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-721034",
-      "seriesId": "syobocal-title-7943",
-      "title": "刃牙道",
-      "stationId": "mx",
-      "start": "2026-11-29T23:30:00+09:00",
-      "end": "2026-11-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-717091",
-      "seriesId": "syobocal-title-8009",
-      "title": "転生貴族、鑑定スキルで成り上がる(第3期)",
-      "stationId": "tbs",
-      "start": "2026-11-29T23:30:00+09:00",
-      "end": "2026-11-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0000-bsfuji",
-      "seriesId": "muse-series-bsfuji-小峠英二の試乗最高！（ゲスト：フットボールアワー後藤輝基）",
-      "title": "小峠英二の試乗最高！（ゲスト：フットボールアワー後藤輝基）",
-      "stationId": "bsfuji",
-      "start": "2026-11-30T00:00:00+09:00",
-      "end": "2026-11-30T00:55:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-718405",
-      "seriesId": "syobocal-title-8032",
-      "title": "彼方から",
-      "stationId": "mx",
-      "start": "2026-11-30T00:00:00+09:00",
-      "end": "2026-11-30T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718197",
-      "seriesId": "syobocal-title-8027",
-      "title": "TANK CHAIR-戦車椅子-",
-      "stationId": "bs11",
-      "start": "2026-11-30T00:30:00+09:00",
-      "end": "2026-11-30T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718549",
-      "seriesId": "syobocal-title-8036",
-      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "stationId": "mx",
-      "start": "2026-11-30T00:30:00+09:00",
-      "end": "2026-11-30T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0051-nhk_g",
-      "seriesId": "muse-series-nhk_g-京成本線のある風景 上野から成田空港へ",
-      "title": "京成本線のある風景 上野から成田空港へ",
-      "stationId": "nhk_g",
-      "start": "2026-11-30T00:51:00+09:00",
-      "end": "2026-11-30T01:51:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0058-tbs",
-      "seriesId": "muse-series-tbs-KICK OFF！J #158 ≪アントラーズを愛するお笑いコンビが登場‼≫",
-      "title": "KICK OFF！J #158 ≪アントラーズを愛するお笑いコンビが登場‼≫",
-      "stationId": "tbs",
-      "start": "2026-11-30T00:58:00+09:00",
-      "end": "2026-11-30T01:28:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-721315",
-      "seriesId": "syobocal-title-8067",
-      "title": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-      "stationId": "bs11",
-      "start": "2026-11-30T01:00:00+09:00",
-      "end": "2026-11-30T01:05:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-716582",
-      "seriesId": "syobocal-title-7999",
-      "title": "貸した魔力は【リボ払い】で強制徴収",
-      "stationId": "bsasahi",
-      "start": "2026-11-30T01:00:00+09:00",
-      "end": "2026-11-30T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0100-mx",
-      "seriesId": "muse-series-mx-マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしちゃいます ＃7",
-      "title": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしちゃいます ＃7",
-      "stationId": "mx",
-      "start": "2026-11-30T01:00:00+09:00",
-      "end": "2026-11-30T01:05:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-724668",
-      "seriesId": "syobocal-title-8070",
-      "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
-      "stationId": "bs11",
-      "start": "2026-11-30T01:05:00+09:00",
-      "end": "2026-11-30T01:10:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-720338",
-      "seriesId": "syobocal-title-8057",
-      "title": "彼女の友達",
-      "stationId": "mx",
-      "start": "2026-11-30T01:05:00+09:00",
-      "end": "2026-11-30T01:20:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-720312",
-      "seriesId": "syobocal-title-8056",
-      "title": "ダークサモナーとデキている",
-      "stationId": "mx",
-      "start": "2026-11-30T01:20:00+09:00",
-      "end": "2026-11-30T01:35:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "syobocal-718702",
-      "seriesId": "syobocal-title-8036",
-      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "stationId": "bsasahi",
-      "start": "2026-11-30T01:30:00+09:00",
-      "end": "2026-11-30T02:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0155-tvasahi",
-      "seriesId": "muse-series-tvasahi-Get Sports「ヤクルト1位・藤澤涼介〜想像の先へ／桑木志帆×中西哲生／記録ラッシュの正体！」",
-      "title": "Get Sports「ヤクルト1位・藤澤涼介〜想像の先へ／桑木志帆×中西哲生／記録ラッシュの正体！」",
-      "stationId": "tvasahi",
-      "start": "2026-11-30T01:55:00+09:00",
-      "end": "2026-11-30T03:25:00+09:00",
-      "genreIds": [
-        "baseball",
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "syobocal-717462",
-      "seriesId": "syobocal-title-8018",
-      "title": "おじさんはカワイイものがお好き。",
-      "stationId": "bsasahi",
-      "start": "2026-11-30T02:00:00+09:00",
-      "end": "2026-11-30T02:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
-    },
-    {
-      "id": "chatgpt-tvtokyo-20261130-0325-yamishibai",
-      "seriesId": "muse-supp-series-tvtokyo-闇芝居",
-      "title": "闇芝居",
-      "stationId": "tvtokyo",
-      "start": "2026-11-30T03:25:00+09:00",
-      "end": "2026-11-30T03:30:00+09:00",
-      "genreIds": [
-        "anime",
-        "ufo"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-26T07:01:57+09:00",
-      "updatedAt": "2026-11-26T07:01:57+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0416-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-運転席からの風景 近鉄奈良線（BS再放送）",
-      "title": "運転席からの風景 近鉄奈良線（BS再放送）",
-      "stationId": "nhk_bs",
-      "start": "2026-11-30T04:16:00+09:00",
-      "end": "2026-11-30T05:00:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0500-mx",
-      "seriesId": "muse-series-mx-ハッピーナッチョイ！",
-      "title": "ハッピーナッチョイ！",
-      "stationId": "mx",
-      "start": "2026-11-30T05:00:00+09:00",
-      "end": "2026-11-30T05:05:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0500-teletama",
-      "seriesId": "muse-series-teletama-里崎智也のゴルフ直球勝負！",
-      "title": "里崎智也のゴルフ直球勝負！",
-      "stationId": "teletama",
-      "start": "2026-11-30T05:00:00+09:00",
-      "end": "2026-11-30T05:30:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0625-nhk_e",
-      "seriesId": "muse-series-nhk_e-テレビ体操",
-      "title": "テレビ体操",
-      "stationId": "nhk_e",
-      "start": "2026-11-30T06:25:00+09:00",
-      "end": "2026-11-30T06:35:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0640-nhk_e",
-      "seriesId": "muse-series-nhk_e-プチプチ・アニメ リヴ＆ベル「ポシェットカメラ」",
-      "title": "プチプチ・アニメ リヴ＆ベル「ポシェットカメラ」",
-      "stationId": "nhk_e",
-      "start": "2026-11-30T06:40:00+09:00",
-      "end": "2026-11-30T06:45:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0654-bs12",
-      "seriesId": "muse-series-bs12-温泉日和 #25「浜辺の湯・浪漫の歌 宿 中屋（千葉県）」",
-      "title": "温泉日和 #25「浜辺の湯・浪漫の歌 宿 中屋（千葉県）」",
-      "stationId": "bs12",
-      "start": "2026-11-30T06:54:00+09:00",
-      "end": "2026-11-30T07:00:00+09:00",
-      "genreIds": [
-        "onsen"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
-    },
-    {
-      "id": "muse-20261126-20261130-0720-nhk_e",
-      "seriesId": "muse-series-nhk_e-はなかっぱ「海賊船はなかっぱ号」「なんかちょーだい、はなかっぱ」",
-      "title": "はなかっぱ「海賊船はなかっぱ号」「なんかちょーだい、はなかっぱ」",
+      "id": "syobocal-726598",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
       "stationId": "nhk_e",
       "start": "2026-11-30T07:20:00+09:00",
       "end": "2026-11-30T07:30:00+09:00",
@@ -3250,8 +445,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-0730-mx",
@@ -3627,11 +822,12 @@
       "start": "2026-11-30T19:30:00+09:00",
       "end": "2026-11-30T19:57:00+09:00",
       "genreIds": [
-        "anime"
+        "anime",
+        "ufo"
       ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
+      "status": "official_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
     },
     {
       "id": "muse-20261126-20261130-1957-nhk_g",
@@ -3784,8 +980,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2200-bs10",
@@ -3826,8 +1022,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2200-teletama",
@@ -3868,8 +1064,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2300-bs10",
@@ -3896,8 +1092,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718358",
@@ -3910,8 +1106,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2300-fuji",
@@ -3938,8 +1134,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2310-tvasahi",
@@ -3967,8 +1163,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720047",
@@ -3981,8 +1177,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-719301",
@@ -3995,8 +1191,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261130-2350-nhk_g",
@@ -4023,8 +1219,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-0000-bsfuji",
@@ -4051,8 +1247,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717789",
@@ -4065,8 +1261,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-0000-nhk_bs",
@@ -4121,8 +1317,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717412",
@@ -4135,8 +1331,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-0030-mx",
@@ -4380,9 +1576,9 @@
       "updatedAt": "2026-11-26T18:25:51+09:00"
     },
     {
-      "id": "muse-20261126-20261201-0720-nhk_e",
-      "seriesId": "muse-series-nhk_e-アニメ はなかっぱ『あぁ、ウェディングドレス』『ベイビーズと蝶兵衛』",
-      "title": "アニメ はなかっぱ『あぁ、ウェディングドレス』『ベイビーズと蝶兵衛』",
+      "id": "syobocal-726599",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
       "stationId": "nhk_e",
       "start": "2026-12-01T07:20:00+09:00",
       "end": "2026-12-01T07:30:00+09:00",
@@ -4390,8 +1586,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-0730-bsyoshimoto",
@@ -4898,8 +2094,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-2155-tvtokyo",
@@ -4940,8 +2136,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-2200-teletama",
@@ -4996,8 +2192,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-719500",
@@ -5010,8 +2206,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261201-2310-tvasahi",
@@ -5039,8 +2235,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-719476",
@@ -5053,8 +2249,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720114",
@@ -5067,8 +2263,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0000-bs11",
@@ -5123,8 +2319,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718503",
@@ -5137,8 +2333,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716449",
@@ -5151,8 +2347,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0030-chiba",
@@ -5179,8 +2375,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0030-teletama",
@@ -5221,8 +2417,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0100-mx",
@@ -5277,8 +2473,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0155-fuji",
@@ -5468,9 +2664,9 @@
       "updatedAt": "2026-11-26T18:25:51+09:00"
     },
     {
-      "id": "muse-20261126-20261202-0720-nhk_e",
-      "seriesId": "muse-series-nhk_e-アニメ はなかっぱ『魔女の家』『はなかっぱの準備期間』",
-      "title": "アニメ はなかっぱ『魔女の家』『はなかっぱの準備期間』",
+      "id": "syobocal-726600",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
       "stationId": "nhk_e",
       "start": "2026-12-02T07:20:00+09:00",
       "end": "2026-12-02T07:30:00+09:00",
@@ -5478,8 +2674,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-0730-bsyoshimoto",
@@ -6026,8 +3222,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-2230-chiba",
@@ -6054,8 +3250,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-2255-bsfuji",
@@ -6096,8 +3292,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-2330-bsntv",
@@ -6124,8 +3320,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "muse-20261126-20261202-2330-tvk",
@@ -6166,8 +3362,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716654",
@@ -6180,8 +3376,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716678",
@@ -6194,8 +3390,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718754",
@@ -6208,8 +3404,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717826",
@@ -6222,8 +3418,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-715380",
@@ -6236,8 +3432,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-722270",
@@ -6250,8 +3446,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716250",
@@ -6264,8 +3460,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-719743",
@@ -6278,8 +3474,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717162",
@@ -6292,8 +3488,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716238",
@@ -6306,8 +3502,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720513",
@@ -6320,8 +3516,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-722914",
@@ -6334,8 +3530,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720501",
@@ -6348,8 +3544,22 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-726601",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
+      "stationId": "nhk_e",
+      "start": "2026-12-03T07:20:00+09:00",
+      "end": "2026-12-03T07:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "official-tvtokyo-20261203-1340-kellysheroes",
@@ -6366,6 +3576,20 @@
       "updatedAt": "2026-11-28T13:28:19+09:00"
     },
     {
+      "id": "chatgpt-bsasahi-20261203-2230-kenkoba-bizihotels",
+      "seriesId": "chatgpt-series-kenkoba-bizihotels",
+      "title": "ケンコバのほろ酔いビジホ泊 全国版「寝屋川市（大阪府）」",
+      "stationId": "bsasahi",
+      "start": "2026-12-03T22:30:00+09:00",
+      "end": "2026-12-03T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
+    },
+    {
       "id": "syobocal-716475",
       "seriesId": "syobocal-title-7998",
       "title": "FX戦士くるみちゃん",
@@ -6376,8 +3600,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "official-bsasahi-20261203-2300-cgtv",
@@ -6404,8 +3628,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716753",
@@ -6418,8 +3642,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-716559",
@@ -6432,8 +3656,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718738",
@@ -6446,8 +3670,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718638",
@@ -6460,8 +3684,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717662",
@@ -6474,8 +3698,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-725767",
@@ -6488,8 +3712,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718577",
@@ -6502,8 +3726,22 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-726602",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
+      "stationId": "nhk_e",
+      "start": "2026-12-04T07:20:00+09:00",
+      "end": "2026-12-04T07:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "official-tvtokyo-20261204-1340-rampage",
@@ -6530,8 +3768,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-719280",
@@ -6544,8 +3782,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720599",
@@ -6558,8 +3796,22 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261204-2100-darkside",
+      "seriesId": "official-series-darkside",
+      "title": "ダークサイドミステリー「人が消える！？神隠しから集団失踪まで恐怖の真相」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-04T21:00:00+09:00",
+      "end": "2026-12-04T22:00:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
     },
     {
       "id": "syobocal-720476",
@@ -6572,8 +3824,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718726",
@@ -6586,8 +3838,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-715392",
@@ -6600,8 +3852,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-717803",
@@ -6614,8 +3866,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720274",
@@ -6628,8 +3880,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720011",
@@ -6642,8 +3894,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-718849",
@@ -6656,8 +3908,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-722296",
@@ -6670,8 +3922,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     },
     {
       "id": "syobocal-720102",
@@ -6684,8 +3936,862 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-11-28T13:32:32+09:00",
-      "updatedAt": "2026-11-28T13:32:32+09:00"
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718494",
+      "seriesId": "syobocal-title-7906",
+      "title": "うちの弟どもがすみません",
+      "stationId": "bs11",
+      "start": "2026-12-05T00:00:00+09:00",
+      "end": "2026-12-05T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718516",
+      "seriesId": "syobocal-title-7906",
+      "title": "うちの弟どもがすみません",
+      "stationId": "mx",
+      "start": "2026-12-05T00:00:00+09:00",
+      "end": "2026-12-05T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716594",
+      "seriesId": "syobocal-title-8000",
+      "title": "とある暗部の少女共棲",
+      "stationId": "bs11",
+      "start": "2026-12-05T00:30:00+09:00",
+      "end": "2026-12-05T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716498",
+      "seriesId": "syobocal-title-8000",
+      "title": "とある暗部の少女共棲",
+      "stationId": "mx",
+      "start": "2026-12-05T00:30:00+09:00",
+      "end": "2026-12-05T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-721679",
+      "seriesId": "syobocal-title-350",
+      "title": "ワンピース",
+      "stationId": "bsfuji",
+      "start": "2026-12-05T01:00:00+09:00",
+      "end": "2026-12-05T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716511",
+      "seriesId": "syobocal-title-8001",
+      "title": "東京リベンジャーズ 三天戦争編",
+      "stationId": "tbs",
+      "start": "2026-12-05T01:23:00+09:00",
+      "end": "2026-12-05T01:53:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718145",
+      "seriesId": "syobocal-title-7878",
+      "title": "追放された転生重騎士はゲーム知識で無双する",
+      "stationId": "bsntv",
+      "start": "2026-12-05T02:00:00+09:00",
+      "end": "2026-12-05T02:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716619",
+      "seriesId": "syobocal-title-8001",
+      "title": "東京リベンジャーズ 三天戦争編",
+      "stationId": "bstbs",
+      "start": "2026-12-05T02:30:00+09:00",
+      "end": "2026-12-05T03:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722432",
+      "seriesId": "syobocal-title-8007",
+      "title": "アオのハコ Season2",
+      "stationId": "bstbs",
+      "start": "2026-12-05T03:30:00+09:00",
+      "end": "2026-12-05T04:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-726468",
+      "seriesId": "syobocal-title-4152",
+      "title": "ぼのぼの(2016)",
+      "stationId": "fuji",
+      "start": "2026-12-05T05:22:00+09:00",
+      "end": "2026-12-05T05:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722813",
+      "seriesId": "syobocal-title-6212",
+      "title": "ニンジャラ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-05T07:30:00+09:00",
+      "end": "2026-12-05T08:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-720935",
+      "seriesId": "syobocal-title-8063",
+      "title": "ねずみくんのチョッキ(第2期)",
+      "stationId": "nhk_e",
+      "start": "2026-12-05T09:30:00+09:00",
+      "end": "2026-12-05T09:35:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718347",
+      "seriesId": "syobocal-title-8033",
+      "title": "ケロロ軍曹☆",
+      "stationId": "tvtokyo",
+      "start": "2026-12-05T09:30:00+09:00",
+      "end": "2026-12-05T10:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722421",
+      "seriesId": "syobocal-title-3732",
+      "title": "ゴー！ゴー！キッチン戦隊クックルン",
+      "stationId": "nhk_e",
+      "start": "2026-12-05T09:35:00+09:00",
+      "end": "2026-12-05T10:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261205-1600-temariuta",
+      "seriesId": "chatgpt-nhkbs-akuma-no-temariuta-2026",
+      "title": "悪魔の手毬唄 前編",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T16:00:00+09:00",
+      "end": "2026-12-05T17:29:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
+    },
+    {
+      "id": "syobocal-722386",
+      "seriesId": "syobocal-title-8074",
+      "title": "しろたん",
+      "stationId": "tvasahi",
+      "start": "2026-12-05T16:29:00+09:00",
+      "end": "2026-12-05T16:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722458",
+      "seriesId": "syobocal-title-8076",
+      "title": "朱色の仮面",
+      "stationId": "ntv",
+      "start": "2026-12-05T17:30:00+09:00",
+      "end": "2026-12-05T18:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-719407",
+      "seriesId": "syobocal-title-518",
+      "title": "名探偵コナン",
+      "stationId": "ntv",
+      "start": "2026-12-05T18:00:00+09:00",
+      "end": "2026-12-05T18:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-719889",
+      "seriesId": "syobocal-title-8048",
+      "title": "マロニエ王国の七人の騎士",
+      "stationId": "nhk_e",
+      "start": "2026-12-05T18:25:00+09:00",
+      "end": "2026-12-05T18:50:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261205-2100-temariuta",
+      "seriesId": "chatgpt-nhkbs-akuma-no-temariuta-2026",
+      "title": "悪魔の手毬唄 後編",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T21:00:00+09:00",
+      "end": "2026-12-05T22:29:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-26T09:42:05.198Z",
+      "updatedAt": "2026-11-26T09:42:05.198Z"
+    },
+    {
+      "id": "syobocal-717636",
+      "seriesId": "syobocal-title-8014",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "stationId": "bs11",
+      "start": "2026-12-05T22:00:00+09:00",
+      "end": "2026-12-05T22:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261205-2200-kasuga-jibasen",
+      "seriesId": "chatgpt-series-kasuga-jibasen",
+      "title": "オードリー春日の知らない街で自腹せんべろ「東急東横線・祐天寺駅」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-05T22:00:00+09:00",
+      "end": "2026-12-05T22:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
+    },
+    {
+      "id": "syobocal-717648",
+      "seriesId": "syobocal-title-8014",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "stationId": "mx",
+      "start": "2026-12-05T22:00:00+09:00",
+      "end": "2026-12-05T22:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717754",
+      "seriesId": "syobocal-title-8021",
+      "title": "野生のラスボスが現れた！(第2期)",
+      "stationId": "mx",
+      "start": "2026-12-05T22:30:00+09:00",
+      "end": "2026-12-05T23:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718769",
+      "seriesId": "syobocal-title-8025",
+      "title": "薬屋のひとりごと(第3期)",
+      "stationId": "bsntv",
+      "start": "2026-12-05T23:00:00+09:00",
+      "end": "2026-12-05T23:28:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-720676",
+      "seriesId": "syobocal-title-7626",
+      "title": "元祖！バンドリちゃん",
+      "stationId": "bsntv",
+      "start": "2026-12-05T23:28:00+09:00",
+      "end": "2026-12-05T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717590",
+      "seriesId": "syobocal-title-8020",
+      "title": "バーテックスフォース",
+      "stationId": "bs11",
+      "start": "2026-12-05T23:30:00+09:00",
+      "end": "2026-12-06T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717567",
+      "seriesId": "syobocal-title-8020",
+      "title": "バーテックスフォース",
+      "stationId": "mx",
+      "start": "2026-12-05T23:30:00+09:00",
+      "end": "2026-12-06T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718269",
+      "seriesId": "syobocal-title-8028",
+      "title": "#ゾンビさがしてます",
+      "stationId": "tvasahi",
+      "start": "2026-12-05T23:30:00+09:00",
+      "end": "2026-12-06T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-719901",
+      "seriesId": "syobocal-title-8049",
+      "title": "恐怖コレクター",
+      "stationId": "nhk_g",
+      "start": "2026-12-05T23:45:00+09:00",
+      "end": "2026-12-06T00:10:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716859",
+      "seriesId": "syobocal-title-8006",
+      "title": "マジカル★エクスプローラー",
+      "stationId": "bs11",
+      "start": "2026-12-06T00:00:00+09:00",
+      "end": "2026-12-06T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716729",
+      "seriesId": "syobocal-title-8006",
+      "title": "マジカル★エクスプローラー",
+      "stationId": "mx",
+      "start": "2026-12-06T00:00:00+09:00",
+      "end": "2026-12-06T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716948",
+      "seriesId": "syobocal-title-8005",
+      "title": "生徒会にも穴はある！",
+      "stationId": "bs11",
+      "start": "2026-12-06T00:30:00+09:00",
+      "end": "2026-12-06T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716716",
+      "seriesId": "syobocal-title-8005",
+      "title": "生徒会にも穴はある！",
+      "stationId": "mx",
+      "start": "2026-12-06T00:30:00+09:00",
+      "end": "2026-12-06T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718240",
+      "seriesId": "syobocal-title-8028",
+      "title": "#ゾンビさがしてます",
+      "stationId": "bsasahi",
+      "start": "2026-12-06T01:00:00+09:00",
+      "end": "2026-12-06T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716487",
+      "seriesId": "syobocal-title-7999",
+      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "stationId": "tvasahi",
+      "start": "2026-12-06T01:30:00+09:00",
+      "end": "2026-12-06T02:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718416",
+      "seriesId": "syobocal-title-8031",
+      "title": "dreamland",
+      "stationId": "tvasahi",
+      "start": "2026-12-06T02:00:00+09:00",
+      "end": "2026-12-06T02:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-720579",
+      "seriesId": "syobocal-title-6694",
+      "title": "ポケットモンスター(2023)",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-06T07:00:00+09:00",
+      "end": "2026-12-06T07:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-721021",
+      "seriesId": "syobocal-title-7442",
+      "title": "コウペンちゃん",
+      "stationId": "tvasahi",
+      "start": "2026-12-06T08:00:00+09:00",
+      "end": "2026-12-06T08:01:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-724225",
+      "seriesId": "syobocal-title-7731",
+      "title": "名探偵プリキュア！",
+      "stationId": "tvasahi",
+      "start": "2026-12-06T08:30:00+09:00",
+      "end": "2026-12-06T09:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722283",
+      "seriesId": "syobocal-title-8064",
+      "title": "僕らが選んだベストアドベンチャー",
+      "stationId": "fuji",
+      "start": "2026-12-06T09:00:00+09:00",
+      "end": "2026-12-06T09:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722826",
+      "seriesId": "syobocal-title-7055",
+      "title": "ギャビーのドールハウス",
+      "stationId": "tvtokyo",
+      "start": "2026-12-06T09:00:00+09:00",
+      "end": "2026-12-06T09:15:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-721186",
+      "seriesId": "syobocal-title-8065",
+      "title": "ぷにるんず ぷに4",
+      "stationId": "tvtokyo",
+      "start": "2026-12-06T09:15:00+09:00",
+      "end": "2026-12-06T09:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722651",
+      "seriesId": "syobocal-title-7782",
+      "title": "おねがいアイプリ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-06T09:30:00+09:00",
+      "end": "2026-12-06T10:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722364",
+      "seriesId": "syobocal-title-8075",
+      "title": "ポップパップポルターズ",
+      "stationId": "tvasahi",
+      "start": "2026-12-06T10:00:00+09:00",
+      "end": "2026-12-06T10:05:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716740",
+      "seriesId": "syobocal-title-8007",
+      "title": "アオのハコ Season2",
+      "stationId": "tbs",
+      "start": "2026-12-06T16:30:00+09:00",
+      "end": "2026-12-06T17:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718257",
+      "seriesId": "syobocal-title-8029",
+      "title": "アオアシ Season2",
+      "stationId": "nhk_e",
+      "start": "2026-12-06T17:00:00+09:00",
+      "end": "2026-12-06T17:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717138",
+      "seriesId": "syobocal-title-8011",
+      "title": "夜桜さんちの大作戦(第2期)第2クール",
+      "stationId": "tbs",
+      "start": "2026-12-06T17:00:00+09:00",
+      "end": "2026-12-06T17:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-720248",
+      "seriesId": "syobocal-title-8054",
+      "title": "ダイヤのA actII -Second Season-(第2クール)",
+      "stationId": "tvtokyo",
+      "start": "2026-12-06T17:30:00+09:00",
+      "end": "2026-12-06T18:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261206-1845-oichi06",
+      "seriesId": "chatgpt-series-nhkbs-oichi-fushigi-gatari",
+      "title": "おいち不思議がたり（6）「こころの奥」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T18:45:00+09:00",
+      "end": "2026-12-06T19:30:00+09:00",
+      "genreIds": [
+        "ghost"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00"
+    },
+    {
+      "id": "syobocal-718538",
+      "seriesId": "syobocal-title-8035",
+      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+      "stationId": "mx",
+      "start": "2026-12-06T21:30:00+09:00",
+      "end": "2026-12-06T22:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717438",
+      "seriesId": "syobocal-title-8018",
+      "title": "おじさんはカワイイものがお好き。",
+      "stationId": "mx",
+      "start": "2026-12-06T22:00:00+09:00",
+      "end": "2026-12-06T22:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-716523",
+      "seriesId": "syobocal-title-8002",
+      "title": "魔法の姉妹ルルットリリィ(第2クール)",
+      "stationId": "mx",
+      "start": "2026-12-06T22:30:00+09:00",
+      "end": "2026-12-06T23:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718678",
+      "seriesId": "syobocal-title-8035",
+      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+      "stationId": "bs11",
+      "start": "2026-12-06T23:00:00+09:00",
+      "end": "2026-12-06T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717842",
+      "seriesId": "syobocal-title-8021",
+      "title": "野生のラスボスが現れた！(第2期)",
+      "stationId": "bsasahi",
+      "start": "2026-12-06T23:00:00+09:00",
+      "end": "2026-12-06T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-722637",
+      "seriesId": "syobocal-title-8076",
+      "title": "朱色の仮面",
+      "stationId": "bsntv",
+      "start": "2026-12-06T23:00:00+09:00",
+      "end": "2026-12-06T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-718282",
+      "seriesId": "syobocal-title-8027",
+      "title": "TANK CHAIR-戦車椅子-",
+      "stationId": "mx",
+      "start": "2026-12-06T23:00:00+09:00",
+      "end": "2026-12-06T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717889",
+      "seriesId": "syobocal-title-8024",
+      "title": "信者ゼロの女神サマと始める異世界攻略",
+      "stationId": "bsasahi",
+      "start": "2026-12-06T23:30:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-720727",
+      "seriesId": "syobocal-title-7943",
+      "title": "刃牙道",
+      "stationId": "bsntv",
+      "start": "2026-12-06T23:30:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-721035",
+      "seriesId": "syobocal-title-7943",
+      "title": "刃牙道",
+      "stationId": "mx",
+      "start": "2026-12-06T23:30:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
+    },
+    {
+      "id": "syobocal-717092",
+      "seriesId": "syobocal-title-8009",
+      "title": "転生貴族、鑑定スキルで成り上がる(第3期)",
+      "stationId": "tbs",
+      "start": "2026-12-06T23:30:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T07:00:50+09:00",
+      "updatedAt": "2026-11-30T07:00:50+09:00"
     }
   ]
 }
