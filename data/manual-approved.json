@@ -27556,15 +27556,16 @@
       "start": "2026-11-30T19:30:00+09:00",
       "end": "2026-11-30T19:57:00+09:00",
       "genreIds": [
-        "anime"
+        "anime",
+        "ufo"
       ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-26T18:25:51+09:00",
-      "updatedAt": "2026-11-26T18:25:51+09:00",
-      "sourceUrl": "https://bangumi.org/tv_events/AmX1w4rVgAM?overwrite_area=23",
+      "status": "official_confirmed",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261130",
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
-      "genreBasis": "日付指定のGガイドで局・開始・作品名を照合し、当該回の内容から anime に分類。"
+      "genreBasis": "TOKYO MXの当日番組表で第48話を確認。アニメを保持し、正式な回題に「悪魔」が入るため代表指定のオカルト分類を併記。"
     },
     {
       "id": "muse-20261126-20261130-2057-mx",
@@ -28442,8 +28443,98 @@
       "origin": "manual_schedule_facts",
       "publicationApproved": true,
       "genreBasis": "代表指定のオカルト枠。村に伝わる手毬唄と伝承が事件の鍵となる横溝正史原作のドラマ。実録心霊・映画ではない。"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261203-2230-kenkoba-bizihotels",
+      "seriesId": "chatgpt-series-kenkoba-bizihotels",
+      "title": "ケンコバのほろ酔いビジホ泊 全国版「寝屋川市（大阪府）」",
+      "stationId": "bsasahi",
+      "start": "2026-12-03T22:30:00+09:00",
+      "end": "2026-12-03T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/business_hotel/",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "大阪府寝屋川市の宿泊と街歩きの回。"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261204-2100-darkside",
+      "seriesId": "official-series-darkside",
+      "title": "ダークサイドミステリー「人が消える！？神隠しから集団失踪まで恐怖の真相」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-04T21:00:00+09:00",
+      "end": "2026-12-04T22:00:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYwBlYeAAE",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "神隠しと集団失踪の伝説・怪異を検証する回。"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261205-1600-temariuta",
+      "seriesId": "chatgpt-nhkbs-akuma-no-temariuta-2026",
+      "title": "悪魔の手毬唄 前編",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T16:00:00+09:00",
+      "end": "2026-12-05T17:29:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZABlY_IAE",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "横溝正史原作ドラマの前編再放送。正式題に「悪魔」が入るため代表指定のオカルト分類。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261205-2200-kasuga-jibasen",
+      "seriesId": "chatgpt-series-kasuga-jibasen",
+      "title": "オードリー春日の知らない街で自腹せんべろ「東急東横線・祐天寺駅」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-05T22:00:00+09:00",
+      "end": "2026-12-05T22:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/28350_202612052200.html",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "祐天寺駅周辺の街歩きと飲食店紹介。"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261206-1845-oichi06",
+      "seriesId": "chatgpt-series-nhkbs-oichi-fushigi-gatari",
+      "title": "おいち不思議がたり（6）「こころの奥」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T18:45:00+09:00",
+      "end": "2026-12-06T19:30:00+09:00",
+      "genreIds": [
+        "ghost"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQBlZ-kAE",
+      "checkedAt": "2026-11-30T07:00:29+09:00",
+      "updatedAt": "2026-11-30T07:00:29+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "亡くなった人物の出現をめぐる証言が筋に関わる心霊題材の時代劇。実録ではない。"
     }
   ],
-  "updatedAt": "2026-11-26T09:42:05.198Z",
+  "updatedAt": "2026-11-30T07:00:29+09:00",
   "note": "Muse 11/12-18 reclassification: calendar midnight and inferred anime genre; uncertain composite held."
 }
