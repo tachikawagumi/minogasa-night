@@ -1,44 +1,47 @@
 {
-  "at": "2026-11-30T12:28:36+09:00",
-  "status": "published",
+  "at": "2026-11-30T12:56:46+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 319,
+  "publicPrograms": 337,
   "aiAccepted": 3,
   "aiHeld": 60,
   "batchId": "heartbeat-20261128T042441Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "muse-20261130-20261204-1930-nhk_bs",
-      "muse-20261130-20261205-2130-bsntv",
-      "muse-20261130-20261205-2300-nhk_bs",
-      "muse-20261130-20261205-2330-bstvtokyo",
-      "muse-20261130-20261206-1900-bs12",
-      "muse-20261130-20261206-2100-bstvtokyo"
+      "chatgpt-20261205-0535-nhk_bs",
+      "chatgpt-20261205-0615-nhk_bs",
+      "chatgpt-20261206-0930-nhk_bs",
+      "chatgpt-20261206-1600-bsasahi",
+      "chatgpt-20261206-1900-mx",
+      "chatgpt-20261206-2100-nhk_bs",
+      "chatgpt-20261206-2130-jcom_bs",
+      "chatgpt-20261206-2320-nhk_bs",
+      "muse-20261130-20261204-1300-nhk_bs",
+      "muse-20261130-20261204-1800-bs10",
+      "muse-20261130-20261204-1900-bs12",
+      "muse-20261130-20261204-1900-tvk",
+      "muse-20261130-20261204-1930-nhk_bsp4k",
+      "muse-20261130-20261205-1300-nhk_bsp4k",
+      "muse-20261130-20261205-2100-nhk_bsp4k",
+      "muse-20261130-20261206-1000-bsfuji",
+      "muse-20261130-20261206-1430-bs10",
+      "muse-20261130-20261206-1620-nhk_e",
+      "muse-20261130-20261206-1725-nhk_e"
     ],
     "scheduleChanged": [],
-    "genreChanged": [
-      "syobocal-718257",
-      "syobocal-718638",
-      "syobocal-718738",
-      "syobocal-720248"
-    ],
+    "genreChanged": [],
     "removed": [],
-    "expired": []
+    "expired": [
+      "muse-20261126-20261130-1230-nhk_bs"
+    ]
   },
   "counts": {
-    "added": 6,
+    "added": 19,
     "scheduleChanged": 0,
-    "genreChanged": 4,
+    "genreChanged": 0,
     "removed": 0,
-    "expired": 0
+    "expired": 1
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-11-30T12:29:02+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "0ff5204f44d3b010968e3043fe146d8125583d76ca89d6bc577b2256b63d4d68",
-    "programs": 319
-  }
+  "publicationVerified": false
 }
