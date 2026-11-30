@@ -1,12 +1,5 @@
 [
   {
-    "at": "2026-11-12T15:23:25+09:00",
-    "status": "failed",
-    "publicationVerified": false,
-    "error": "ValueError: 確認日時が未来",
-    "previousPublicPreserved": true
-  },
-  {
     "at": "2026-11-12T16:25:21+09:00",
     "status": "failed",
     "publicationVerified": false,
@@ -6954,5 +6947,69 @@
       "semanticSha256": "e80cd9a126cf1e6e61b50d84cf8c73f1f3498c84e3c363cc20eddd113a58d370",
       "programs": 310
     }
+  },
+  {
+    "at": "2026-11-30T12:26:29+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 313,
+    "aiAccepted": 3,
+    "aiHeld": 60,
+    "batchId": "heartbeat-20261128T042441Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "muse-20261130-20261130-2100-bstbs",
+        "muse-20261130-20261130-2200-bstbs",
+        "muse-20261130-20261201-2200-bsasahi",
+        "muse-20261130-20261202-2330-bs11",
+        "muse-20261130-20261203-1300-nhk_bs",
+        "muse-20261130-20261204-0900-nhk_bs",
+        "muse-20261130-20261204-2100-ntv",
+        "muse-20261130-20261205-0300-tvasahi",
+        "muse-20261130-20261205-0425-tvasahi",
+        "muse-20261130-20261205-1500-ntv",
+        "muse-20261130-20261205-1730-tvtokyo",
+        "muse-20261130-20261205-1900-bs12",
+        "muse-20261130-20261205-1900-bsntv",
+        "muse-20261130-20261206-1149-nhk_bs",
+        "muse-20261130-20261206-1400-nhk_bs",
+        "muse-20261130-20261206-1500-ntv",
+        "muse-20261130-20261206-1730-nhk_bs",
+        "muse-20261130-20261206-1845-bsntv",
+        "muse-20261130-20261206-2100-bstbs"
+      ],
+      "scheduleChanged": [],
+      "genreChanged": [
+        "syobocal-719901"
+      ],
+      "removed": [],
+      "expired": [
+        "muse-20261126-20261130-0730-mx",
+        "muse-20261126-20261130-0745-nhk_bs",
+        "muse-20261126-20261130-0800-bsyoshimoto",
+        "muse-20261126-20261130-0825-nhk_e",
+        "muse-20261126-20261130-0830-bsntv",
+        "muse-20261126-20261130-0845-nhk_e",
+        "muse-20261126-20261130-0855-bs10",
+        "muse-20261126-20261130-0900-bs10",
+        "muse-20261126-20261130-0955-nhk_g",
+        "muse-20261126-20261130-0955-tvasahi",
+        "muse-20261126-20261130-1000-nhk_bs",
+        "muse-20261126-20261130-1010-tvasahi",
+        "muse-20261126-20261130-1200-nhk_bs",
+        "muse-20261126-20261130-1200-nhk_e",
+        "muse-20261126-20261130-1200-tvtokyo",
+        "syobocal-726598"
+      ]
+    },
+    "counts": {
+      "added": 19,
+      "scheduleChanged": 0,
+      "genreChanged": 1,
+      "removed": 0,
+      "expired": 16
+    },
+    "publicationVerified": false
   }
 ]
