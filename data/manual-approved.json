@@ -29465,8 +29465,26 @@
       "updatedAt": "2026-11-30T12:58:37+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261205-1748-railway-archive",
+      "seriesId": "chatgpt-series-nhkbs-railway-archive",
+      "title": "発掘！鉄道お宝フィルム「東京〜北京」（昭和13）謎の英語版映画",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T17:48:00+09:00",
+      "end": "2026-12-05T17:53:00+09:00",
+      "genreIds": [
+        "railway"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-05",
+      "genreBasis": "昭和期の鉄道映像と満鉄特急「あじあ」を取り上げる回。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-01T07:05:15+09:00",
+      "updatedAt": "2026-12-01T07:05:15+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
-  "updatedAt": "2026-11-30T12:58:37+09:00",
+  "updatedAt": "2026-12-01T07:05:15+09:00",
   "note": "Muse 11/12-18 reclassification: calendar midnight and inferred anime genre; uncertain composite held."
 }
