@@ -29428,8 +29428,45 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "J1の試合結果とプレーを紹介。"
+    },
+    {
+      "id": "muse-20261130-20261203-1900-bs10",
+      "seriesId": "muse-series-bs10-fullinnings",
+      "title": "フルイニングス！ 大谷翔平20歳 伝説のバースデーゲーム",
+      "stationId": "bs10",
+      "start": "2026-12-03T19:00:00+09:00",
+      "end": "2026-12-03T22:30:00+09:00",
+      "genreIds": [
+        "baseball"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYgDIVI0AE",
+      "genreBasis": "2014年のロッテ対日本ハム戦を振り返る。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-11-30T12:58:37+09:00",
+      "updatedAt": "2026-11-30T12:58:37+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261130-20261206-1605-fuji",
+      "seriesId": "muse-series-fuji-oshiro-tours",
+      "title": "おしろツアーズ リアルを深掘り！オモシロ名城旅",
+      "stationId": "fuji",
+      "start": "2026-12-06T16:05:00+09:00",
+      "end": "2026-12-06T17:20:00+09:00",
+      "genreIds": [
+        "architecture",
+        "travel"
+      ],
+      "sourceUrl": "https://tk.tokai-tv.com/bangumi/variety/oshirotours/",
+      "genreBasis": "金沢城と彦根城を巡り、門や城の防御の工夫を紹介。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-11-30T12:58:37+09:00",
+      "updatedAt": "2026-11-30T12:58:37+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
-  "updatedAt": "2026-11-30T12:56:16+09:00",
+  "updatedAt": "2026-11-30T12:58:37+09:00",
   "note": "Muse 11/12-18 reclassification: calendar midnight and inferred anime genre; uncertain composite held."
 }
