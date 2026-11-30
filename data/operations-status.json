@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-11-30T12:59:24.330444+09:00",
+  "observedAt": "2026-11-30T16:01:28.481170+09:00",
   "targetWindow": {
     "start": "2026-11-30T00:00:00+09:00",
     "endExclusive": "2026-12-07T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 3,
-    "newPublic": 2,
+    "newPublic": 0,
     "publicationStatus": "published",
-    "hoursSinceResearch": 47.52,
+    "hoursSinceResearch": 50.55,
     "targetWindowStart": "2026-11-28T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-05T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-11-30T12:58:56+09:00",
+  "lastAnimeSuccessAt": "2026-11-30T16:01:02+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-11-30T12:58:56+09:00",
+    "at": "2026-11-30T16:01:02+09:00",
     "counts": {
-      "added": 2,
+      "added": 0,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
-      "expired": 0
+      "expired": 4
     }
   },
   "lastActions": {
-    "runId": "46350337153",
-    "event": "push",
-    "observedAt": "2026-11-30T12:59:24.330444+09:00",
+    "runId": "46370509033",
+    "event": "schedule",
+    "observedAt": "2026-11-30T16:01:28.481170+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-11-30T12:59:24+09:00",
+    "verifiedAt": "2026-11-30T16:01:28+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "15ae100c819e66f4c6476939def726ae7ae8b93ff704d6d431d840c1e45bbf7c"
+    "semanticSha256": "45012f17f9313029087e753f1d4521a21308141a188147ad1eb7e0cbdd1bbda8"
   },
   "genreCoverage": [
     {
@@ -70,7 +70,7 @@
     {
       "genreId": "movie",
       "name": "映画",
-      "programs": 27,
+      "programs": 25,
       "lastStart": "2026-12-06T21:30:00+09:00"
     },
     {
@@ -118,7 +118,7 @@
     {
       "genreId": "dance",
       "name": "ダンス",
-      "programs": 8,
+      "programs": 7,
       "lastStart": "2026-12-02T14:59:00+09:00"
     },
     {
@@ -148,7 +148,7 @@
     {
       "genreId": "health",
       "name": "健康",
-      "programs": 13,
+      "programs": 12,
       "lastStart": "2026-12-02T20:30:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": null
     }
   ],
-  "publicPrograms": 339,
+  "publicPrograms": 335,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",

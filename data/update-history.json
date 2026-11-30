@@ -1,40 +1,5 @@
 [
   {
-    "at": "2026-11-12T16:38:49+09:00",
-    "status": "published",
-    "animeSuccess": true,
-    "publicPrograms": 684,
-    "aiAccepted": 0,
-    "aiHeld": 60,
-    "batchId": "phase15-interactive-20261029",
-    "researchExecutionContext": "interactive_preflight",
-    "diff": {
-      "added": [
-        "muse-candidate-27-14-900",
-        "muse-candidate-41-14-2200"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": []
-    },
-    "counts": {
-      "added": 2,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 0
-    },
-    "publicationVerified": true,
-    "verification": {
-      "verifiedAt": "2026-11-12T16:39:19+09:00",
-      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-      "httpStatus": 200,
-      "semanticSha256": "12f00c0a06dc44ed2ad9b3418a3975bb8717e9993a7757edc98c11593c951810",
-      "programs": 684
-    }
-  },
-  {
     "at": "2026-11-12T17:23:43+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -6447,5 +6412,42 @@
       "expired": 4
     },
     "publicationVerified": false
+  },
+  {
+    "at": "2026-11-30T16:01:02+09:00",
+    "status": "published",
+    "animeSuccess": true,
+    "publicPrograms": 335,
+    "aiAccepted": 3,
+    "aiHeld": 60,
+    "batchId": "heartbeat-20261128T042441Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-20261126-20261130-1300-nhk_bs",
+        "muse-20261126-20261130-1340-tvtokyo",
+        "muse-20261126-20261130-1355-nhk_g",
+        "muse-20261126-20261130-1459-bs10"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 4
+    },
+    "publicationVerified": true,
+    "verification": {
+      "verifiedAt": "2026-11-30T16:01:28+09:00",
+      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+      "httpStatus": 200,
+      "semanticSha256": "45012f17f9313029087e753f1d4521a21308141a188147ad1eb7e0cbdd1bbda8",
+      "programs": 335
+    }
   }
 ]
