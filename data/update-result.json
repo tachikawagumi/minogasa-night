@@ -1,71 +1,37 @@
 {
-  "at": "2026-11-30T12:26:29+09:00",
-  "status": "published",
+  "at": "2026-11-30T12:28:36+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 313,
+  "publicPrograms": 319,
   "aiAccepted": 3,
   "aiHeld": 60,
   "batchId": "heartbeat-20261128T042441Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "muse-20261130-20261130-2100-bstbs",
-      "muse-20261130-20261130-2200-bstbs",
-      "muse-20261130-20261201-2200-bsasahi",
-      "muse-20261130-20261202-2330-bs11",
-      "muse-20261130-20261203-1300-nhk_bs",
-      "muse-20261130-20261204-0900-nhk_bs",
-      "muse-20261130-20261204-2100-ntv",
-      "muse-20261130-20261205-0300-tvasahi",
-      "muse-20261130-20261205-0425-tvasahi",
-      "muse-20261130-20261205-1500-ntv",
-      "muse-20261130-20261205-1730-tvtokyo",
-      "muse-20261130-20261205-1900-bs12",
-      "muse-20261130-20261205-1900-bsntv",
-      "muse-20261130-20261206-1149-nhk_bs",
-      "muse-20261130-20261206-1400-nhk_bs",
-      "muse-20261130-20261206-1500-ntv",
-      "muse-20261130-20261206-1730-nhk_bs",
-      "muse-20261130-20261206-1845-bsntv",
-      "muse-20261130-20261206-2100-bstbs"
+      "muse-20261130-20261204-1930-nhk_bs",
+      "muse-20261130-20261205-2130-bsntv",
+      "muse-20261130-20261205-2300-nhk_bs",
+      "muse-20261130-20261205-2330-bstvtokyo",
+      "muse-20261130-20261206-1900-bs12",
+      "muse-20261130-20261206-2100-bstvtokyo"
     ],
     "scheduleChanged": [],
     "genreChanged": [
-      "syobocal-719901"
+      "syobocal-718257",
+      "syobocal-718638",
+      "syobocal-718738",
+      "syobocal-720248"
     ],
     "removed": [],
-    "expired": [
-      "muse-20261126-20261130-0730-mx",
-      "muse-20261126-20261130-0745-nhk_bs",
-      "muse-20261126-20261130-0800-bsyoshimoto",
-      "muse-20261126-20261130-0825-nhk_e",
-      "muse-20261126-20261130-0830-bsntv",
-      "muse-20261126-20261130-0845-nhk_e",
-      "muse-20261126-20261130-0855-bs10",
-      "muse-20261126-20261130-0900-bs10",
-      "muse-20261126-20261130-0955-nhk_g",
-      "muse-20261126-20261130-0955-tvasahi",
-      "muse-20261126-20261130-1000-nhk_bs",
-      "muse-20261126-20261130-1010-tvasahi",
-      "muse-20261126-20261130-1200-nhk_bs",
-      "muse-20261126-20261130-1200-nhk_e",
-      "muse-20261126-20261130-1200-tvtokyo",
-      "syobocal-726598"
-    ]
+    "expired": []
   },
   "counts": {
-    "added": 19,
+    "added": 6,
     "scheduleChanged": 0,
-    "genreChanged": 1,
+    "genreChanged": 4,
     "removed": 0,
-    "expired": 16
+    "expired": 0
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-11-30T12:26:57+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "e3bf002ecd70eec04568ba8afdc44f22cb380e7a9b97e400d4125bff350800b2",
-    "programs": 313
-  }
+  "publicationVerified": false
 }
