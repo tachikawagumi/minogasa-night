@@ -29082,8 +29082,354 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "受賞した平屋や吹き抜けの住宅を取材。"
+    },
+    {
+      "id": "muse-20261130-20261204-1300-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-プレミアムシネマ『縛り首の木』",
+      "title": "プレミアムシネマ「縛り首の木」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-04T13:00:00+09:00",
+      "end": "2026-12-04T14:49:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYwBlYq4AE",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "西部劇の長編映画。"
+    },
+    {
+      "id": "muse-20261130-20261204-1800-bs10",
+      "seriesId": "muse-series-bs10-舘ひろし シネマラウンジ『またまたあぶない刑事』",
+      "title": "舘ひろし シネマラウンジ「またまたあぶない刑事」",
+      "stationId": "bs10",
+      "start": "2026-12-04T18:00:00+09:00",
+      "end": "2026-12-04T20:20:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYwDITh0AE",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場作品の放送を含む映画枠。"
+    },
+    {
+      "id": "muse-20261130-20261204-1900-bs12",
+      "seriesId": "muse-series-bs12-『The Crossing ザ・クロッシング Part II』",
+      "title": "The Crossing／ザ・クロッシング PartⅡ",
+      "stationId": "bs12",
+      "start": "2026-12-04T19:00:00+09:00",
+      "end": null,
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.atpress.ne.jp/news/5112840?catsConversionApi=true&ct_1I61546c0e0IM827=15.2.365.DxAaqTPAPjkAIAW8.365.DwOIb02APjDZwyhy.DxAaqTPAPjkAIAW8.null",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "BS12の長編映画特集。"
+    },
+    {
+      "id": "muse-20261130-20261204-1900-tvk",
+      "seriesId": "muse-series-tvk-映画の時間「君の名は 第一部」",
+      "title": "映画の時間「君の名は 第一部」",
+      "stationId": "tvk",
+      "start": "2026-12-04T19:00:00+09:00",
+      "end": null,
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tvk-yokohama.com/company/PDF/tt2612.pdf",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "三部作の第一部の放送。"
+    },
+    {
+      "id": "muse-20261130-20261204-1930-nhk_bsp4k",
+      "seriesId": "chatgpt-series-nhkbs-oichi-fushigi-gatari",
+      "title": "おいち不思議がたり（5）「姉」",
+      "stationId": "nhk_bsp4k",
+      "start": "2026-12-04T19:30:00+09:00",
+      "end": "2026-12-04T20:13:00+09:00",
+      "genreIds": [
+        "ghost"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYwBlYhIBQ",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "亡くなった人の思いを感じ取る主人公の時代劇。"
+    },
+    {
+      "id": "chatgpt-20261205-0535-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-よみがえる新日本紀行「ミニ列車の走る峡−静岡県奥大井−」",
+      "title": "よみがえる新日本紀行「ミニ列車の走る峡－静岡県奥大井－」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T05:35:00+09:00",
+      "end": "2026-12-05T06:15:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/340/s1/2026-12-05",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "大井川沿いの鉄道をたどる。"
+    },
+    {
+      "id": "chatgpt-20261205-0615-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-中井精也の絶景！てつたび「茨城 大地を包む冬の光」",
+      "title": "中井精也の絶景！てつたび「茨城 大地を包む冬の光」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-05T06:15:00+09:00",
+      "end": "2026-12-05T07:15:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/340/s1/2026-12-05",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "茨城のローカル鉄道を巡る。"
+    },
+    {
+      "id": "muse-20261130-20261205-1300-nhk_bsp4k",
+      "seriesId": "muse-series-nhk_bsp4k-プレミアムシネマ『ナバロンの要塞』",
+      "title": "シネマ4K「ナバロンの要塞」",
+      "stationId": "nhk_bsp4k",
+      "start": "2026-12-05T13:00:00+09:00",
+      "end": null,
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://rokugajigoku.sakura.ne.jp/blog/?p=36579",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "4Kの長編映画枠。"
+    },
+    {
+      "id": "muse-20261130-20261205-2100-nhk_bsp4k",
+      "seriesId": "muse-series-nhk_bsp4k-プレミアムシネマ『ブレードランナー ファイナル・カット 4K版』",
+      "title": "ブレードランナー ファイナル・カット 4K版",
+      "stationId": "nhk_bsp4k",
+      "start": "2026-12-05T21:00:00+09:00",
+      "end": "2026-12-05T22:59:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://amass.jp/193139/",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "4K放送のSF映画。"
+    },
+    {
+      "id": "chatgpt-20261206-0930-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-よみがえる首里城8K 完全版",
+      "title": "よみがえる首里城8K 完全版",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T09:30:00+09:00",
+      "end": "2026-12-06T11:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-06",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "首里城正殿の復元を扱う。"
+    },
+    {
+      "id": "muse-20261130-20261206-1000-bsfuji",
+      "seriesId": "muse-series-bsfuji-鉄道伝説",
+      "title": "鉄道伝説 第88回「智頭急行」",
+      "stationId": "bsfuji",
+      "start": "2026-12-06T10:00:00+09:00",
+      "end": "2026-12-06T10:30:00+09:00",
+      "genreIds": [
+        "railway"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/tetsudoudensetsu/pub/index.html",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "智頭線の開通に至る歴史。"
+    },
+    {
+      "id": "muse-20261130-20261206-1430-bs10",
+      "seriesId": "muse-series-bs10-LiLiCoのLovin'Movies『鍵泥棒のメソッド』",
+      "title": "LiLiCoのLovin’Movies「鍵泥棒のメソッド」",
+      "stationId": "bs10",
+      "start": "2026-12-06T14:30:00+09:00",
+      "end": "2026-12-06T17:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQDITjkAE",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "長編映画を放送する映画枠。"
+    },
+    {
+      "id": "chatgpt-20261206-1600-bsasahi",
+      "seriesId": "muse-series-bsasahi-大改造！！劇的ビフォーアフター スペシャル",
+      "title": "大改造!!劇的ビフォーアフター スペシャル「毎日外食の家」",
+      "stationId": "bsasahi",
+      "start": "2026-12-06T16:00:00+09:00",
+      "end": "2026-12-06T18:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQCXLhsAE",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "古民家の住宅改修を扱う。"
+    },
+    {
+      "id": "muse-20261130-20261206-1620-nhk_e",
+      "seriesId": "muse-series-nhk_e-映画 おしりたんてい テントウムシいせきのなぞ",
+      "title": "映画 おしりたんてい テントウムシいせきのなぞ",
+      "stationId": "nhk_e",
+      "start": "2026-12-06T16:20:00+09:00",
+      "end": "2026-12-06T17:00:00+09:00",
+      "genreIds": [
+        "movie",
+        "anime"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/015/e1/2026-12-06",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場アニメの放送。"
+    },
+    {
+      "id": "muse-20261130-20261206-1725-nhk_e",
+      "seriesId": "muse-series-nhk_e-ゴーストライター2",
+      "title": "ゴーストライター2（13）「ゴーストライター その3」",
+      "stationId": "nhk_e",
+      "start": "2026-12-06T17:25:00+09:00",
+      "end": "2026-12-06T17:50:00+09:00",
+      "genreIds": [
+        "ghost"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/015/e1/2026-12-06",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "幽霊と本の世界が登場する子ども向けドラマ。"
+    },
+    {
+      "id": "chatgpt-20261206-1900-mx",
+      "seriesId": "muse-series-mx-映画『プリキュアオールスターズ みんなで歌う♪奇跡の魔法！』",
+      "title": "映画 プリキュアオールスターズ みんなで歌う♪奇跡の魔法！",
+      "stationId": "mx",
+      "start": "2026-12-06T19:00:00+09:00",
+      "end": "2026-12-06T20:20:00+09:00",
+      "genreIds": [
+        "movie",
+        "anime"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZVw4thIAM",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場版プリキュアの放送。"
+    },
+    {
+      "id": "chatgpt-20261206-2100-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-球辞苑〜プロ野球が100倍楽しくなるキーワードたち〜 8番打者",
+      "title": "球辞苑「8番打者」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T21:00:00+09:00",
+      "end": "2026-12-06T21:50:00+09:00",
+      "genreIds": [
+        "baseball"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQBlZ-4AE",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "打順と選手の役割を掘り下げるプロ野球特集。"
+    },
+    {
+      "id": "chatgpt-20261206-2130-jcom_bs",
+      "seriesId": "muse-series-jcom_bs-映画「海の沈黙」",
+      "title": "映画「海の沈黙」",
+      "stationId": "jcom_bs",
+      "start": "2026-12-06T21:30:00+09:00",
+      "end": "2026-12-06T23:45:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.jcom-bs.co.jp/program/page_pickup.php?p=202612062130",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "倉本聰の脚本による長編映画。"
+    },
+    {
+      "id": "chatgpt-20261206-2320-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-Jリーグタイム",
+      "title": "Jリーグタイム「J1 第18節」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T23:20:00+09:00",
+      "end": "2026-12-07T00:05:00+09:00",
+      "genreIds": [
+        "soccer"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-06",
+      "checkedAt": "2026-11-30T12:56:16+09:00",
+      "updatedAt": "2026-11-30T12:56:16+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "J1の試合結果とプレーを紹介。"
     }
   ],
-  "updatedAt": "2026-11-30T07:00:29+09:00",
+  "updatedAt": "2026-11-30T12:56:16+09:00",
   "note": "Muse 11/12-18 reclassification: calendar midnight and inferred anime genre; uncertain composite held."
 }
