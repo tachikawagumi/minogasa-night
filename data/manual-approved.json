@@ -28533,6 +28533,369 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "亡くなった人物の出現をめぐる証言が筋に関わる心霊題材の時代劇。実録ではない。"
+    },
+    {
+      "id": "muse-20261130-20261130-2100-bstbs",
+      "seriesId": "muse-series-bstbs-吉田類の酒場放浪記",
+      "title": "吉田類の酒場放浪記",
+      "stationId": "bstbs",
+      "start": "2026-11-30T21:00:00+09:00",
+      "end": "2026-11-30T22:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmXwChGKoAE",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "東高円寺の飲食店を訪ねる回。"
+    },
+    {
+      "id": "muse-20261130-20261130-2200-bstbs",
+      "seriesId": "muse-series-bstbs-町中華で飲ろうぜ",
+      "title": "町中華で飲ろうぜ",
+      "stationId": "bstbs",
+      "start": "2026-11-30T22:00:00+09:00",
+      "end": "2026-11-30T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/511505/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "山梨・甲府の飲食店を巡る。"
+    },
+    {
+      "id": "muse-20261130-20261201-2200-bsasahi",
+      "seriesId": "muse-series-bsasahi-バナナマン日村が歩く！ウォーキングのひむ太郎",
+      "title": "バナナマン日村が歩く！ウォーキングのひむ太郎",
+      "stationId": "bsasahi",
+      "start": "2026-12-01T22:00:00+09:00",
+      "end": "2026-12-01T22:30:00+09:00",
+      "genreIds": [
+        "travel",
+        "health"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYACXLNAAE",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "街歩きとウォーキングを扱う。"
+    },
+    {
+      "id": "muse-20261130-20261202-2330-bs11",
+      "seriesId": "muse-series-bs11-アニゲー☆イレブン！",
+      "title": "アニゲー☆イレブン！",
+      "stationId": "bs11",
+      "start": "2026-12-02T23:30:00+09:00",
+      "end": "2026-12-03T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.bs11.jp/anime/post-269/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "当該回は声優とアニメ、アニソンの話題。"
+    },
+    {
+      "id": "muse-20261130-20261203-1300-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-プレミアムシネマ『女が階段を上る時』",
+      "title": "女が階段を上る時",
+      "stationId": "nhk_bs",
+      "start": "2026-12-03T13:00:00+09:00",
+      "end": "2026-12-03T14:53:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-03",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "成瀬巳喜男監督の劇映画。"
+    },
+    {
+      "id": "muse-20261130-20261204-0900-nhk_bs",
+      "seriesId": "official-series-darkside",
+      "title": "ダークサイドミステリー「歴史の闇！ヒトラーは生きている？消えた遺体・UFO説」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-04T09:00:00+09:00",
+      "end": "2026-12-04T10:00:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/340/s1/2026-12-04",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "生存伝説とUFO説を検証する再放送。"
+    },
+    {
+      "id": "muse-20261130-20261204-2100-ntv",
+      "seriesId": "muse-series-ntv-金曜ロードショー「シザーハンズ」",
+      "title": "金曜ロードショー『シザーハンズ』",
+      "stationId": "ntv",
+      "start": "2026-12-04T21:00:00+09:00",
+      "end": "2026-12-04T23:09:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://kinro.ntv.co.jp/lineup/20261204",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ファンタジー映画の放送。"
+    },
+    {
+      "id": "muse-20261130-20261205-0300-tvasahi",
+      "seriesId": "muse-series-tvasahi-秘湯ロマン",
+      "title": "秘湯ロマン",
+      "stationId": "tvasahi",
+      "start": "2026-12-05T03:00:00+09:00",
+      "end": "2026-12-05T03:30:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261204_01058.html",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "群馬の温泉宿を訪ねる回。"
+    },
+    {
+      "id": "muse-20261130-20261205-0425-tvasahi",
+      "seriesId": "muse-series-tvasahi-渡辺篤史の建もの探訪「庭を包み込んだ大磯の平屋」",
+      "title": "渡辺篤史の建もの探訪「庭を包み込んだ大磯の平屋」",
+      "stationId": "tvasahi",
+      "start": "2026-12-05T04:25:00+09:00",
+      "end": "2026-12-05T04:50:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261204_01283.html",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "住宅の間取りと意匠を取材。"
+    },
+    {
+      "id": "muse-20261130-20261205-1500-ntv",
+      "seriesId": "muse-series-ntv-jt-cup",
+      "title": "ゴルフ日本シリーズJTカップ（第63回・第3日）",
+      "stationId": "ntv",
+      "start": "2026-12-05T15:00:00+09:00",
+      "end": "2026-12-05T16:25:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1018245/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "国内男子ゴルフの大会中継。"
+    },
+    {
+      "id": "muse-20261130-20261205-1730-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-THEフィッシング「大型グレと戯れる初冬 愛媛県日振島のウキフカセ釣り」",
+      "title": "THEフィッシング「愛媛県日振島のウキフカセ釣り」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-05T17:30:00+09:00",
+      "end": "2026-12-05T18:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/13037_202612051730.html",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "愛媛の磯でグレを狙う回。"
+    },
+    {
+      "id": "muse-20261130-20261205-1900-bs12",
+      "seriesId": "muse-series-bs12-土曜洋画劇場『ダーティハリー5』",
+      "title": "土曜洋画劇場『ダーティハリー5』",
+      "stationId": "bs12",
+      "start": "2026-12-05T19:00:00+09:00",
+      "end": "2026-12-05T20:50:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/788504/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇映画の吹替放送。"
+    },
+    {
+      "id": "muse-20261130-20261205-1900-bsntv",
+      "seriesId": "muse-series-bsntv-映画『四十七人の刺客』",
+      "title": "四十七人の刺客",
+      "stationId": "bsntv",
+      "start": "2026-12-05T19:00:00+09:00",
+      "end": "2026-12-05T21:30:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZACNRwYAE",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "忠臣蔵を題材とする劇映画。"
+    },
+    {
+      "id": "syobocal-719901",
+      "seriesId": "syobocal-title-8049",
+      "title": "恐怖コレクター",
+      "stationId": "nhk_g",
+      "start": "2026-12-05T23:45:00+09:00",
+      "end": "2026-12-06T00:10:00+09:00",
+      "genreIds": [
+        "anime",
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/epg/td?broad_cast_date=20261205&click_epg_in_menu=&ggm_group_id=42",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "都市伝説を題材にしたホラーアニメ。実話ではない。"
+    },
+    {
+      "id": "muse-20261130-20261206-1149-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-プレミアムシネマ『碁盤斬り』",
+      "title": "碁盤斬り",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T11:49:00+09:00",
+      "end": "2026-12-06T14:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-06",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "古典落語を原案とする劇映画。"
+    },
+    {
+      "id": "muse-20261130-20261206-1400-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-Jリーグ2026－27 J1第18節「広島×神戸」",
+      "title": "J1第18節「広島×神戸」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T14:00:00+09:00",
+      "end": "2026-12-06T16:00:00+09:00",
+      "genreIds": [
+        "soccer"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-06",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "J1リーグの試合中継。"
+    },
+    {
+      "id": "muse-20261130-20261206-1500-ntv",
+      "seriesId": "muse-series-ntv-jt-cup",
+      "title": "ゴルフ日本シリーズJTカップ（第63回・最終日）",
+      "stationId": "ntv",
+      "start": "2026-12-06T15:00:00+09:00",
+      "end": "2026-12-06T16:55:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1018245/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "国内男子ゴルフの最終日。"
+    },
+    {
+      "id": "muse-20261130-20261206-1730-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-釣りびと万歳「シーズン終盤 ルアーで挑む大アユ！〜横溝菜帆 静岡・狩野川〜」",
+      "title": "釣りびと万歳「ルアーで挑む大アユ」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-06T17:30:00+09:00",
+      "end": "2026-12-06T18:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/180/s1/2026-12-06",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "狩野川でのアユのルアー釣り。"
+    },
+    {
+      "id": "muse-20261130-20261206-1845-bsntv",
+      "seriesId": "muse-series-bsntv-映画『エンド・オブ・ホワイトハウス』",
+      "title": "エンド・オブ・ホワイトハウス",
+      "stationId": "bsntv",
+      "start": "2026-12-06T18:45:00+09:00",
+      "end": "2026-12-06T21:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1018427/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "アクション映画の放送。"
+    },
+    {
+      "id": "muse-20261130-20261206-2100-bstbs",
+      "seriesId": "muse-series-bstbs-永野映画CHANNEL『ファーゴ』",
+      "title": "永野映画CHANNEL『ファーゴ』",
+      "stationId": "bstbs",
+      "start": "2026-12-06T21:00:00+09:00",
+      "end": "2026-12-06T23:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bs.tbs.co.jp/movie/moviesun22/",
+      "checkedAt": "2026-11-30T12:25:55+09:00",
+      "updatedAt": "2026-11-30T12:25:55+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "映画シリーズの12月6日放送作品。"
     }
   ],
   "updatedAt": "2026-11-30T07:00:29+09:00",
