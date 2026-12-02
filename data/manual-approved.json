@@ -29483,6 +29483,25 @@
       "updatedAt": "2026-12-01T07:05:15+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261203-2100-nomitetsu",
+      "seriesId": "chatgpt-series-nhkbs-nomitetsu",
+      "title": "六角精児の呑み鉄本線・日本旅「冬・ほくほく線、えちごトキめき鉄道」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-03T21:00:00+09:00",
+      "end": "2026-12-03T22:00:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/239865/",
+      "genreBasis": "新潟の二つの鉄道路線を訪ねる紀行回。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T07:01:01+09:00",
+      "updatedAt": "2026-12-03T07:01:01+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
