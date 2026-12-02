@@ -913,6 +913,22 @@
       "additionalMonthlyCost": 0,
       "requiredAction": null,
       "actionsStartedAt": "2026-11-28T04:32:15Z"
+    },
+    {
+      "runId": "heartbeat-20261202T061516Z",
+      "automationId": "automation",
+      "executionContext": "scheduled_heartbeat",
+      "scheduledFor": null,
+      "triggerReceivedAt": "2026-12-02T15:14:57.347+09:00",
+      "startedAt": "2026-12-02T15:15:16+09:00",
+      "platformExecutionId": null,
+      "onTime": null,
+      "status": "started",
+      "searchStatus": "not_started",
+      "windowStart": "2026-12-02T00:00:00+09:00",
+      "windowEnd": "2026-12-09T00:00:00+09:00",
+      "scheduleObservation": "Wednesday trigger is outside Monday/Thursday 09:00. Matching scheduled occurrence and cause unknown; not proof of punctual unattended execution.",
+      "publicationVerified": false
     }
   ]
 }
