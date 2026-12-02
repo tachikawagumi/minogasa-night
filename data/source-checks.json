@@ -3322,6 +3322,1026 @@
         "局日付検索は4件のみ。完全網羅ではない"
       ],
       "animeApiQueried": false
+    },
+    {
+      "sourceId": "heartbeat-20261202T061516Z",
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "windowStart": "2026-12-02T00:00:00+09:00",
+      "windowEnd": "2026-12-09T00:00:00+09:00",
+      "research": [
+        {
+          "genreId": "ghost",
+          "route": "genre_or_program",
+          "query": "怪談 心霊 ダークサイドミステリー 放送 2026 12月2日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "ufo",
+          "route": "genre_or_program",
+          "query": "UFO 都市伝説 テレビ 番組 2026 12月4日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "movie",
+          "route": "genre_or_program",
+          "query": "site:tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/ \"2026/12/7\" 映画",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "horror_movie",
+          "route": "genre_or_program",
+          "query": "ホラー映画 地上波 無料BS 放送予定 2026 12月2日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "disney",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp ディズニー 特集 2026 12月 8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "usj",
+          "route": "genre_or_program",
+          "query": "USJ テレビ 特集 2026 12月2日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "big_eating",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp 有吉ゼミ デカ盛り 2026 12月7日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "onsen",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp 温泉 秘湯 2026 12月7日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "architecture",
+          "route": "genre_or_program",
+          "query": "建もの探訪 辰巳琢郎 家物語 放送 2026 12月5日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "ワールドトラックロード カーグラフィックTV 2026 12月 週間 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "dance",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp ダンス バレエ 2026 12月6日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "golf",
+          "route": "genre_or_program",
+          "query": "ゴルフサバイバル ゴルフ侍 Weekly女子ゴルフ 放送 2026 12月6日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "soccer",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp サッカー 無料 BS 2026 12月6日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "baseball",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp 野球 球辞苑 2026 12月6日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "fishing",
+          "route": "genre_or_program",
+          "query": "THEフィッシング 夢釣行 2026 12月5日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "health",
+          "route": "genre_or_program",
+          "query": "健康カプセル ゲンキの時間 主治医が見つかる診療所 2026 12月6日 12月7日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "travel",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp 旅 BS 2026 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "challenge",
+          "route": "genre_or_program",
+          "query": "逃走中 SASUKE 2026 12月2日 12月8日 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "anime",
+          "route": "genre_or_program",
+          "query": "アニメ 特番 映画 無料BS 2026 12月6日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "railway",
+          "route": "genre_or_program",
+          "query": "鉄道旅 妄想トレイン 2026 12月8日 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/ \"2026/12/8\" \"13:40\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/ \"2026/12/7\" \"20:00\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"ワールド・トラックロード\" \"2026\" \"12月\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"週刊バイクTV\" \"2026年12月2日\" \"12月6日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"おぎやはぎの愛車遍歴\" \"12月5日\" \"2026\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"所さんの世田谷ベース\" \"2026年12月5日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"クルマでいこう\" \"2026年12月6日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "winter_sports",
+          "route": "genre_or_program",
+          "query": "フィギュア グランプリファイナル 無料 放送 2026 12月 8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "golf",
+          "route": "genre_or_program",
+          "query": "site:tv-tokyo.co.jp \"2026/12/6\" \"ゴルフ侍\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "golf",
+          "route": "genre_or_program",
+          "query": "site:tv-tokyo.co.jp \"2026/12/6\" \"Ｗｅｅｋｌｙ女子ゴルフ\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "usj",
+          "route": "genre_or_program",
+          "query": "site:fujitv.co.jp \"2026年12月3日\" \"USJ\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "disney",
+          "route": "genre_or_program",
+          "query": "\"ヒルナンデス\" \"ディズニー\" \"2026年12月\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "ghost",
+          "route": "genre_or_program",
+          "query": "\"ほんとにあった怖い話\" \"2026年12月\" 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "ufo",
+          "route": "genre_or_program",
+          "query": "\"世界の何だコレ\" \"2026年12月2日\" 都市伝説",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "movie",
+          "route": "genre_or_program",
+          "query": "BS 映画 放送予定 2026 12月7日 12月8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "horror_movie",
+          "route": "genre_or_program",
+          "query": "site:tvguide.myjcom.jp ホラー 映画 2026 12月",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "big_eating",
+          "route": "genre_or_program",
+          "query": "\"デカ盛りハンター\" \"2026年12月\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "onsen",
+          "route": "genre_or_program",
+          "query": "\"秘湯ロマン\" \"2026年12月\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "architecture",
+          "route": "genre_or_program",
+          "query": "\"突撃！隣のスゴイ家\" \"2026/12/6\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "dance",
+          "route": "genre_or_program",
+          "query": "\"それSnow Manにやらせて下さい\" \"2026年12月4日\" ダンス",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "soccer",
+          "route": "genre_or_program",
+          "query": "\"KICK OFF! J\" \"2026年12月6日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "baseball",
+          "route": "genre_or_program",
+          "query": "\"里崎\" \"2026年12月\" テレビ 番組",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "fishing",
+          "route": "genre_or_program",
+          "query": "\"マグロ\" \"漁師\" \"2026年12月\" 番組",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "health",
+          "route": "genre_or_program",
+          "query": "\"きょうの健康\" \"2026年12月7日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "travel",
+          "route": "genre_or_program",
+          "query": "\"ブラタモリ\" \"2026年12月5日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "challenge",
+          "route": "genre_or_program",
+          "query": "\"SASUKEアイドル予選会2026\" \"12月6日\" 放送 時間",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "anime",
+          "route": "genre_or_program",
+          "query": "\"アニメ\" \"特番\" \"2026年12月8日\" BS",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "railway",
+          "route": "genre_or_program",
+          "query": "\"鉄オタ選手権\" \"2026年12月\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/ \"2026/12/8\" \"巨大マグロ\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "disney",
+          "route": "genre_or_program",
+          "query": "東京ディズニーリゾート 番組 2026年12月 4日 8日",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "horror_movie",
+          "route": "genre_or_program",
+          "query": "\"キャリー\" \"2026年12月7日\" 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "usj",
+          "route": "genre_or_program",
+          "query": "\"かまいまち\" \"12月3日\" \"フジテレビ\" \"2026\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:tv-tokyo.co.jp \"2026/12/8\" 番組 放送",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:bs4.jp \"2026年12月8日\" 番組",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:tv-tokyo.co.jp \"2026/12/2\" 番組",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "route": "station_date",
+          "query": "site:bs4.jp \"2026年12月2日\" 番組",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "car",
+          "route": "genre_or_program",
+          "query": "\"週刊バイクTV\" \"12月2日\" \"チバテレ\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "golf",
+          "route": "genre_or_program",
+          "query": "\"ゴルフサバイバル男\" \"2026年12月4日\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "golf",
+          "route": "genre_or_program",
+          "query": "\"ゴルフ交遊抄\" \"2026/12/6\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        },
+        {
+          "genreId": "horror_movie",
+          "route": "genre_or_program",
+          "query": "\"キャリー\" \"2026年12月7日\" \"BS松竹\"",
+          "tool": "web.run",
+          "status": "executed",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "windowStart": "2026-12-02T00:00:00+09:00",
+          "windowEnd": "2026-12-09T00:00:00+09:00"
+        }
+      ],
+      "verifiedFacts": [
+        {
+          "id": "official-tvtokyo-20261207-1340-flood",
+          "title": "デイ・アフター 首都水没",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T13:40:00+09:00",
+          "end": "2026-12-07T15:40:00+09:00",
+          "genreIds": [
+            "movie"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html",
+          "genreEvidence": {
+            "movie": "公式の日付付き個別映画枠。劇映画のため映画。災害を扱うだけでホラー分類にしない。"
+          }
+        },
+        {
+          "id": "official-tvtokyo-20261208-1340-killingseason",
+          "title": "キリングゲーム",
+          "stationId": "tvtokyo",
+          "start": "2026-12-08T13:40:00+09:00",
+          "end": "2026-12-08T15:40:00+09:00",
+          "genreIds": [
+            "movie"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html",
+          "genreEvidence": {
+            "movie": "公式の作品名・局・年月日・開始終了時刻を確認。劇映画であり、復讐や暴力の表現だけでホラー分類しない。"
+          }
+        },
+        {
+          "id": "official-tvtokyo-20261207-2000-shujii",
+          "title": "主治医が見つかる診療所",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T20:00:00+09:00",
+          "end": "2026-12-07T21:54:00+09:00",
+          "genreIds": [
+            "health"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html",
+          "genreEvidence": {
+            "health": "公式の当該回で感染症予防の情報を扱うと確認。健康分類。料理や相撲関係者が登場するだけで大食い・スポーツ分類にしない。"
+          }
+        },
+        {
+          "id": "official-tvtokyo-20261207-1825-you",
+          "title": "YOUは何しに日本へ？",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T18:25:00+09:00",
+          "end": "2026-12-07T20:00:00+09:00",
+          "genreIds": [
+            "travel"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html",
+          "genreEvidence": {
+            "travel": "当該回に訪日客の各地の観光と周遊を確認。旅行の企画であり旅分類。移動手段から車分類を付けない。"
+          }
+        },
+        {
+          "id": "official-bsntv-20261208-2100-mousoutrain",
+          "title": "友近・礼二の妄想トレイン",
+          "stationId": "bsntv",
+          "start": "2026-12-08T21:00:00+09:00",
+          "end": "2026-12-08T21:54:00+09:00",
+          "genreIds": [
+            "travel",
+            "railway"
+          ],
+          "sourceUrl": "https://www.bs4.jp/mousou-train/",
+          "genreEvidence": {
+            "travel": "当該次回はくま川鉄道の車両・沿線の旅を扱うと確認。旅行と鉄道の双方が主題。温泉は一部訪問先なので温泉中心と断定しない。",
+            "railway": "当該次回はくま川鉄道の車両・沿線の旅を扱うと確認。旅行と鉄道の双方が主題。温泉は一部訪問先なので温泉中心と断定しない。"
+          }
+        },
+        {
+          "id": "official-bstvtokyo-20261206-0800-golf-samurai",
+          "title": "ゴルフ侍、見参！",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-06T08:00:00+09:00",
+          "end": "2026-12-06T09:00:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html",
+          "genreEvidence": {
+            "golf": "日付付きBSテレ東2K公式ページでプロとアマのゴルフ対戦を確認。4Kページの局名を2Kへ転記したものではない。"
+          }
+        },
+        {
+          "id": "official-tvtokyo-20261206-2325-weekly-women-golf",
+          "title": "Ｗｅｅｋｌｙ女子ゴルフ",
+          "stationId": "tvtokyo",
+          "start": "2026-12-06T23:25:00+09:00",
+          "end": "2026-12-06T23:50:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html",
+          "genreEvidence": {
+            "golf": "公式の日付付きページに当該回23:25〜23:50を確認。通常日曜23:20という規則から推測せず、女子ゴルフ情報回として分類。編成変更の可能性あり。"
+          }
+        },
+        {
+          "id": "official-bstvtokyo-20261208-1900-maguro2024summer",
+          "title": "巨大マグロ戦争２０２４夏",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-08T19:00:00+09:00",
+          "end": "2026-12-08T21:00:00+09:00",
+          "genreIds": [
+            "fishing"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html",
+          "genreEvidence": {
+            "fishing": "BSテレ東2Kの日付付き公式枠で2026年12月8日の放送を確認。作品名の2024を放送年と混同しない。大間を含むマグロ漁が主題のため釣り分類。"
+          }
+        },
+        {
+          "id": "official-bstvtokyo-20261206-0730-golf-koyusho",
+          "title": "ゴルフ交遊抄",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-06T07:30:00+09:00",
+          "end": "2026-12-06T08:00:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html",
+          "genreEvidence": {
+            "golf": "公式の日付付き回にゴルフの実技対決を確認。元野球選手の出演だけで野球ジャンルへ分類しない。"
+          }
+        }
+      ],
+      "heldCandidates": [
+        {
+          "title": "かまいまち（大阪・USJ特集候補）",
+          "claimedStation": "フジテレビ",
+          "claimedStart": "2026-12-03T19:00:00+09:00",
+          "candidateGenreIds": [
+            "usj"
+          ],
+          "sourceUrl": "https://thetv.jp/program/selection/201/",
+          "otherSourceUrl": "https://thetv.jp/program/0001046057/55/",
+          "decision": "hold",
+          "holdReasons": [
+            "第三者ページ間で19時と20時の表示差。",
+            "取得元ホストは本定期タスクが個別審査を追加できる既存2ポリシーのhosts外。ホスト許可を勝手に拡張しない。"
+          ],
+          "verificationKind": "third_party_schedule"
+        },
+        {
+          "title": "SASUKEアイドル予選会2026 激闘の舞台裏完全密着SP",
+          "claimedStation": "BS-TBS",
+          "claimedStart": "2026-12-06T23:00:00+09:00",
+          "candidateGenreIds": [
+            "challenge"
+          ],
+          "sourceUrl": "https://www.tbs.co.jp/sasuke_rising/archive/20261123/index.html",
+          "decision": "hold",
+          "holdReasons": [
+            "検索索引では予選会の記事だが、実際に開いた本文は12/23・24の本大会告知。矛盾を解消せず同URLの確認済み枠にしない。",
+            "別の公式Topics記事とBS-TBSページは既存2ポリシーのhosts外であり審査範囲を拡張しない。"
+          ],
+          "verificationKind": "official_index_with_body_conflict"
+        },
+        {
+          "title": "週刊バイクTV",
+          "claimedStation": "チバテレ1",
+          "claimedStart": "2026-12-02T22:30:00+09:00",
+          "candidateGenreIds": [
+            "car"
+          ],
+          "sourceUrl": "https://bangumi.org/tv_events/AmYWw4RiQAM",
+          "decision": "hold",
+          "holdReasons": [
+            "日付・局・回内容は第三者索引で確認したが、公開審査の既存hosts外。番組表の転載許諾を新設しない。"
+          ],
+          "verificationKind": "third_party_schedule"
+        }
+      ],
+      "regularTracking": [
+        {
+          "id": "official-series-darkside",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-2b9729b602a554921245711f",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-goodbadugly",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-6e7ae420f07f3d52fe994dac",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "phase8-psycho-20261031-series",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-678637e17660ff2b470c34a2",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-yuttari-onsen",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-58eeda6e1ef87d058531e872",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-8a36a321d3c0ae6bfcc29cb7",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-fordvferrari",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-kballet-documentary",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-itadakinosakie",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-kickoffj",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-thefishing",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-3244aed9715be5c50feea624",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-nippon-burari-tetsudotabi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-31753a9bb8c06a95daadfac6",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-pokedoko",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-77e6d8a7ebb52e4f1d6edcbf",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-e9379c64da74b078c063eca6",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-mousoutrain",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-weekly-women-golf",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-142a8e1007439f2e224e685c",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-cc47d22fd1c283c6874694ce",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-mitsubishi-ladies2026",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-golf-samurai",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-golf-koyusho",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-vantelin-tokai-classic2026",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-akane-golf",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-survival",
+          "result": "weekly_pattern_only_no_new_slot_generated"
+        },
+        {
+          "id": "regular-golf-survival-men",
+          "result": "dated_episode_seen_start_time_not_independently_verified"
+        },
+        {
+          "id": "regular-golf-triplematch",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-nobishiro",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-madame",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-overseas",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-nandakore",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-disney-hirunandes",
+          "result": "past_features_only_current_feature_unverified"
+        },
+        {
+          "id": "regular-disney-kinro",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-usj-hirunandes",
+          "result": "no_current_episode_verified"
+        },
+        {
+          "id": "regular-usj-adomachi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-big-ariyoshizemi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-big-dekamori",
+          "result": "non_target_region_results_only"
+        },
+        {
+          "id": "regular-baseball-japanseries",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-baseball-satozaki",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-fishing-hyakkei",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-architecture-tatemono",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-health-kyonokenko",
+          "result": "dated_content_seen_start_time_unverified"
+        },
+        {
+          "id": "regular-rail-tetsuota",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-challenge-tosochu",
+          "result": "no_current_slot_verified"
+        },
+        {
+          "id": "regular-challenge-sasuke",
+          "result": "index_and_opened_article_conflict_hold"
+        },
+        {
+          "id": "regular-car-truckroad",
+          "result": "searched_no_current_dated_slot_verified"
+        },
+        {
+          "id": "regular-car-aisya-henreki",
+          "result": "dated_slot_existing_duplicate"
+        },
+        {
+          "id": "regular-car-setagaya-base",
+          "result": "dated_episode_not_vehicle_central"
+        },
+        {
+          "id": "regular-car-kurumadeikou",
+          "result": "tvk_only_not_submitted"
+        },
+        {
+          "id": "regular-car-weekly-bike-tv",
+          "result": "third_party_dated_source_outside_task_policy"
+        },
+        {
+          "id": "regular-movie-nagano-channel",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-winter-figure-grand-prix",
+          "result": "final_20261210_outside_window"
+        }
+      ],
+      "limitations": [
+        "全定番の個別追跡のうち未実施はregularTrackingへ明記。",
+        "71内部項目のすべてを個別に検索したものではない。",
+        "Bは7検索で、番組表全体の収集は実施しない。"
+      ],
+      "animeApiQueried": false,
+      "notes": [
+        "USJ0件は番組不存在の判断ではない。新候補は日時差と現行審査範囲で保留。",
+        "世田谷ベース12/5は歌謡曲制作が中心で車分類しない。",
+        "愛車遍歴12/5は特別編成21:30を確認し既存枠と重複。",
+        "冬季フィギュアの次の確認済み大会放送12/10は期間外。152chを通常局に読み替えない。"
+      ]
     }
   ]
 }

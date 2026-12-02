@@ -923,12 +923,260 @@
       "startedAt": "2026-12-02T15:15:16+09:00",
       "platformExecutionId": null,
       "onTime": null,
-      "status": "started",
-      "searchStatus": "not_started",
+      "status": "awaiting_validation",
+      "searchStatus": "completed_broad_search_partial_regular_tracking",
       "windowStart": "2026-12-02T00:00:00+09:00",
       "windowEnd": "2026-12-09T00:00:00+09:00",
       "scheduleObservation": "Wednesday trigger is outside Monday/Thursday 09:00. Matching scheduled occurrence and cause unknown; not proof of punctual unattended execution.",
-      "publicationVerified": false
+      "publicationVerified": false,
+      "regularTracking": [
+        {
+          "id": "official-series-darkside",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-2b9729b602a554921245711f",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-goodbadugly",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-6e7ae420f07f3d52fe994dac",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "phase8-psycho-20261031-series",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-678637e17660ff2b470c34a2",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-yuttari-onsen",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-58eeda6e1ef87d058531e872",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-8a36a321d3c0ae6bfcc29cb7",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-fordvferrari",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-kballet-documentary",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-itadakinosakie",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-kickoffj",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-thefishing",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-3244aed9715be5c50feea624",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "verified-series-nippon-burari-tetsudotabi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-31753a9bb8c06a95daadfac6",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-pokedoko",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-77e6d8a7ebb52e4f1d6edcbf",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-e9379c64da74b078c063eca6",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-mousoutrain",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-weekly-women-golf",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-142a8e1007439f2e224e685c",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-cc47d22fd1c283c6874694ce",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-mitsubishi-ladies2026",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-golf-samurai",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-golf-koyusho",
+          "result": "dated_future_slot_submitted"
+        },
+        {
+          "id": "official-series-vantelin-tokai-classic2026",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "official-series-akane-golf",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-survival",
+          "result": "weekly_pattern_only_no_new_slot_generated"
+        },
+        {
+          "id": "regular-golf-survival-men",
+          "result": "dated_episode_seen_start_time_not_independently_verified"
+        },
+        {
+          "id": "regular-golf-triplematch",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-nobishiro",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-madame",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-golf-overseas",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-nandakore",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-disney-hirunandes",
+          "result": "past_features_only_current_feature_unverified"
+        },
+        {
+          "id": "regular-disney-kinro",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-usj-hirunandes",
+          "result": "no_current_episode_verified"
+        },
+        {
+          "id": "regular-usj-adomachi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-big-ariyoshizemi",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-big-dekamori",
+          "result": "non_target_region_results_only"
+        },
+        {
+          "id": "regular-baseball-japanseries",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-baseball-satozaki",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-fishing-hyakkei",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-architecture-tatemono",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-health-kyonokenko",
+          "result": "dated_content_seen_start_time_unverified"
+        },
+        {
+          "id": "regular-rail-tetsuota",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-challenge-tosochu",
+          "result": "no_current_slot_verified"
+        },
+        {
+          "id": "regular-challenge-sasuke",
+          "result": "index_and_opened_article_conflict_hold"
+        },
+        {
+          "id": "regular-car-truckroad",
+          "result": "searched_no_current_dated_slot_verified"
+        },
+        {
+          "id": "regular-car-aisya-henreki",
+          "result": "dated_slot_existing_duplicate"
+        },
+        {
+          "id": "regular-car-setagaya-base",
+          "result": "dated_episode_not_vehicle_central"
+        },
+        {
+          "id": "regular-car-kurumadeikou",
+          "result": "tvk_only_not_submitted"
+        },
+        {
+          "id": "regular-car-weekly-bike-tv",
+          "result": "third_party_dated_source_outside_task_policy"
+        },
+        {
+          "id": "regular-movie-nagano-channel",
+          "result": "not_individually_rechecked_this_run"
+        },
+        {
+          "id": "regular-winter-figure-grand-prix",
+          "result": "final_20261210_outside_window"
+        }
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "queries": 60,
+      "genresSearched": 21,
+      "newCandidates": 9,
+      "discoveryContributions": {
+        "A_firstDiscovery": 6,
+        "B_firstDiscovery": 3,
+        "A_findings_reverifiedThroughB": 1
+      },
+      "scopeNote": "全20既存ジャンルで複数の実検索。現行設定の冬季スポーツも検索。定番57件の全件個別再確認は未達。",
+      "unsearchedScope": [
+        "全定番の個別追跡のうち未実施はregularTrackingへ明記。",
+        "71内部項目のすべてを個別に検索したものではない。",
+        "Bは7検索で、番組表全体の収集は実施しない。"
+      ],
+      "terminationReason": "複数回の広域・定番・局日付検索後、追加結果の中心が既存枠、対象外地域、有料CS、過去回へ移った。9件の新しい個別公式枠を検証して提出。未確認の定番・内部項目まで完了扱いしない。",
+      "unattendedOnTimeVerified": false,
+      "additionalMonthlyCost": 0
     }
   ]
 }

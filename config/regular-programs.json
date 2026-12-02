@@ -363,9 +363,9 @@
       "referenceUrls": [
         "https://www.bs4.jp/mousou-train/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
-      "lifecycle": "published_in_current_window",
-      "lastResult": "existing_published_reference",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
+      "lifecycle": "current_airing_confirmed",
+      "lastResult": "dated_future_slot_submitted",
       "searchCaution": "妄想トレイン等既存。鉄オタ選手権11/3候補は追加照合待ち。乗れない鉄道はBSテレ東4Kのみ確認、2Kへ勝手に転記しない。 既存公開枠参照であり将来回の確認ではない。"
     },
     {
@@ -380,9 +380,9 @@
       "referenceUrls": [
         "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202611/28032_202611012320.html"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "current_airing_confirmed",
-      "lastResult": "dated_airing_confirmed",
+      "lastResult": "dated_future_slot_submitted",
       "searchCaution": "日付付き次回放送ページで女子ゴルフ情報番組と日時を照合。"
     },
     {
@@ -448,9 +448,9 @@
       "referenceUrls": [
         "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202611/22378_202611010800.html"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "current_airing_confirmed",
-      "lastResult": "dated_airing_confirmed",
+      "lastResult": "dated_future_slot_submitted",
       "searchCaution": "BSテレ東2Kの日付付き公式ページの検索索引で番組名・局・2026/11/1 08:00〜09:00を確認。本文取得はCache miss、週間規則からの推定ではない。"
     },
     {
@@ -465,9 +465,9 @@
       "referenceUrls": [
         "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202611/24063_202611010730.html"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "current_airing_confirmed",
-      "lastResult": "dated_airing_confirmed",
+      "lastResult": "dated_future_slot_submitted",
       "searchCaution": "日付付き公式ページでゴルフの実技・技術助言を確認。ゲストの競技歴から別スポーツへ分類しない。"
     },
     {
@@ -516,9 +516,9 @@
       "referenceUrls": [
         "https://www.bs4.jp/golf_survival/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "held_independent_dated_source",
+      "lastResult": "weekly_pattern_only_no_new_slot_generated",
       "searchCaution": "10/30候補。公式は曜日・月の案内のみ。Gガイドだけを公開根拠にしない。"
     },
     {
@@ -533,9 +533,9 @@
       "referenceUrls": [
         "https://www.bs4.jp/golf_survival_men/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "held_independent_dated_source",
+      "lastResult": "dated_episode_seen_start_time_not_independently_verified",
       "searchCaution": "10/30候補。2024/11/1告知と2026年を混同しない。曜日から日時を生成しない。"
     },
     {
@@ -635,9 +635,9 @@
       "referenceUrls": [
         "https://www.ntv.co.jp/hirunan/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "no_window_episode_verified",
+      "lastResult": "past_features_only_current_feature_unverified",
       "searchCaution": "パーク情報番組・ヒルナンデス・作品を再検索。モアナ2は公式11/13、ムファサは11/6で期間外。検索断片の11/4を採用しない。"
     },
     {
@@ -670,9 +670,9 @@
       "referenceUrls": [
         "https://www.ntv.co.jp/hirunan/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "no_window_episode_verified",
+      "lastResult": "no_current_episode_verified",
       "searchCaution": "USJ/ユニバーサル/ヒルナンデス/パーク特集を再検索。過去特集・営業日案内は見つかるが対象回の局日時内容を確認できず。"
     },
     {
@@ -722,9 +722,9 @@
       "referenceUrls": [
         "https://www.tv-tokyo.co.jp/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "past_episode_only",
+      "lastResult": "non_target_region_results_only",
       "searchCaution": "検索で見つかった9/23予習復習回は過去。現在も毎週放送しているとは判定しない。"
     },
     {
@@ -805,9 +805,9 @@
       "referenceUrls": [
         "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/220/e1/2026-11-03"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "held_target_region",
+      "lastResult": "dated_content_seen_start_time_unverified",
       "searchCaution": "静岡Eテレの情報を東京の予定と無条件同一視しない。"
     },
     {
@@ -840,9 +840,9 @@
       "referenceUrls": [
         "https://www.fujitv.co.jp/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "no_window_airing_verified",
+      "lastResult": "no_current_slot_verified",
       "searchCaution": "過去特番や次回未定の情報から日時を作らない。"
     },
     {
@@ -857,9 +857,9 @@
       "referenceUrls": [
         "https://www.tbs.co.jp/"
       ],
-      "lastCheckedAt": "2026-10-29T14:42:05+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "no_window_airing_verified",
+      "lastResult": "index_and_opened_article_conflict_hold",
       "searchCaution": "年末など過去の慣例で今回の7日間へ登録しない。"
     },
     {
@@ -874,9 +874,9 @@
       "referenceUrls": [
         "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/340/s1/2026-10-29"
       ],
-      "lastCheckedAt": "2026-10-29T20:23:49+09:00",
-      "lifecycle": "past_airing_only",
-      "lastResult": "past_slot_third_party_confirmed_official_blocked",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
+      "lifecycle": "candidate_unconfirmed",
+      "lastResult": "searched_no_current_dated_slot_verified",
       "searchCaution": "10/29 18〜19時は第三者表で照合、開始時点20:05ですでに終了。公式はrobots制限で未照合。過去枠を未来へ動かさない。"
     },
     {
@@ -891,9 +891,9 @@
       "referenceUrls": [
         "https://www.bs4.jp/aisya_henreki/"
       ],
-      "lastCheckedAt": "2026-10-29T20:23:49+09:00",
-      "lifecycle": "current_airing_confirmed",
-      "lastResult": "window_airing_confirmed",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
+      "lifecycle": "candidate_unconfirmed",
+      "lastResult": "dated_slot_existing_duplicate",
       "searchCaution": "10/31の次回と21:00〜21:54、開発者を扱う回の内容を確認。"
     },
     {
@@ -908,9 +908,9 @@
       "referenceUrls": [
         "https://www.bsfuji.tv/tsb/"
       ],
-      "lastCheckedAt": "2026-10-29T20:23:49+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "held_date_and_episode_content",
+      "lastResult": "dated_episode_not_vehicle_central",
       "searchCaution": "車・バイクを扱う番組でも全回を車扱いしない。現行次回日時・内容未確認。"
     },
     {
@@ -923,9 +923,9 @@
       "referenceUrls": [
         "https://thetv.jp/program/0000813933/plot/"
       ],
-      "lastCheckedAt": "2026-10-29T20:23:49+09:00",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
       "lifecycle": "candidate_unconfirmed",
-      "lastResult": "outside_station_policy_tvk",
+      "lastResult": "tvk_only_not_submitted",
       "searchCaution": "11/1はtvk候補。対象地域で受信を保証しない局なので既存局方針では除外。"
     },
     {
@@ -940,9 +940,9 @@
       "referenceUrls": [
         "https://www.chiba-tv.com/program/detail/1010"
       ],
-      "lastCheckedAt": "2026-10-29T20:23:49+09:00",
-      "lifecycle": "current_airing_confirmed",
-      "lastResult": "window_airing_confirmed",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
+      "lifecycle": "candidate_unconfirmed",
+      "lastResult": "third_party_dated_source_outside_task_policy",
       "searchCaution": "11/4 22:30〜23:00、当該回の2車種インプレと千葉市内走行を確認。日曜再放送は個別日付未確認なので生成しない。"
     },
     {
@@ -974,9 +974,9 @@
       "referenceUrls": [
         "https://bangumi.org/tv_events/AmUAQoLi8AM"
       ],
-      "lastCheckedAt": "2026-11-09T21:09:00+09:00",
-      "lifecycle": "reference_only",
-      "lastResult": "Muse report 2026-11-15; individual airings must be confirmed",
+      "lastCheckedAt": "2026-12-02T06:20:31Z",
+      "lifecycle": "candidate_unconfirmed",
+      "lastResult": "final_20261210_outside_window",
       "searchCaution": "大会ごとに放送日時が異なる。参照登録のみで未来の放送枠は自動生成しない。"
     }
   ]

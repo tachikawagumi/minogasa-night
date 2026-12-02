@@ -168,7 +168,15 @@
         "https://www.chiba-tv.com/program/detail/1010",
         "https://www.bs4.jp/aisya_henreki/",
         "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612031340.html",
-        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612041340.html"
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612041340.html",
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html",
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html",
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html",
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html",
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html",
+        "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html",
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html",
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html"
       ],
       "permissionBasis": "independent_minimal_non_copyright_facts_not_site_license",
       "permissions": [],
@@ -560,6 +568,78 @@
           "outcome": "minimal_facts_only",
           "verificationKind": "official",
           "rationale": "通常の個別閲覧で最小の番組名・局・放送日時を独自整理。著作権表示を確認し紹介文・画像・出演者・表の配列を複製しない。既存個別事実審査の範囲で、包括的転載・自動大量取得の許諾とは扱わない。"
+        },
+        "heartbeat-20261202-official-tvtokyo-20261207-1340-flood": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-tvtokyo-20261208-1340-killingseason": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-tvtokyo-20261207-2000-shujii": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-tvtokyo-20261207-1825-you": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-bsntv-20261208-2100-mousoutrain": {
+          "sourceUrl": "https://www.bs4.jp/mousou-train/",
+          "termsUrl": "https://www.bs4.jp/mousou-train/",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-bstvtokyo-20261206-0800-golf-samurai": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-tvtokyo-20261206-2325-weekly-women-golf": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-bstvtokyo-20261208-1900-maguro2024summer": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
+        },
+        "heartbeat-20261202-official-bstvtokyo-20261206-0730-golf-koyusho": {
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html",
+          "termsUrl": "https://www.tv-tokyo.co.jp/index/company/link.html",
+          "checkedAt": "2026-12-02T06:20:31Z",
+          "outcome": "minimal_facts_only",
+          "verificationKind": "official",
+          "rationale": "既存の個別最小事実審査の範囲。通常閲覧で番組名・局・個別日時だけを独自整理し、紹介文・出演者・画像・表の構成は保存しない。著作権表示と既存条件を参照し、包括的転載許諾や大量取得の許可とは扱わない。"
         }
       },
       "conditions": [
