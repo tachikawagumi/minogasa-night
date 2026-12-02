@@ -4084,20 +4084,6 @@
             "別の公式Topics記事とBS-TBSページは既存2ポリシーのhosts外であり審査範囲を拡張しない。"
           ],
           "verificationKind": "official_index_with_body_conflict"
-        },
-        {
-          "title": "週刊バイクTV",
-          "claimedStation": "チバテレ1",
-          "claimedStart": "2026-12-02T22:30:00+09:00",
-          "candidateGenreIds": [
-            "car"
-          ],
-          "sourceUrl": "https://bangumi.org/tv_events/AmYWw4RiQAM",
-          "decision": "hold",
-          "holdReasons": [
-            "日付・局・回内容は第三者索引で確認したが、公開審査の既存hosts外。番組表の転載許諾を新設しない。"
-          ],
-          "verificationKind": "third_party_schedule"
         }
       ],
       "regularTracking": [
@@ -4341,7 +4327,51 @@
         "世田谷ベース12/5は歌謡曲制作が中心で車分類しない。",
         "愛車遍歴12/5は特別編成21:30を確認し既存枠と重複。",
         "冬季フィギュアの次の確認済み大会放送12/10は期間外。152chを通常局に読み替えない。"
-      ]
+      ],
+      "duplicateCandidates": [
+        {
+          "title": "週刊バイクTV",
+          "claimedStation": "チバテレ1",
+          "claimedStart": "2026-12-02T22:30:00+09:00",
+          "candidateGenreIds": [
+            "car"
+          ],
+          "sourceUrl": "https://bangumi.org/tv_events/AmYWw4RiQAM",
+          "decision": "duplicate",
+          "holdReasons": [],
+          "verificationKind": "third_party_schedule",
+          "existingId": "muse-20261126-20261202-2230-chiba",
+          "reason": "既存公開データと同局・同日時が一致。新規候補として公開しない。"
+        },
+        {
+          "title": "おぎやはぎの愛車遍歴",
+          "start": "2026-12-05T21:30:00+09:00",
+          "end": "2026-12-05T22:24:00+09:00",
+          "existingId": "muse-20261130-20261205-2130-bsntv",
+          "decision": "duplicate",
+          "sourceUrl": "https://www.bs4.jp/aisya_henreki/index.html"
+        }
+      ],
+      "publicationVerification": {
+        "inputCommit": "d69ed8d1a0d1c7f015deb4848da093e8cc0e4c2e",
+        "actionsRunId": 46824017112,
+        "verifiedAt": "2026-12-02T15:22:24+09:00",
+        "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+        "httpStatus": 200,
+        "semanticSha256": "9b6082d72b461ad68ee42579b4f6820372908665ccd03a3f844ebb4a517e98c9",
+        "programs": 221,
+        "newIds": [
+          "official-tvtokyo-20261207-1340-flood",
+          "official-tvtokyo-20261208-1340-killingseason",
+          "official-tvtokyo-20261207-2000-shujii",
+          "official-tvtokyo-20261207-1825-you",
+          "official-bsntv-20261208-2100-mousoutrain",
+          "official-bstvtokyo-20261206-0800-golf-samurai",
+          "official-tvtokyo-20261206-2325-weekly-women-golf",
+          "official-bstvtokyo-20261208-1900-maguro2024summer",
+          "official-bstvtokyo-20261206-0730-golf-koyusho"
+        ]
+      }
     }
   ]
 }

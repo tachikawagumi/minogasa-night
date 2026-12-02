@@ -923,12 +923,12 @@
       "startedAt": "2026-12-02T15:15:16+09:00",
       "platformExecutionId": null,
       "onTime": null,
-      "status": "awaiting_validation",
+      "status": "published_partial_regular_tracking",
       "searchStatus": "completed_broad_search_partial_regular_tracking",
       "windowStart": "2026-12-02T00:00:00+09:00",
       "windowEnd": "2026-12-09T00:00:00+09:00",
       "scheduleObservation": "Wednesday trigger is outside Monday/Thursday 09:00. Matching scheduled occurrence and cause unknown; not proof of punctual unattended execution.",
-      "publicationVerified": false,
+      "publicationVerified": true,
       "regularTracking": [
         {
           "id": "official-series-darkside",
@@ -1148,7 +1148,7 @@
         },
         {
           "id": "regular-car-weekly-bike-tv",
-          "result": "third_party_dated_source_outside_task_policy"
+          "result": "existing_slot_duplicate_after_feed_comparison"
         },
         {
           "id": "regular-movie-nagano-channel",
@@ -1176,7 +1176,121 @@
       ],
       "terminationReason": "複数回の広域・定番・局日付検索後、追加結果の中心が既存枠、対象外地域、有料CS、過去回へ移った。9件の新しい個別公式枠を検証して提出。未確認の定番・内部項目まで完了扱いしない。",
       "unattendedOnTimeVerified": false,
-      "additionalMonthlyCost": 0
+      "additionalMonthlyCost": 0,
+      "completedAt": "2026-12-02T15:24:26+09:00",
+      "commit": "d69ed8d1a0d1c7f015deb4848da093e8cc0e4c2e",
+      "githubWriteVerified": true,
+      "actionsRunId": 46824017112,
+      "actionsStartedAt": "2026-12-02T06:21:37Z",
+      "actionsConclusion": "success",
+      "newPublic": 9,
+      "updated": 0,
+      "duplicates": 2,
+      "held": 2,
+      "heldReasons": {
+        "source_policy_scope": 2,
+        "index_body_conflict": 1,
+        "schedule_conflict": 1
+      },
+      "pagesVerifiedAt": "2026-12-02T15:22:24+09:00",
+      "pagesSemanticSha256": "9b6082d72b461ad68ee42579b4f6820372908665ccd03a3f844ebb4a517e98c9",
+      "pagesHttpStatus": 200,
+      "publicPrograms": 221,
+      "publishedGenres": 14,
+      "feedDiffCounts": {
+        "added": 22,
+        "scheduleChanged": 0,
+        "genreChanged": 0,
+        "removed": 0,
+        "expired": 96
+      },
+      "normalDataProtection": {
+        "removed": 0,
+        "expired": 96,
+        "note": "減少分は終了済み枠の期限切れ処理。未確認候補で未来の既存枠を一括削除していない。"
+      },
+      "tests": {
+        "python": {
+          "total": 115,
+          "failed": 0
+        },
+        "android": {
+          "executed": false,
+          "physicalUiVerified": false,
+          "reason": "アプリ変更なし。公開JSONの厳密照合はActionsでHTTP200・ハッシュ一致を確認。実機表示は未確認。"
+        }
+      },
+      "automationUpdate": {
+        "id": "automation",
+        "updated": true,
+        "duplicateCreated": false,
+        "schedulePreserved": "Monday/Thursday 09:00 Asia/Tokyo",
+        "staleDateRemoved": "次回11/2",
+        "notificationPolicy": "failed_runs_only",
+        "onTimeGuarantee": false
+      },
+      "publicationContributions": [
+        {
+          "id": "official-tvtokyo-20261207-1340-flood",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "A"
+        },
+        {
+          "id": "official-tvtokyo-20261208-1340-killingseason",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "B",
+          "submittedRoute": "B"
+        },
+        {
+          "id": "official-tvtokyo-20261207-2000-shujii",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "B"
+        },
+        {
+          "id": "official-tvtokyo-20261207-1825-you",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "B",
+          "submittedRoute": "B"
+        },
+        {
+          "id": "official-bsntv-20261208-2100-mousoutrain",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "A"
+        },
+        {
+          "id": "official-bstvtokyo-20261206-0800-golf-samurai",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "A"
+        },
+        {
+          "id": "official-tvtokyo-20261206-2325-weekly-women-golf",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "A"
+        },
+        {
+          "id": "official-bstvtokyo-20261208-1900-maguro2024summer",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "B",
+          "submittedRoute": "B"
+        },
+        {
+          "id": "official-bstvtokyo-20261206-0730-golf-koyusho",
+          "newlyPublished": true,
+          "firstDiscoveryRoute": "A",
+          "submittedRoute": "A"
+        }
+      ],
+      "remainingIssues": [
+        "全定番57件の個別追跡は未完了。regularTrackingで未確認を区別。",
+        "USJ候補は放送開始時刻の出典差と現行審査hosts範囲が未解決。",
+        "SASUKE予選会候補は索引・実本文の矛盾と審査対象外ホストを未解決。",
+        "水曜日15:14の起動は月木09:00定刻実行の証拠ではない。"
+      ]
     }
   ]
 }
