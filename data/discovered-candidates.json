@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T07:06:09+09:00",
+  "checkedAt": "2026-12-02T15:21:55+09:00",
   "records": [
     {
       "id": "official-fuji-20261028-1900-nandakore",
@@ -3479,6 +3479,540 @@
         }
       },
       "origin": "heartbeat-20261128T042441Z"
+    },
+    {
+      "id": "official-tvtokyo-20261207-1340-flood",
+      "seriesId": "official-tvtokyo-20261207-1340-flood",
+      "title": "デイ・アフター 首都水没",
+      "stationId": "tvtokyo",
+      "start": "2026-12-07T13:40:00+09:00",
+      "end": "2026-12-07T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "公式の日付付き個別映画枠。劇映画のため映画。災害を扱うだけでホラー分類にしない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "movie": "公式の日付付き個別映画枠。劇映画のため映画。災害を扱うだけでホラー分類にしない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-tvtokyo-20261207-1340-flood",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-tvtokyo-20261207-1340-flood",
+          "seriesId": "official-tvtokyo-20261207-1340-flood",
+          "title": "デイ・アフター 首都水没",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T13:40:00+09:00",
+          "end": "2026-12-07T15:40:00+09:00",
+          "genreIds": [
+            "movie"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612071340.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-tvtokyo-20261208-1340-killingseason",
+      "seriesId": "official-tvtokyo-20261208-1340-killingseason",
+      "title": "キリングゲーム",
+      "stationId": "tvtokyo",
+      "start": "2026-12-08T13:40:00+09:00",
+      "end": "2026-12-08T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "公式の作品名・局・年月日・開始終了時刻を確認。劇映画であり、復讐や暴力の表現だけでホラー分類しない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "movie": "公式の作品名・局・年月日・開始終了時刻を確認。劇映画であり、復讐や暴力の表現だけでホラー分類しない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-tvtokyo-20261208-1340-killingseason",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-tvtokyo-20261208-1340-killingseason",
+          "seriesId": "official-tvtokyo-20261208-1340-killingseason",
+          "title": "キリングゲーム",
+          "stationId": "tvtokyo",
+          "start": "2026-12-08T13:40:00+09:00",
+          "end": "2026-12-08T15:40:00+09:00",
+          "genreIds": [
+            "movie"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612081340.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-tvtokyo-20261207-2000-shujii",
+      "seriesId": "official-series-shujii",
+      "title": "主治医が見つかる診療所",
+      "stationId": "tvtokyo",
+      "start": "2026-12-07T20:00:00+09:00",
+      "end": "2026-12-07T21:54:00+09:00",
+      "genreIds": [
+        "health"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "公式の当該回で感染症予防の情報を扱うと確認。健康分類。料理や相撲関係者が登場するだけで大食い・スポーツ分類にしない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "health": "公式の当該回で感染症予防の情報を扱うと確認。健康分類。料理や相撲関係者が登場するだけで大食い・スポーツ分類にしない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-tvtokyo-20261207-2000-shujii",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-tvtokyo-20261207-2000-shujii",
+          "seriesId": "official-series-shujii",
+          "title": "主治医が見つかる診療所",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T20:00:00+09:00",
+          "end": "2026-12-07T21:54:00+09:00",
+          "genreIds": [
+            "health"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/18440_202612072000.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-tvtokyo-20261207-1825-you",
+      "seriesId": "official-series-you-why-japan",
+      "title": "YOUは何しに日本へ？",
+      "stationId": "tvtokyo",
+      "start": "2026-12-07T18:25:00+09:00",
+      "end": "2026-12-07T20:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "当該回に訪日客の各地の観光と周遊を確認。旅行の企画であり旅分類。移動手段から車分類を付けない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "travel": "当該回に訪日客の各地の観光と周遊を確認。旅行の企画であり旅分類。移動手段から車分類を付けない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-tvtokyo-20261207-1825-you",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-tvtokyo-20261207-1825-you",
+          "seriesId": "official-series-you-why-japan",
+          "title": "YOUは何しに日本へ？",
+          "stationId": "tvtokyo",
+          "start": "2026-12-07T18:25:00+09:00",
+          "end": "2026-12-07T20:00:00+09:00",
+          "genreIds": [
+            "travel"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/22293_202612071825.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-bsntv-20261208-2100-mousoutrain",
+      "seriesId": "official-series-mousoutrain",
+      "title": "友近・礼二の妄想トレイン",
+      "stationId": "bsntv",
+      "start": "2026-12-08T21:00:00+09:00",
+      "end": "2026-12-08T21:54:00+09:00",
+      "genreIds": [
+        "travel",
+        "railway"
+      ],
+      "sourceUrl": "https://www.bs4.jp/mousou-train/",
+      "sourceUrls": [
+        "https://www.bs4.jp/mousou-train/"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "当該次回はくま川鉄道の車両・沿線の旅を扱うと確認。旅行と鉄道の双方が主題。温泉は一部訪問先なので温泉中心と断定しない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.bs4.jp/mousou-train/"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "travel": "当該次回はくま川鉄道の車両・沿線の旅を扱うと確認。旅行と鉄道の双方が主題。温泉は一部訪問先なので温泉中心と断定しない。",
+        "railway": "当該次回はくま川鉄道の車両・沿線の旅を扱うと確認。旅行と鉄道の双方が主題。温泉は一部訪問先なので温泉中心と断定しない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-bsntv-20261208-2100-mousoutrain",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-bsntv-20261208-2100-mousoutrain",
+          "seriesId": "official-series-mousoutrain",
+          "title": "友近・礼二の妄想トレイン",
+          "stationId": "bsntv",
+          "start": "2026-12-08T21:00:00+09:00",
+          "end": "2026-12-08T21:54:00+09:00",
+          "genreIds": [
+            "travel",
+            "railway"
+          ],
+          "sourceUrl": "https://www.bs4.jp/mousou-train/",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-bstvtokyo-20261206-0800-golf-samurai",
+      "seriesId": "official-series-golf-samurai",
+      "title": "ゴルフ侍、見参！",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-06T08:00:00+09:00",
+      "end": "2026-12-06T09:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "日付付きBSテレ東2K公式ページでプロとアマのゴルフ対戦を確認。4Kページの局名を2Kへ転記したものではない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "golf": "日付付きBSテレ東2K公式ページでプロとアマのゴルフ対戦を確認。4Kページの局名を2Kへ転記したものではない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-bstvtokyo-20261206-0800-golf-samurai",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-bstvtokyo-20261206-0800-golf-samurai",
+          "seriesId": "official-series-golf-samurai",
+          "title": "ゴルフ侍、見参！",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-06T08:00:00+09:00",
+          "end": "2026-12-06T09:00:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22378_202612060800.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-tvtokyo-20261206-2325-weekly-women-golf",
+      "seriesId": "official-series-weekly-women-golf",
+      "title": "Ｗｅｅｋｌｙ女子ゴルフ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-06T23:25:00+09:00",
+      "end": "2026-12-06T23:50:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "公式の日付付きページに当該回23:25〜23:50を確認。通常日曜23:20という規則から推測せず、女子ゴルフ情報回として分類。編成変更の可能性あり。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "golf": "公式の日付付きページに当該回23:25〜23:50を確認。通常日曜23:20という規則から推測せず、女子ゴルフ情報回として分類。編成変更の可能性あり。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-tvtokyo-20261206-2325-weekly-women-golf",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-tvtokyo-20261206-2325-weekly-women-golf",
+          "seriesId": "official-series-weekly-women-golf",
+          "title": "Ｗｅｅｋｌｙ女子ゴルフ",
+          "stationId": "tvtokyo",
+          "start": "2026-12-06T23:25:00+09:00",
+          "end": "2026-12-06T23:50:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612062325.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-bstvtokyo-20261208-1900-maguro2024summer",
+      "seriesId": "official-series-maguro-war",
+      "title": "巨大マグロ戦争２０２４夏",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-08T19:00:00+09:00",
+      "end": "2026-12-08T21:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "BSテレ東2Kの日付付き公式枠で2026年12月8日の放送を確認。作品名の2024を放送年と混同しない。大間を含むマグロ漁が主題のため釣り分類。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "fishing": "BSテレ東2Kの日付付き公式枠で2026年12月8日の放送を確認。作品名の2024を放送年と混同しない。大間を含むマグロ漁が主題のため釣り分類。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-bstvtokyo-20261208-1900-maguro2024summer",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-bstvtokyo-20261208-1900-maguro2024summer",
+          "seriesId": "official-series-maguro-war",
+          "title": "巨大マグロ戦争２０２４夏",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-08T19:00:00+09:00",
+          "end": "2026-12-08T21:00:00+09:00",
+          "genreIds": [
+            "fishing"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22098_202612081900.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
+    },
+    {
+      "id": "official-bstvtokyo-20261206-0730-golf-koyusho",
+      "seriesId": "official-series-golf-koyusho",
+      "title": "ゴルフ交遊抄",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-06T07:30:00+09:00",
+      "end": "2026-12-06T08:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html",
+      "sourceUrls": [
+        "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html"
+      ],
+      "checkedAt": "2026-12-02T06:20:31Z",
+      "discoveredAt": "2026-12-02T06:20:31Z",
+      "lastAttemptAt": "2026-12-02T06:20:31Z",
+      "classification": {
+        "level": "clear",
+        "basis": "公式の日付付き回にゴルフの実技対決を確認。元野球選手の出演だけで野球ジャンルへ分類しない。"
+      },
+      "decision": "eligible",
+      "holdReasons": [],
+      "officialVerification": {
+        "title": true,
+        "station": true,
+        "datetime": true,
+        "content": true,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html"
+      },
+      "sourcePolicyId": "reviewed_independent_facts",
+      "genreEvidence": {
+        "golf": "公式の日付付き回にゴルフの実技対決を確認。元野球選手の出演だけで野球ジャンルへ分類しない。"
+      },
+      "acquisitionMethod": "ai_web_reference",
+      "factUseReview": {
+        "reviewId": "heartbeat-20261202-official-bstvtokyo-20261206-0730-golf-koyusho",
+        "checkedAt": "2026-12-02T06:20:31Z",
+        "method": "ai_web_reference",
+        "minimalFactsOnly": true,
+        "noContentCopied": true,
+        "bulkAccess": false,
+        "accountServiceUsed": false,
+        "facts": {
+          "id": "official-bstvtokyo-20261206-0730-golf-koyusho",
+          "seriesId": "official-series-golf-koyusho",
+          "title": "ゴルフ交遊抄",
+          "stationId": "bstvtokyo",
+          "start": "2026-12-06T07:30:00+09:00",
+          "end": "2026-12-06T08:00:00+09:00",
+          "genreIds": [
+            "golf"
+          ],
+          "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612060730.html",
+          "operation": "upsert"
+        }
+      },
+      "origin": "heartbeat-20261202T061516Z"
     }
   ]
 }

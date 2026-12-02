@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-01T07:06:09+09:00",
+  "checkedAt": "2026-12-02T15:21:55+09:00",
   "inputCounts": {
-    "A": 5,
-    "B": 11
+    "A": 10,
+    "B": 15
   },
   "duplicates": 2,
   "held": [],
@@ -50,6 +50,33 @@
     ],
     "official-bsasahi-20261203-2300-cgtv": [
       "A"
+    ],
+    "official-tvtokyo-20261207-1340-flood": [
+      "A"
+    ],
+    "official-tvtokyo-20261208-1340-killingseason": [
+      "B"
+    ],
+    "official-tvtokyo-20261207-2000-shujii": [
+      "B"
+    ],
+    "official-tvtokyo-20261207-1825-you": [
+      "B"
+    ],
+    "official-bsntv-20261208-2100-mousoutrain": [
+      "A"
+    ],
+    "official-bstvtokyo-20261206-0800-golf-samurai": [
+      "A"
+    ],
+    "official-tvtokyo-20261206-2325-weekly-women-golf": [
+      "A"
+    ],
+    "official-bstvtokyo-20261208-1900-maguro2024summer": [
+      "B"
+    ],
+    "official-bstvtokyo-20261206-0730-golf-koyusho": [
+      "A"
     ]
   },
   "acceptedInputIds": [
@@ -58,14 +85,23 @@
     "official-bsntv-20261031-1700-yumetyoko",
     "official-bsntv-20261031-1800-italy",
     "official-bsntv-20261031-2100-aisya-henreki",
+    "official-bsntv-20261208-2100-mousoutrain",
     "official-bstvtokyo-20261101-1430-airwalk-special",
     "official-bstvtokyo-20261101-2230-gaia",
+    "official-bstvtokyo-20261206-0730-golf-koyusho",
+    "official-bstvtokyo-20261206-0800-golf-samurai",
+    "official-bstvtokyo-20261208-1900-maguro2024summer",
     "official-chiba-20261104-2230-weekly-bike-tv",
     "official-tbs-20261101-1800-heritage",
     "official-tvtokyo-20261031-1830-degawacharging",
     "official-tvtokyo-20261101-1830-private-rail-special",
     "official-tvtokyo-20261103-1200-ai-sama-special",
     "official-tvtokyo-20261203-1340-kellysheroes",
-    "official-tvtokyo-20261204-1340-rampage"
+    "official-tvtokyo-20261204-1340-rampage",
+    "official-tvtokyo-20261206-2325-weekly-women-golf",
+    "official-tvtokyo-20261207-1340-flood",
+    "official-tvtokyo-20261207-1825-you",
+    "official-tvtokyo-20261207-2000-shujii",
+    "official-tvtokyo-20261208-1340-killingseason"
   ]
 }
