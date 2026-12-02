@@ -1,6 +1,6 @@
 {
   "at": "2026-12-02T15:21:55+09:00",
-  "status": "prepared",
+  "status": "published",
   "animeSuccess": true,
   "publicPrograms": 221,
   "aiAccepted": 9,
@@ -141,5 +141,12 @@
     "removed": 0,
     "expired": 96
   },
-  "publicationVerified": false
+  "publicationVerified": true,
+  "verification": {
+    "verifiedAt": "2026-12-02T15:22:24+09:00",
+    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+    "httpStatus": 200,
+    "semanticSha256": "9b6082d72b461ad68ee42579b4f6820372908665ccd03a3f844ebb4a517e98c9",
+    "programs": 221
+  }
 }
