@@ -29502,6 +29502,25 @@
       "updatedAt": "2026-12-03T07:01:01+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261209-2335-darkside",
+      "seriesId": "official-series-darkside",
+      "title": "ダークサイドミステリー「人が消える！？神隠しから集団失踪まで恐怖の真相」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-09T23:35:00+09:00",
+      "end": "2026-12-10T00:35:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmaABlbTEAE",
+      "checkedAt": "2026-12-03T00:04:26.766Z",
+      "updatedAt": "2026-12-03T00:04:26.766Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "神隠しの伝承と集団失踪、UFO誘拐説を検証する再放送。"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
