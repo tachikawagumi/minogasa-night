@@ -1,66 +1,5 @@
 [
   {
-    "at": "2026-11-23T07:36:06+09:00",
-    "status": "published",
-    "animeSuccess": true,
-    "publicPrograms": 341,
-    "aiAccepted": 0,
-    "aiHeld": 60,
-    "batchId": "phase15-interactive-20261029",
-    "researchExecutionContext": "interactive_preflight",
-    "diff": {
-      "added": [
-        "muse-20261123-20261123-1033-nhk_g",
-        "muse-20261123-20261123-1230-nhk_bs",
-        "muse-20261123-20261123-1600-nhk_g",
-        "muse-20261123-20261123-1800-nhk_e",
-        "muse-20261123-20261123-1830-nhk_e",
-        "muse-20261123-20261123-1840-nhk_e",
-        "muse-20261123-20261123-1900-nhk_bs",
-        "muse-20261123-20261123-2300-fuji",
-        "muse-20261123-20261123-2335-nhk_g",
-        "muse-20261123-20261123-2345-nhk_g",
-        "muse-20261123-20261124-0015-tvasahi",
-        "muse-20261123-20261124-0030-tvtokyo",
-        "muse-20261123-20261124-0100-nhk_bs",
-        "muse-20261123-20261125-2100-bsasahi",
-        "muse-20261123-20261126-2054-tbs",
-        "muse-20261123-20261128-0125-nhk_bs",
-        "muse-20261123-20261128-0155-nhk_bs",
-        "muse-20261123-20261128-1630-tvasahi",
-        "muse-20261123-20261128-1700-tvasahi",
-        "muse-20261123-20261128-1730-tvtokyo",
-        "muse-20261123-20261128-2000-nhk_e",
-        "muse-20261123-20261129-0630-ntv",
-        "muse-20261123-20261129-1330-nhk_bs",
-        "muse-20261123-20261129-1625-nhk_g",
-        "muse-20261123-20261129-1800-fuji"
-      ],
-      "scheduleChanged": [
-        "muse-20261119-20261123-2100-chiba",
-        "muse-20261119-20261124-0015-fuji"
-      ],
-      "genreChanged": [],
-      "removed": [],
-      "expired": []
-    },
-    "counts": {
-      "added": 25,
-      "scheduleChanged": 2,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 0
-    },
-    "publicationVerified": true,
-    "verification": {
-      "verifiedAt": "2026-11-23T07:36:37+09:00",
-      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-      "httpStatus": 200,
-      "semanticSha256": "23b3406f4873c592ca384617a5d2d235016b700f6df7b1eaac9e8a198b0bd50c",
-      "programs": 341
-    }
-  },
-  {
     "at": "2026-11-23T08:54:56+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -4364,5 +4303,46 @@
       "semanticSha256": "2b90a06b5a0634fd03a05c6818df80413851a6506abc832d8db937c0799bcdf2",
       "programs": 216
     }
+  },
+  {
+    "at": "2026-12-03T14:01:45+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 226,
+    "aiAccepted": 9,
+    "aiHeld": 63,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "muse-20261203-20261203-1930-nhk_bs",
+        "muse-20261203-20261203-1930-nhk_bsp4k",
+        "muse-20261203-20261203-2258-tvtokyo",
+        "muse-20261203-20261204-2230-chiba",
+        "muse-20261203-20261205-1030-fuji",
+        "muse-20261203-20261205-1200-bsasahi",
+        "muse-20261203-20261205-2100-tvk",
+        "muse-20261203-20261206-1500-tbs",
+        "muse-20261203-20261206-2130-bs11",
+        "muse-20261203-20261206-2200-tvk",
+        "muse-20261203-20261207-2200-bsfuji",
+        "muse-20261203-20261209-1900-bs12"
+      ],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-20261130-20261203-1300-nhk_bs",
+        "official-tvtokyo-20261203-1340-kellysheroes"
+      ]
+    },
+    "counts": {
+      "added": 12,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 2
+    },
+    "publicationVerified": false
   }
 ]

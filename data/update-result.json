@@ -1,49 +1,41 @@
 {
-  "at": "2026-12-03T11:48:13+09:00",
-  "status": "published",
+  "at": "2026-12-03T14:01:45+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 216,
+  "publicPrograms": 226,
   "aiAccepted": 9,
   "aiHeld": 63,
   "batchId": "heartbeat-20261202T061516Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "muse-20261203-20261203-1630-bs10",
-      "muse-20261203-20261203-1830-bsyoshimoto",
-      "muse-20261203-20261203-2000-chiba",
-      "muse-20261203-20261203-2030-tvk",
-      "muse-20261203-20261203-2100-tvk",
-      "muse-20261203-20261203-2300-bs10",
-      "muse-20261203-20261204-0225-fuji",
-      "muse-20261203-20261204-2200-bsntv",
-      "muse-20261203-20261206-1800-bs12",
-      "muse-20261203-20261206-2120-bs12",
-      "muse-20261203-20261207-1230-nhk_bs",
-      "muse-20261203-20261207-2200-bstbs",
-      "muse-20261203-20261208-1900-bs12",
-      "muse-20261203-20261209-0230-bs12",
-      "muse-20261203-20261209-1340-tvtokyo",
-      "muse-20261203-20261209-2000-tvk"
+      "muse-20261203-20261203-1930-nhk_bs",
+      "muse-20261203-20261203-1930-nhk_bsp4k",
+      "muse-20261203-20261203-2258-tvtokyo",
+      "muse-20261203-20261204-2230-chiba",
+      "muse-20261203-20261205-1030-fuji",
+      "muse-20261203-20261205-1200-bsasahi",
+      "muse-20261203-20261205-2100-tvk",
+      "muse-20261203-20261206-1500-tbs",
+      "muse-20261203-20261206-2130-bs11",
+      "muse-20261203-20261206-2200-tvk",
+      "muse-20261203-20261207-2200-bsfuji",
+      "muse-20261203-20261209-1900-bs12"
     ],
     "scheduleChanged": [],
     "genreChanged": [],
     "removed": [],
-    "expired": []
+    "expired": [
+      "muse-20261130-20261203-1300-nhk_bs",
+      "official-tvtokyo-20261203-1340-kellysheroes"
+    ]
   },
   "counts": {
-    "added": 16,
+    "added": 12,
     "scheduleChanged": 0,
     "genreChanged": 0,
     "removed": 0,
-    "expired": 0
+    "expired": 2
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-03T11:48:43+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "2b90a06b5a0634fd03a05c6818df80413851a6506abc832d8db937c0799bcdf2",
-    "programs": 216
-  }
+  "publicationVerified": false
 }
