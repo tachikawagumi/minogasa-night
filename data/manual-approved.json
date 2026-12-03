@@ -29521,6 +29521,60 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "神隠しの伝承と集団失踪、UFO誘拐説を検証する再放送。"
+    },
+    {
+      "id": "muse-20261203-20261203-2100-chiba",
+      "seriesId": "muse-series-chiba-チバテレ開局55周年記念番組 学生、現場へ！ 土木っておもしろい",
+      "title": "学生、現場へ！ 土木っておもしろい",
+      "stationId": "chiba",
+      "start": "2026-12-03T21:00:00+09:00",
+      "end": "2026-12-03T21:30:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYmw4RuQAM?overwrite_area=23",
+      "genreBasis": "土木を学ぶ学生のまちづくりと建設現場を扱う。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:30:18.000+09:00",
+      "updatedAt": "2026-12-03T11:30:18.000+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2200-ntv",
+      "seriesId": "muse-architecture-series-44",
+      "title": "見取り図の間取り図ミステリー！",
+      "stationId": "ntv",
+      "start": "2026-12-03T22:00:00+09:00",
+      "end": "2026-12-03T22:54:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/679805/",
+      "genreBasis": "住宅の間取りと実際の住まいの工夫を紹介する。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:30:18.000+09:00",
+      "updatedAt": "2026-12-03T11:30:18.000+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2315-tvasahi",
+      "seriesId": "muse-series-tvasahi-アメトーーク！ 車大好き芸人 〜1台じゃ足りない〜",
+      "title": "アメトーーク！ 車大好き芸人 〜1台じゃ足りない〜",
+      "stationId": "tvasahi",
+      "start": "2026-12-03T23:15:00+09:00",
+      "end": "2026-12-04T00:15:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/419/",
+      "genreBasis": "愛車、国産旧車と購入遍歴が当日の特集。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:30:18.000+09:00",
+      "updatedAt": "2026-12-03T11:30:18.000+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
