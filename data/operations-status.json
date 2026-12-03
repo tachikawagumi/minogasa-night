@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-03T09:05:28.398786+09:00",
+  "observedAt": "2026-12-03T11:31:05.285925+09:00",
   "targetWindow": {
     "start": "2026-12-03T00:00:00+09:00",
     "endExclusive": "2026-12-10T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 1,
+    "newPublic": 3,
     "publicationStatus": "published",
-    "hoursSinceResearch": 17.75,
+    "hoursSinceResearch": 20.18,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-03T09:04:50+09:00",
+  "lastAnimeSuccessAt": "2026-12-03T11:30:38+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-03T09:04:50+09:00",
+    "at": "2026-12-03T11:30:38+09:00",
     "counts": {
-      "added": 1,
+      "added": 3,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
-      "expired": 1
+      "expired": 0
     }
   },
   "lastActions": {
-    "runId": "47000201418",
+    "runId": "47020235242",
     "event": "push",
-    "observedAt": "2026-12-03T09:05:28.398786+09:00",
+    "observedAt": "2026-12-03T11:31:05.285925+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-03T09:05:28+09:00",
+    "verifiedAt": "2026-12-03T11:31:05+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "c9c418f0bc7c384f5ba20a5d1809cf3a6856275f26d1288f8eba37b4b2c8f51f"
+    "semanticSha256": "1edb98ecf8138df86197ed3c66b9623a69c692728cca843abb47f469fb535592"
   },
   "genreCoverage": [
     {
@@ -106,13 +106,13 @@
     {
       "genreId": "architecture",
       "name": "建物探訪",
-      "programs": 6,
+      "programs": 8,
       "lastStart": "2026-12-06T21:00:00+09:00"
     },
     {
       "genreId": "car",
       "name": "車",
-      "programs": 2,
+      "programs": 3,
       "lastStart": "2026-12-05T21:30:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": null
     }
   ],
-  "publicPrograms": 189,
+  "publicPrograms": 192,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
