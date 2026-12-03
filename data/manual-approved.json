@@ -29575,6 +29575,42 @@
       "updatedAt": "2026-12-03T11:30:18.000+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1930-bs11",
+      "seriesId": "muse-series-bs11-柏原光太郎の食紀行「山梨県北杜市」",
+      "stationId": "bs11",
+      "start": "2026-12-03T19:30:00+09:00",
+      "end": "2026-12-03T20:00:00+09:00",
+      "title": "柏原光太郎の食紀行「山梨県北杜市」",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bs11.jp/education/kashiwabara-shokukiko/",
+      "genreBasis": "北杜市を訪ね、地域の食文化を紹介する紀行。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:32:14+09:00",
+      "updatedAt": "2026-12-03T11:32:14+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261204-1400-nhk_bsp4k",
+      "seriesId": "muse-series-nhk_bsp4k-フロンティア「臨死体験とは何か」",
+      "stationId": "nhk_bsp4k",
+      "start": "2026-12-04T14:00:00+09:00",
+      "end": "2026-12-04T14:59:00+09:00",
+      "title": "フロンティア「臨死体験とは何か」",
+      "genreIds": [
+        "ghost"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1018056/",
+      "genreBasis": "臨死体験や体外離脱の報告を科学的に検討する回。霊の実在を示すものではない。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:32:14+09:00",
+      "updatedAt": "2026-12-03T11:32:14+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
