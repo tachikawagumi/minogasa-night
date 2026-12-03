@@ -1,51 +1,5 @@
 [
   {
-    "at": "2026-11-23T15:31:48+09:00",
-    "status": "published",
-    "animeSuccess": true,
-    "publicPrograms": 344,
-    "aiAccepted": 0,
-    "aiHeld": 60,
-    "batchId": "phase15-interactive-20261029",
-    "researchExecutionContext": "interactive_preflight",
-    "diff": {
-      "added": [],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": [
-        "muse-20261119-20261123-0855-bs10",
-        "muse-20261119-20261123-0900-bs10",
-        "muse-20261119-20261123-0930-nhk_bsp4k",
-        "muse-20261119-20261123-0955-tvasahi",
-        "muse-20261119-20261123-1000-bsasahi152",
-        "muse-20261119-20261123-1000-nhk_bs",
-        "muse-20261119-20261123-1010-tvasahi",
-        "muse-20261119-20261123-1200-nhk_bsp4k",
-        "muse-20261119-20261123-1200-nhk_e",
-        "muse-20261119-20261123-1300-nhk_bs",
-        "muse-20261119-20261123-1459-bs10",
-        "muse-20261123-20261123-1033-nhk_g",
-        "muse-20261123-20261123-1230-nhk_bs"
-      ]
-    },
-    "counts": {
-      "added": 0,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 13
-    },
-    "publicationVerified": true,
-    "verification": {
-      "verifiedAt": "2026-11-23T15:32:19+09:00",
-      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-      "httpStatus": 200,
-      "semanticSha256": "aeb18e527830f76e38472285c950e91a1677cf724a85e07bb338c070bb95b05f",
-      "programs": 344
-    }
-  },
-  {
     "at": "2026-11-24T06:58:12+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -5917,5 +5871,38 @@
       "semanticSha256": "ac9eafe874342f537654decceed4408c5666c5e6ec9fabd6cad97e5701cb952a",
       "programs": 1022
     }
+  },
+  {
+    "at": "2026-12-03T19:37:28+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 1016,
+    "aiAccepted": 9,
+    "aiHeld": 63,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [
+        "muse-20261203-20261208-0105-tvk"
+      ],
+      "expired": [
+        "muse-20261203-20261203-1930-bs11",
+        "muse-20261203-20261203-1930-nhk_bs",
+        "muse-20261203-20261203-1930-nhk_bsp4k",
+        "muse-20261203-20261203-1930-nhk_g",
+        "muse-20261203-20261203-1931-mx"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 1,
+      "expired": 5
+    },
+    "publicationVerified": false
   }
 ]
