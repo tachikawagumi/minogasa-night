@@ -1291,6 +1291,24 @@
         "SASUKE予選会候補は索引・実本文の矛盾と審査対象外ホストを未解決。",
         "水曜日15:14の起動は月木09:00定刻実行の証拠ではない。"
       ]
+    },
+    {
+      "runId": "heartbeat-20261203T061450Z",
+      "automationId": "automation",
+      "executionContext": "scheduled_heartbeat",
+      "scheduledFor": "2026-12-03T09:00:00+09:00",
+      "triggerReceivedAt": "2026-12-03T15:14:33.621+09:00",
+      "startedAt": "2026-12-03T15:14:50+09:00",
+      "platformExecutionId": null,
+      "onTime": false,
+      "triggerDelaySeconds": 22473.621,
+      "status": "started",
+      "searchStatus": "not_started",
+      "windowStart": "2026-12-03T00:00:00+09:00",
+      "windowEnd": "2026-12-10T00:00:00+09:00",
+      "publicationVerified": false,
+      "unattendedOnTimeVerified": false,
+      "scheduleObservation": "Thursday heartbeat observed 6h14m after scheduled 09:00. Delay cause unknown."
     }
   ]
 }
