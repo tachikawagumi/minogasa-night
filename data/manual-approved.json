@@ -30012,6 +30012,223 @@
       "updatedAt": "2026-12-03T11:47:54+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1930-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-グレートトラバース 山岳古道・塩の道（5）天竜川・天空の集落へ",
+      "title": "グレートトラバース 山岳古道・塩の道（5）天竜川・天空の集落へ",
+      "stationId": "nhk_bs",
+      "start": "2026-12-03T19:30:00+09:00",
+      "end": "2026-12-03T20:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1014430/",
+      "genreBasis": "山岳古道を歩き天竜川方面を訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1930-nhk_bsp4k",
+      "seriesId": "muse-series-nhk_bsp4k-地球鉄道（32）ウズベク ブハラ オアシスは女の都",
+      "title": "地球鉄道（32）ウズベク ブハラ オアシスは女の都",
+      "stationId": "nhk_bsp4k",
+      "start": "2026-12-03T19:30:00+09:00",
+      "end": "2026-12-03T19:59:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYgBlX9wBQ",
+      "genreBasis": "鉄道を軸にブハラの街を巡る。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2258-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-東京まち物語 両国・相撲写真資料館",
+      "title": "東京まち物語 両国・相撲写真資料館",
+      "stationId": "tvtokyo",
+      "start": "2026-12-03T22:58:00+09:00",
+      "end": "2026-12-03T23:06:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29338_202612032258.html",
+      "genreBasis": "両国の資料館を訪ねる街の建物紹介。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261204-2230-chiba",
+      "seriesId": "truck-life-chibatv",
+      "title": "トラック人生1本道 #6 八進",
+      "stationId": "chiba",
+      "start": "2026-12-04T22:30:00+09:00",
+      "end": "2026-12-04T23:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmY2w4R1oAM?overwrite_area=27",
+      "genreBasis": "トラック運送会社とドライバーの仕事を紹介。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261205-1030-fuji",
+      "seriesId": "series-fuji-F1サイドbyサイド",
+      "title": "F1サイドbyサイド",
+      "stationId": "fuji",
+      "start": "2026-12-05T10:30:00+09:00",
+      "end": "2026-12-05T11:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/984374/",
+      "genreBasis": "F1のレースと舞台裏を紹介する番組。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261205-1200-bsasahi",
+      "seriesId": "muse-series-bsasahi-辰巳琢郎の家物語 リモデル★きらり",
+      "title": "辰巳琢郎の家物語 リモデル★きらり「漆作家が譲り受け 家族と移り住んだ築150年の山里の家」",
+      "stationId": "bsasahi",
+      "start": "2026-12-05T12:00:00+09:00",
+      "end": "2026-12-05T12:30:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/programguide/",
+      "genreBasis": "築150年の住まいと改修を紹介。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261205-2100-tvk",
+      "seriesId": "muse-series-tvk-クルマでいこう！",
+      "title": "クルマでいこう！「2026-2027日本カー・オブ・ザ・イヤーを占う」",
+      "stationId": "tvk",
+      "start": "2026-12-05T21:00:00+09:00",
+      "end": "2026-12-05T21:30:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZGA4ChwAM?overwrite_area=23",
+      "genreBasis": "カー・オブ・ザ・イヤーの候補と選考を扱う。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261206-1500-tbs",
+      "seriesId": "muse-series-tbs-古代エジプト二大ミステリー ツタンカーメンとピラミッド 封印された真実に迫る！",
+      "title": "古代エジプト二大ミステリー ツタンカーメンとピラミッド 封印された真実に迫る！",
+      "stationId": "tbs",
+      "start": "2026-12-06T15:00:00+09:00",
+      "end": "2026-12-06T16:24:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQQYyEMAM?overwrite_area=23",
+      "genreBasis": "ピラミッドとその発掘・調査を扱う。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261206-2130-bs11",
+      "seriesId": "muse-series-bs11-MOTORISE",
+      "title": "MOTORISE「奥深い工具の世界 Part1」",
+      "stationId": "bs11",
+      "start": "2026-12-06T21:30:00+09:00",
+      "end": "2026-12-06T22:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.bs11.jp/entertainment/motorise/?from=mrbike",
+      "genreBasis": "バイク関連の工具を紹介する二輪番組。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261206-2200-tvk",
+      "seriesId": "muse-series-tvk-クルマでいこう！",
+      "title": "クルマでいこう！「メルセデス・ベンツ CLA」",
+      "stationId": "tvk",
+      "start": "2026-12-06T22:00:00+09:00",
+      "end": "2026-12-06T22:30:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZWA4ClUAM?overwrite_area=23",
+      "genreBasis": "メルセデス・ベンツの車両を紹介。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261207-2200-bsfuji",
+      "seriesId": "muse-series-bsfuji-小峠英二の試乗最高！",
+      "title": "小峠英二の試乗最高！",
+      "stationId": "bsfuji",
+      "start": "2026-12-07T22:00:00+09:00",
+      "end": "2026-12-07T22:55:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/kotouge-drive/pub/",
+      "genreBasis": "車好きの出演者が車を試乗して紹介。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261209-1900-bs12",
+      "seriesId": "muse-series-7",
+      "title": "映画「愛情物語」",
+      "stationId": "bs12",
+      "start": "2026-12-09T19:00:00+09:00",
+      "end": "2026-12-09T21:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmaADeFCQAE",
+      "genreBasis": "角川春樹監督の劇場映画。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T14:00:00+09:00",
+      "updatedAt": "2026-12-03T14:00:00+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
