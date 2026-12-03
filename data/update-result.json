@@ -1,17 +1,16 @@
 {
-  "at": "2026-12-03T11:30:38+09:00",
-  "status": "published",
+  "at": "2026-12-03T11:32:34+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 192,
+  "publicPrograms": 194,
   "aiAccepted": 9,
   "aiHeld": 63,
   "batchId": "heartbeat-20261202T061516Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "muse-20261203-20261203-2100-chiba",
-      "muse-20261203-20261203-2200-ntv",
-      "muse-20261203-20261203-2315-tvasahi"
+      "muse-20261203-20261203-1930-bs11",
+      "muse-20261203-20261204-1400-nhk_bsp4k"
     ],
     "scheduleChanged": [],
     "genreChanged": [],
@@ -19,18 +18,11 @@
     "expired": []
   },
   "counts": {
-    "added": 3,
+    "added": 2,
     "scheduleChanged": 0,
     "genreChanged": 0,
     "removed": 0,
     "expired": 0
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-03T11:31:05+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "1edb98ecf8138df86197ed3c66b9623a69c692728cca843abb47f469fb535592",
-    "programs": 192
-  }
+  "publicationVerified": false
 }
