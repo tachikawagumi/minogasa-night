@@ -29719,6 +29719,299 @@
       "updatedAt": "2026-12-03T11:41:17+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1630-bs10",
+      "seriesId": "muse-series-bs10-パンサー尾形のどんぶり旅",
+      "title": "パンサー尾形のどんぶり旅「秋田特別編」",
+      "stationId": "bs10",
+      "start": "2026-12-03T16:30:00+09:00",
+      "end": "2026-12-03T17:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYgDIThkAE",
+      "genreBasis": "秋田の文化と食を訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1830-bsyoshimoto",
+      "seriesId": "muse-series-bsyoshimoto-東野・岡村の旅猿27",
+      "title": "東野・岡村の旅猿27「石川県でイルカと泳ごうの旅」",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-03T18:30:00+09:00",
+      "end": "2026-12-03T19:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYgEJnhYAE",
+      "genreBasis": "能登でイルカと泳ぐ旅。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2000-chiba",
+      "seriesId": "muse-series-chiba-町中華で飲ろうぜ",
+      "title": "町中華で飲ろうぜ「平和台編」",
+      "stationId": "chiba",
+      "start": "2026-12-03T20:00:00+09:00",
+      "end": "2026-12-03T20:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-03",
+      "genreBasis": "平和台の町中華を訪ねる。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2030-tvk",
+      "seriesId": "muse-series-tvk-登山で頂きメシ！",
+      "title": "登山で頂きメシ！「三頭山」",
+      "stationId": "tvk",
+      "start": "2026-12-03T20:30:00+09:00",
+      "end": "2026-12-03T21:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYmA4CakAM",
+      "genreBasis": "奥多摩の三頭山を登る。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2100-tvk",
+      "seriesId": "muse-series-tvk-水曜どうでしょうプレミア",
+      "title": "水曜どうでしょうプレミア",
+      "stationId": "tvk",
+      "start": "2026-12-03T21:00:00+09:00",
+      "end": "2026-12-03T21:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYmA4CaoAM",
+      "genreBasis": "ロケの旅を軸としたバラエティー。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2300-bs10",
+      "seriesId": "muse-series-bs10-いいふろ温泉宿▼別府・鉄輪温泉散策▼旨味を凝縮!地獄蒸し▼温泉染め体験",
+      "title": "いいふろ温泉宿「秋保・作並温泉」",
+      "stationId": "bs10",
+      "start": "2026-12-03T23:00:00+09:00",
+      "end": "2026-12-04T00:00:00+09:00",
+      "genreIds": [
+        "onsen"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/seasons?season_id=936392",
+      "genreBasis": "秋保と作並の温泉宿を訪ねる回。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261204-0225-fuji",
+      "seriesId": "muse-series-fuji-ボタニカルを愛でたい",
+      "title": "ボタニカルを愛でたい「白金八芳園」",
+      "stationId": "fuji",
+      "start": "2026-12-04T02:25:00+09:00",
+      "end": "2026-12-04T02:55:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYwQgXSkAM",
+      "genreBasis": "植物を探しながら白金の街を歩く。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261204-2200-bsntv",
+      "seriesId": "muse-series-bsntv-ゴルフサバイバル男 11月の戦い 第4週",
+      "title": "ゴルフサバイバル男「12月開幕」",
+      "stationId": "bsntv",
+      "start": "2026-12-04T22:00:00+09:00",
+      "end": "2026-12-04T22:54:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/821844/",
+      "genreBasis": "男子ゴルファーの競技バラエティー。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261206-1800-bs12",
+      "seriesId": "muse-series-bs12-湯めぐり鉄道 #37 京都丹後鉄道で行く 夕日ヶ浦温泉",
+      "title": "湯めぐり鉄道「IRいしかわ鉄道で行く 加賀温泉」",
+      "stationId": "bs12",
+      "start": "2026-12-06T18:00:00+09:00",
+      "end": "2026-12-06T18:30:00+09:00",
+      "genreIds": [
+        "railway",
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQDeE8kAE",
+      "genreBasis": "鉄道で加賀温泉を訪ねる回。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261206-2120-bs12",
+      "seriesId": "muse-series-bs12-記憶のロケ地を巡る旅",
+      "title": "記憶のロケ地を巡る旅 #17 西村まさ彦／藤田朋子編",
+      "stationId": "bs12",
+      "start": "2026-12-06T21:20:00+09:00",
+      "end": "2026-12-06T21:50:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZQDeE80AE",
+      "genreBasis": "俳優が作品の撮影地を訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261207-1230-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-にっぽん縦断 こころ旅 ゴール！（再放送・茨城県ひたちなか市）",
+      "title": "にっぽん縦断 こころ旅 ゴール！「千葉県1日目」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-07T12:30:00+09:00",
+      "end": "2026-12-07T13:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/921924/",
+      "genreBasis": "千葉の風景を自転車で訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261207-2200-bstbs",
+      "seriesId": "muse-series-bstbs-町中華で飲ろうぜ",
+      "title": "町中華で飲ろうぜ",
+      "stationId": "bstbs",
+      "start": "2026-12-07T22:00:00+09:00",
+      "end": "2026-12-07T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/511505/",
+      "genreBasis": "街の中華料理店を訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261208-1900-bs12",
+      "seriesId": "muse-series-bs12-トラック野郎 熱風5000キロ",
+      "title": "トラック野郎 熱風5000キロ",
+      "stationId": "bs12",
+      "start": "2026-12-08T19:00:00+09:00",
+      "end": "2026-12-08T21:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmZwDeFAcAE",
+      "genreBasis": "トラック運転手を主人公とする劇場映画。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261209-0230-bs12",
+      "seriesId": "muse-series-bs12-湯めぐり鉄道 #37 京都丹後鉄道で行く 夕日ヶ浦温泉",
+      "title": "湯めぐり鉄道「富山地方鉄道で行く 宇奈月温泉」",
+      "stationId": "bs12",
+      "start": "2026-12-09T02:30:00+09:00",
+      "end": "2026-12-09T03:00:00+09:00",
+      "genreIds": [
+        "railway",
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmaADeFA8AE",
+      "genreBasis": "富山地方鉄道で宇奈月温泉へ向かう。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261209-1340-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-午後のロードショー「プレデターズ」",
+      "title": "午後のロードショー「ロマンシング・ストーン／秘宝の谷」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-09T13:40:00+09:00",
+      "end": "2026-12-09T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612091340.html",
+      "genreBasis": "長編の冒険映画。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261209-2000-tvk",
+      "seriesId": "muse-series-tvk-鉄道ひとり旅～静かな冒険～",
+      "title": "鉄道ひとり旅～静かな冒険～「名鉄小牧線」",
+      "stationId": "tvk",
+      "start": "2026-12-09T20:00:00+09:00",
+      "end": "2026-12-09T20:55:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://www.tvk-yokohama.com/bangumi/index_7.php",
+      "genreBasis": "名鉄小牧線沿線の途中下車旅。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:47:54+09:00",
+      "updatedAt": "2026-12-03T11:47:54+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
