@@ -29611,6 +29611,114 @@
       "updatedAt": "2026-12-03T11:32:14+09:00",
       "publicationApproved": true,
       "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1700-nhk_bs",
+      "seriesId": "muse-supp-series-nhk_bs-世界ふれあい街歩き インド洋の聖地 キャンディ〜スリランカ〜",
+      "title": "世界ふれあい街歩き「文明の十字路 ソフィア〜ブルガリア〜」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-03T17:00:00+09:00",
+      "end": "2026-12-03T18:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmYgBlX6UAE",
+      "genreBasis": "ブルガリアの首都を歩く海外紀行。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-1825-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-二度見したくなる大逆転ランキング",
+      "title": "二度見したくなる大逆転ランキング",
+      "stationId": "tvtokyo",
+      "start": "2026-12-03T18:25:00+09:00",
+      "end": "2026-12-03T20:30:00+09:00",
+      "genreIds": [
+        "baseball"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/shougekigp/lineup/202612/28624_202612031825.html",
+      "genreBasis": "王・落合・松井秀喜らが野球の大逆転を振り返る。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2000-bs11",
+      "seriesId": "muse-series-bs11-太田和彦のふらり旅 新・居酒屋百選",
+      "title": "太田和彦のふらり旅 新・居酒屋百選",
+      "stationId": "bs11",
+      "start": "2026-12-03T20:00:00+09:00",
+      "end": "2026-12-03T20:57:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/473583/",
+      "genreBasis": "茨城・土浦の街と居酒屋をめぐる旅。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2100-bstbs",
+      "seriesId": "muse-series-bstbs-カンニング竹山の昼酒は人生の味。「船橋」",
+      "title": "カンニング竹山の昼酒は人生の味。「船橋」",
+      "stationId": "bstbs",
+      "start": "2026-12-03T21:00:00+09:00",
+      "end": "2026-12-03T22:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/863846/",
+      "genreBasis": "千葉県船橋で酒場を訪ねる回。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2155-bsfuji",
+      "seriesId": "muse-series-bsfuji-絶景 日本の橋 #14",
+      "title": "絶景 日本の橋 #14",
+      "stationId": "bsfuji",
+      "start": "2026-12-03T21:55:00+09:00",
+      "end": "2026-12-03T22:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/zekkeinihonnohashi/pub/14.html",
+      "genreBasis": "橋梁を紹介するミニ番組。",
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
+    },
+    {
+      "id": "muse-20261203-20261203-2200-bsfuji",
+      "seriesId": "muse-series-bsfuji-飯島直子の今夜一杯いっちゃう？",
+      "title": "飯島直子の今夜一杯いっちゃう？",
+      "stationId": "bsfuji",
+      "start": "2026-12-03T22:00:00+09:00",
+      "end": "2026-12-03T22:55:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/802006/",
+      "genreBasis": "西荻窪で地元の酒場を訪ねる。",
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-03T11:41:17+09:00",
+      "updatedAt": "2026-12-03T11:41:17+09:00",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts"
     }
   ],
   "updatedAt": "2026-12-01T07:05:15+09:00",
