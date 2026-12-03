@@ -1,20 +1,30 @@
 {
-  "at": "2026-12-03T11:41:46+09:00",
-  "status": "published",
+  "at": "2026-12-03T11:48:13+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 200,
+  "publicPrograms": 216,
   "aiAccepted": 9,
   "aiHeld": 63,
   "batchId": "heartbeat-20261202T061516Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "muse-20261203-20261203-1700-nhk_bs",
-      "muse-20261203-20261203-1825-tvtokyo",
-      "muse-20261203-20261203-2000-bs11",
-      "muse-20261203-20261203-2100-bstbs",
-      "muse-20261203-20261203-2155-bsfuji",
-      "muse-20261203-20261203-2200-bsfuji"
+      "muse-20261203-20261203-1630-bs10",
+      "muse-20261203-20261203-1830-bsyoshimoto",
+      "muse-20261203-20261203-2000-chiba",
+      "muse-20261203-20261203-2030-tvk",
+      "muse-20261203-20261203-2100-tvk",
+      "muse-20261203-20261203-2300-bs10",
+      "muse-20261203-20261204-0225-fuji",
+      "muse-20261203-20261204-2200-bsntv",
+      "muse-20261203-20261206-1800-bs12",
+      "muse-20261203-20261206-2120-bs12",
+      "muse-20261203-20261207-1230-nhk_bs",
+      "muse-20261203-20261207-2200-bstbs",
+      "muse-20261203-20261208-1900-bs12",
+      "muse-20261203-20261209-0230-bs12",
+      "muse-20261203-20261209-1340-tvtokyo",
+      "muse-20261203-20261209-2000-tvk"
     ],
     "scheduleChanged": [],
     "genreChanged": [],
@@ -22,18 +32,11 @@
     "expired": []
   },
   "counts": {
-    "added": 6,
+    "added": 16,
     "scheduleChanged": 0,
     "genreChanged": 0,
     "removed": 0,
     "expired": 0
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-03T11:42:15+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "61d65cf83461396b8a7e3855cafcc5b6f2a6ea9713cd7c2a66f5ea09779c318c",
-    "programs": 200
-  }
+  "publicationVerified": false
 }
