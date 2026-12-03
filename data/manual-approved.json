@@ -40442,13 +40442,12 @@
       "genreIds": [
         "travel"
       ],
-      "status": "provider_reported",
+      "status": "provider_confirmed",
       "checkedAt": "2026-12-03T19:27:44+09:00",
       "updatedAt": "2026-12-03T19:27:44+09:00",
       "publicationApproved": true,
       "origin": "muse_batch_20261203",
-      "acquisitionMethod": "external_ai_report",
-      "sourcePolicyId": "user_approved_include_uncertain"
+      "sourceUrl": "https://bangumi.org/tv_events/AmZ2A4CpgAM"
     },
     {
       "id": "muse-20261203-20261208-0105-tbs",
@@ -40481,7 +40480,7 @@
       "status": "provider_reported",
       "checkedAt": "2026-12-03T19:27:44+09:00",
       "updatedAt": "2026-12-03T19:27:44+09:00",
-      "publicationApproved": true,
+      "publicationApproved": false,
       "origin": "muse_batch_20261203",
       "acquisitionMethod": "external_ai_report",
       "sourcePolicyId": "user_approved_include_uncertain"
@@ -40587,13 +40586,12 @@
       "genreIds": [
         "anime"
       ],
-      "status": "provider_reported",
+      "status": "provider_confirmed",
       "checkedAt": "2026-12-03T19:27:44+09:00",
       "updatedAt": "2026-12-03T19:27:44+09:00",
       "publicationApproved": true,
       "origin": "muse_batch_20261203",
-      "acquisitionMethod": "external_ai_report",
-      "sourcePolicyId": "user_approved_include_uncertain"
+      "sourceUrl": "https://bangumi.org/tv_events/AmZ2A4CpwAM"
     },
     {
       "id": "muse-20261203-20261208-0205-ntv",
