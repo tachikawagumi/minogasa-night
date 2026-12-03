@@ -1,57 +1,6 @@
 [
   {
     "at": "2026-11-23T08:54:56+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 357,
-    "aiAccepted": 0,
-    "aiHeld": 60,
-    "batchId": "phase15-interactive-20261029",
-    "researchExecutionContext": "interactive_preflight",
-    "diff": {
-      "added": [
-        "muse-20261123-20261123-1900-bs11",
-        "muse-20261123-20261123-2100-bsasahi",
-        "muse-20261123-20261123-2300-bsasahi",
-        "muse-20261123-20261124-0030-bs11",
-        "muse-20261123-20261124-0100-bs11",
-        "muse-20261123-20261124-0200-bs12",
-        "muse-20261123-20261124-2000-bs11",
-        "muse-20261123-20261124-2200-bsasahi",
-        "muse-20261123-20261124-2300-bsasahi",
-        "muse-20261123-20261125-0000-bs11",
-        "muse-20261123-20261125-0000-bsntv",
-        "muse-20261123-20261125-0105-bs11",
-        "muse-20261123-20261125-1900-bs11",
-        "muse-20261123-20261126-0200-bs12",
-        "muse-20261123-20261126-0757-bs12",
-        "muse-20261123-20261127-0200-bs12",
-        "muse-20261123-20261127-0230-bs12",
-        "muse-20261123-20261128-2300-bs10",
-        "muse-20261123-20261129-1400-tvk",
-        "muse-20261123-20261129-2100-bs10"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": [
-        "muse-20261119-20261123-0800-nhk_bs",
-        "muse-20261119-20261123-0800-tbs",
-        "muse-20261119-20261123-0830-bsyoshimoto",
-        "muse-20261119-20261123-0845-nhk_e"
-      ]
-    },
-    "counts": {
-      "added": 20,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 4
-    },
-    "publicationVerified": false
-  },
-  {
-    "at": "2026-11-23T08:54:56+09:00",
     "status": "published",
     "animeSuccess": true,
     "publicPrograms": 357,
@@ -4344,5 +4293,53 @@
       "expired": 2
     },
     "publicationVerified": false
+  },
+  {
+    "at": "2026-12-03T14:01:45+09:00",
+    "status": "published",
+    "animeSuccess": true,
+    "publicPrograms": 226,
+    "aiAccepted": 9,
+    "aiHeld": 63,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "muse-20261203-20261203-1930-nhk_bs",
+        "muse-20261203-20261203-1930-nhk_bsp4k",
+        "muse-20261203-20261203-2258-tvtokyo",
+        "muse-20261203-20261204-2230-chiba",
+        "muse-20261203-20261205-1030-fuji",
+        "muse-20261203-20261205-1200-bsasahi",
+        "muse-20261203-20261205-2100-tvk",
+        "muse-20261203-20261206-1500-tbs",
+        "muse-20261203-20261206-2130-bs11",
+        "muse-20261203-20261206-2200-tvk",
+        "muse-20261203-20261207-2200-bsfuji",
+        "muse-20261203-20261209-1900-bs12"
+      ],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-20261130-20261203-1300-nhk_bs",
+        "official-tvtokyo-20261203-1340-kellysheroes"
+      ]
+    },
+    "counts": {
+      "added": 12,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 2
+    },
+    "publicationVerified": true,
+    "verification": {
+      "verifiedAt": "2026-12-03T14:02:13+09:00",
+      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+      "httpStatus": 200,
+      "semanticSha256": "6ec94400e218dede2664df8177a2e4889fff41a0a481b98aac57edfb75c2aea1",
+      "programs": 226
+    }
   }
 ]
