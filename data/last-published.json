@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceMode": "real",
   "timeZone": "Asia/Tokyo",
-  "generatedAt": "2026-12-03T20:00:29+09:00",
-  "windowStart": "2026-12-03T00:00:00+09:00",
-  "windowEnd": "2026-12-10T00:00:00+09:00",
+  "generatedAt": "2026-12-04T09:20:29+09:00",
+  "windowStart": "2026-12-04T00:00:00+09:00",
+  "windowEnd": "2026-12-11T00:00:00+09:00",
   "updateStatus": "ok",
   "notice": "対象局の全番組を網羅するものではありません。",
   "genres": [
@@ -213,7 +213,7 @@
       "station": "NHK総合",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -221,7 +221,7 @@
       "station": "NHK Eテレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -229,7 +229,7 @@
       "station": "フジテレビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -237,7 +237,7 @@
       "station": "日本テレビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -245,7 +245,7 @@
       "station": "TBS",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -253,7 +253,7 @@
       "station": "テレビ朝日",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -261,7 +261,7 @@
       "station": "テレビ東京",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -269,7 +269,7 @@
       "station": "チバテレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -277,7 +277,7 @@
       "station": "BSテレ東",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -285,7 +285,7 @@
       "station": "BS-TBS",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -293,7 +293,7 @@
       "station": "BSフジ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -301,7 +301,7 @@
       "station": "BS朝日",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -309,7 +309,7 @@
       "station": "TOKYO MX",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -317,7 +317,7 @@
       "station": "BS日テレ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -325,7 +325,7 @@
       "station": "BS11イレブン",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -333,7 +333,7 @@
       "station": "BS12トゥエルビ",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -341,7 +341,7 @@
       "station": "TOKYO MX2",
       "anime": "updated",
       "otherGenres": "selected_verified_facts_only",
-      "animeCheckedAt": "2026-12-03T20:00:29+09:00",
+      "animeCheckedAt": "2026-12-04T09:20:29+09:00",
       "complete": false
     },
     {
@@ -434,1507 +434,6 @@
     }
   ],
   "programs": [
-    {
-      "id": "muse-20261203-20261203-2030-nhk_e",
-      "seriesId": "muse-series-nhk_e-きょうの健康",
-      "title": "きょうの健康",
-      "stationId": "nhk_e",
-      "start": "2026-12-03T20:30:00+09:00",
-      "end": "2026-12-03T20:45:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2030-teletama",
-      "seriesId": "muse-series-teletama-The Hit",
-      "title": "The Hit",
-      "stationId": "teletama",
-      "start": "2026-12-03T20:30:00+09:00",
-      "end": "2026-12-03T21:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2030-tvk",
-      "seriesId": "muse-series-tvk-登山で頂きメシ！",
-      "title": "登山で頂きメシ！「三頭山」",
-      "stationId": "tvk",
-      "start": "2026-12-03T20:30:00+09:00",
-      "end": "2026-12-03T21:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:47:54+09:00",
-      "updatedAt": "2026-12-03T11:47:54+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2045-ouj_ex",
-      "seriesId": "muse-series-ouj_ex-筋トレ アカデミアⅡ",
-      "title": "筋トレ アカデミアⅡ",
-      "stationId": "ouj_ex",
-      "start": "2026-12-03T20:45:00+09:00",
-      "end": "2026-12-03T21:00:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2054-bsasahi",
-      "seriesId": "muse-series-bsasahi-つながる絵本 for SDGs",
-      "title": "つながる絵本 for SDGs",
-      "stationId": "bsasahi",
-      "start": "2026-12-03T20:54:00+09:00",
-      "end": "2026-12-03T21:00:00+09:00",
-      "genreIds": [
-        "onsen"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2100-bstbs",
-      "seriesId": "muse-series-bstbs-カンニング竹山の昼酒は人生の味。「船橋」",
-      "title": "カンニング竹山の昼酒は人生の味。「船橋」",
-      "stationId": "bstbs",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:41:17+09:00",
-      "updatedAt": "2026-12-03T11:41:17+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2100-chiba",
-      "seriesId": "muse-series-chiba-チバテレ開局55周年記念番組 学生、現場へ！ 土木っておもしろい",
-      "title": "学生、現場へ！ 土木っておもしろい",
-      "stationId": "chiba",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T21:30:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:30:18.000+09:00",
-      "updatedAt": "2026-12-03T11:30:18.000+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2100-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-ベルサイユのばら",
-      "title": "ベルサイユのばら",
-      "stationId": "jcom_bs",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T21:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "chatgpt-nhkbs-20261203-2100-nomitetsu",
-      "seriesId": "chatgpt-series-nhkbs-nomitetsu",
-      "title": "六角精児の呑み鉄本線・日本旅「冬・ほくほく線、えちごトキめき鉄道」",
-      "stationId": "nhk_bs",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T07:01:01+09:00",
-      "updatedAt": "2026-12-03T07:01:01+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2100-teletama",
-      "seriesId": "muse-series-teletama-The Hit",
-      "title": "The Hit",
-      "stationId": "teletama",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T21:30:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2100-tvk",
-      "seriesId": "muse-series-tvk-水曜どうでしょうプレミア",
-      "title": "水曜どうでしょうプレミア",
-      "stationId": "tvk",
-      "start": "2026-12-03T21:00:00+09:00",
-      "end": "2026-12-03T21:30:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:47:54+09:00",
-      "updatedAt": "2026-12-03T11:47:54+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2130-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-ベルサイユのばら",
-      "title": "ベルサイユのばら",
-      "stationId": "jcom_bs",
-      "start": "2026-12-03T21:30:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2154-bsasahi",
-      "seriesId": "muse-series-bsasahi-私の幸福時間",
-      "title": "私の幸福時間 #1175",
-      "stationId": "bsasahi",
-      "start": "2026-12-03T21:54:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:55:00+09:00",
-      "updatedAt": "2026-12-03T19:55:00+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2154-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-Dの旋律〜ダンスと音楽のシンフォニー〜",
-      "title": "Dの旋律〜ダンスと音楽のシンフォニー〜",
-      "stationId": "tvtokyo",
-      "start": "2026-12-03T21:54:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2155-bsfuji",
-      "seriesId": "muse-series-bsfuji-絶景 日本の橋 #14",
-      "title": "絶景 日本の橋 #14",
-      "stationId": "bsfuji",
-      "start": "2026-12-03T21:55:00+09:00",
-      "end": "2026-12-03T22:00:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-12-03T11:41:17+09:00",
-      "updatedAt": "2026-12-03T11:41:17+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2200-bsfuji",
-      "seriesId": "muse-series-bsfuji-飯島直子の今夜一杯いっちゃう？",
-      "title": "飯島直子の今夜一杯いっちゃう？",
-      "stationId": "bsfuji",
-      "start": "2026-12-03T22:00:00+09:00",
-      "end": "2026-12-03T22:55:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:41:17+09:00",
-      "updatedAt": "2026-12-03T11:41:17+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2200-bstbs",
-      "seriesId": "muse-series-bstbs-X年後の関係者たち あのムーブメントの舞台裏",
-      "title": "X年後の関係者たち あのムーブメントの舞台裏",
-      "stationId": "bstbs",
-      "start": "2026-12-03T22:00:00+09:00",
-      "end": "2026-12-03T22:54:00+09:00",
-      "genreIds": [
-        "baseball"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2200-mx",
-      "seriesId": "muse-series-mx-メダリスト",
-      "title": "メダリスト",
-      "stationId": "mx",
-      "start": "2026-12-03T22:00:00+09:00",
-      "end": "2026-12-03T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2200-ntv",
-      "seriesId": "muse-architecture-series-44",
-      "title": "見取り図の間取り図ミステリー！",
-      "stationId": "ntv",
-      "start": "2026-12-03T22:00:00+09:00",
-      "end": "2026-12-03T22:54:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:30:18.000+09:00",
-      "updatedAt": "2026-12-03T11:30:18.000+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2200-teletama",
-      "seriesId": "muse-series-teletama-四季 彩の国紀行",
-      "title": "四季 彩の国紀行",
-      "stationId": "teletama",
-      "start": "2026-12-03T22:00:00+09:00",
-      "end": "2026-12-03T22:30:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "chatgpt-bsasahi-20261203-2230-kenkoba-bizihotels",
-      "seriesId": "chatgpt-series-kenkoba-bizihotels",
-      "title": "ケンコバのほろ酔いビジホ泊 全国版「寝屋川市（大阪府）」",
-      "stationId": "bsasahi",
-      "start": "2026-12-03T22:30:00+09:00",
-      "end": "2026-12-03T23:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-30T07:00:29+09:00",
-      "updatedAt": "2026-11-30T07:00:29+09:00"
-    },
-    {
-      "id": "syobocal-716475",
-      "seriesId": "syobocal-title-7998",
-      "title": "FX戦士くるみちゃん",
-      "stationId": "mx",
-      "start": "2026-12-03T22:30:00+09:00",
-      "end": "2026-12-03T23:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2245-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-BSスペシャル",
-      "title": "BSスペシャル",
-      "stationId": "nhk_bs",
-      "start": "2026-12-03T22:45:00+09:00",
-      "end": "2026-12-03T23:45:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2258-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-東京まち物語 両国・相撲写真資料館",
-      "title": "東京まち物語 両国・相撲写真資料館",
-      "stationId": "tvtokyo",
-      "start": "2026-12-03T22:58:00+09:00",
-      "end": "2026-12-03T23:06:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-12-03T14:00:00+09:00",
-      "updatedAt": "2026-12-03T14:00:00+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2300-bs10",
-      "seriesId": "muse-series-bs10-いいふろ温泉宿▼別府・鉄輪温泉散策▼旨味を凝縮!地獄蒸し▼温泉染め体験",
-      "title": "いいふろ温泉宿「秋保・作並温泉」",
-      "stationId": "bs10",
-      "start": "2026-12-03T23:00:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "genreIds": [
-        "onsen"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:47:54+09:00",
-      "updatedAt": "2026-12-03T11:47:54+09:00"
-    },
-    {
-      "id": "official-bsasahi-20261203-2300-cgtv",
-      "seriesId": "official-series-8a36a321d3c0ae6bfcc29cb7",
-      "title": "カーグラフィックTV",
-      "stationId": "bsasahi",
-      "start": "2026-12-03T23:00:00+09:00",
-      "end": "2026-12-03T23:30:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-11-28T13:28:19+09:00",
-      "updatedAt": "2026-11-28T13:28:19+09:00"
-    },
-    {
-      "id": "syobocal-717877",
-      "seriesId": "syobocal-title-8023",
-      "title": "佐々木とピーちゃん Season2",
-      "stationId": "bsntv",
-      "start": "2026-12-03T23:00:00+09:00",
-      "end": "2026-12-03T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2300-mx",
-      "seriesId": "muse-series-mx-バンドリ！ ゆめ∞みた",
-      "title": "バンドリ！ ゆめ∞みた",
-      "stationId": "mx",
-      "start": "2026-12-03T23:00:00+09:00",
-      "end": "2026-12-03T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2315-tvasahi",
-      "seriesId": "muse-series-tvasahi-アメトーーク！ 車大好き芸人 〜1台じゃ足りない〜",
-      "title": "アメトーーク！ 車大好き芸人 〜1台じゃ足りない〜",
-      "stationId": "tvasahi",
-      "start": "2026-12-03T23:15:00+09:00",
-      "end": "2026-12-04T00:15:00+09:00",
-      "genreIds": [
-        "car"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:30:18.000+09:00",
-      "updatedAt": "2026-12-03T11:30:18.000+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2330-bs11",
-      "seriesId": "muse-series-bs11-ゴールデンカムイ",
-      "title": "ゴールデンカムイ",
-      "stationId": "bs11",
-      "start": "2026-12-03T23:30:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2330-bsntv",
-      "seriesId": "muse-series-bsntv-真・侍伝 YAIBA",
-      "title": "真・侍伝 YAIBA",
-      "stationId": "bsntv",
-      "start": "2026-12-03T23:30:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2330-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-それゆけ！大宮セブン",
-      "title": "それゆけ！大宮セブン",
-      "stationId": "bsyoshimoto",
-      "start": "2026-12-03T23:30:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:55:00+09:00",
-      "updatedAt": "2026-12-03T19:55:00+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2330-mx",
-      "seriesId": "muse-series-mx-ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-      "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-      "stationId": "mx",
-      "start": "2026-12-03T23:30:00+09:00",
-      "end": "2026-12-04T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261203-2345-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-サッカーの園〜究極のワンプレー〜 ボランチ",
-      "title": "サッカーの園〜究極のワンプレー〜 ボランチ",
-      "stationId": "nhk_bs",
-      "start": "2026-12-03T23:45:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-716753",
-      "seriesId": "syobocal-title-8008",
-      "title": "氷の城壁(第2期)",
-      "stationId": "tbs",
-      "start": "2026-12-03T23:56:00+09:00",
-      "end": "2026-12-04T00:26:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "syobocal-716559",
-      "seriesId": "syobocal-title-7998",
-      "title": "FX戦士くるみちゃん",
-      "stationId": "bs11",
-      "start": "2026-12-04T00:00:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "syobocal-718738",
-      "seriesId": "syobocal-title-8038",
-      "title": "てつりょー！ meet with 鉄道むすめ",
-      "stationId": "bsfuji",
-      "start": "2026-12-04T00:00:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "anime",
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0000-bsntv",
-      "seriesId": "muse-series-bsntv-バンドリ！ ゆめ∞みた",
-      "title": "バンドリ！ ゆめ∞みた",
-      "stationId": "bsntv",
-      "start": "2026-12-04T00:00:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-718638",
-      "seriesId": "syobocal-title-8038",
-      "title": "てつりょー！ meet with 鉄道むすめ",
-      "stationId": "mx",
-      "start": "2026-12-04T00:00:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "anime",
-        "railway"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0000-tvk",
-      "seriesId": "muse-series-tvk-傷だらけ聖女より報復をこめて Season2",
-      "title": "傷だらけ聖女より報復をこめて Season2",
-      "stationId": "tvk",
-      "start": "2026-12-04T00:00:00+09:00",
-      "end": "2026-12-04T00:15:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0015-tvk",
-      "seriesId": "muse-series-tvk-中島卓偉のお城へ行こう！せーの、キャッスル！キャッスル！",
-      "title": "中島卓偉のお城へ行こう！せーの、キャッスル！キャッスル！",
-      "stationId": "tvk",
-      "start": "2026-12-04T00:15:00+09:00",
-      "end": "2026-12-04T00:30:00+09:00",
-      "genreIds": [
-        "architecture"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0025-fuji",
-      "seriesId": "muse-series-fuji-何かオモシロいコトないの？ 石原さとみ＆渡部篤郎が究極の味覚ゲームに参戦＜前編＞",
-      "title": "何かオモシロいコトないの？ 石原さとみ＆渡部篤郎が究極の味覚ゲームに参戦＜前編＞",
-      "stationId": "fuji",
-      "start": "2026-12-04T00:25:00+09:00",
-      "end": "2026-12-04T00:55:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-717662",
-      "seriesId": "syobocal-title-7878",
-      "title": "追放された転生重騎士はゲーム知識で無双する",
-      "stationId": "tbs",
-      "start": "2026-12-04T00:26:00+09:00",
-      "end": "2026-12-04T00:56:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0030-bs11",
-      "seriesId": "muse-series-bs11-異世界の沙汰は社畜次第",
-      "title": "異世界の沙汰は社畜次第",
-      "stationId": "bs11",
-      "start": "2026-12-04T00:30:00+09:00",
-      "end": "2026-12-04T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0030-bsntv",
-      "seriesId": "muse-series-bsntv-牙狼〈GARO〉〜MAKAISENKI〜",
-      "title": "牙狼〈GARO〉〜MAKAISENKI〜",
-      "stationId": "bsntv",
-      "start": "2026-12-04T00:30:00+09:00",
-      "end": "2026-12-04T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0030-chiba",
-      "seriesId": "muse-series-chiba-VIVA 映画祭受賞の短編映画たち",
-      "title": "VIVA 映画祭受賞の短編映画たち",
-      "stationId": "chiba",
-      "start": "2026-12-04T00:30:00+09:00",
-      "end": "2026-12-04T01:00:00+09:00",
-      "genreIds": [
-        "movie"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0030-nhk_e",
-      "seriesId": "muse-series-nhk_e-会話が続く！リアル旅英語",
-      "title": "会話が続く！リアル旅英語",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T00:30:00+09:00",
-      "end": "2026-12-04T00:40:00+09:00",
-      "genreIds": [
-        "travel",
-        "car"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0030-teletama",
-      "seriesId": "muse-series-teletama-野田クリの野望 〜ゲーム天下統一への道〜",
-      "title": "野田クリの野望 〜ゲーム天下統一への道〜",
-      "stationId": "teletama",
-      "start": "2026-12-04T00:30:00+09:00",
-      "end": "2026-12-04T01:00:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0059-ntv",
-      "seriesId": "muse-series-ntv-&TEAMvsFANTASTICS MVPご褒美冠特番 世界のムチャブリカンペ旅",
-      "title": "&TEAMvsFANTASTICS MVPご褒美冠特番 世界のムチャブリカンペ旅",
-      "stationId": "ntv",
-      "start": "2026-12-04T00:59:00+09:00",
-      "end": "2026-12-04T01:29:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0059-tbs",
-      "seriesId": "muse-series-tbs-ONE N' ONLYのフルアウトTV",
-      "title": "ONE N' ONLYのフルアウトTV",
-      "stationId": "tbs",
-      "start": "2026-12-04T00:59:00+09:00",
-      "end": "2026-12-04T01:28:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0100-bs11",
-      "seriesId": "muse-series-bs11-世界の鉄道 絶景の旅〜レイルウェイストーリー〜",
-      "title": "世界の鉄道 絶景の旅〜レイルウェイストーリー〜",
-      "stationId": "bs11",
-      "start": "2026-12-04T01:00:00+09:00",
-      "end": "2026-12-04T01:55:00+09:00",
-      "genreIds": [
-        "travel",
-        "railway"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-725767",
-      "seriesId": "syobocal-title-8107",
-      "title": "無脳魔女 ブレインレス・ウィッチ season2",
-      "stationId": "bsntv",
-      "start": "2026-12-04T01:00:00+09:00",
-      "end": "2026-12-04T01:25:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0100-mx",
-      "seriesId": "muse-series-mx-U字工事の旅！発見",
-      "title": "U字工事の旅！発見",
-      "stationId": "mx",
-      "start": "2026-12-04T01:00:00+09:00",
-      "end": "2026-12-04T01:30:00+09:00",
-      "genreIds": [
-        "travel",
-        "car"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0100-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-空の島旅",
-      "title": "空の島旅",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T01:00:00+09:00",
-      "end": "2026-12-04T02:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0125-bsyoshimoto",
-      "seriesId": "muse-series-bsyoshimoto-ふんばるず",
-      "title": "ふんばるず",
-      "stationId": "bsyoshimoto",
-      "start": "2026-12-04T01:25:00+09:00",
-      "end": "2026-12-04T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0125-fuji",
-      "seriesId": "muse-series-fuji-MAZZEL DUO MISSION",
-      "title": "MAZZEL DUO MISSION",
-      "stationId": "fuji",
-      "start": "2026-12-04T01:25:00+09:00",
-      "end": "2026-12-04T02:25:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0125-tvk",
-      "seriesId": "muse-series-tvk-ドロンコロン",
-      "title": "ドロンコロン",
-      "stationId": "tvk",
-      "start": "2026-12-04T01:25:00+09:00",
-      "end": "2026-12-04T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-718577",
-      "seriesId": "syobocal-title-8037",
-      "title": "冰剣の魔術師が世界を統べるⅡ",
-      "stationId": "tbs",
-      "start": "2026-12-04T01:28:00+09:00",
-      "end": "2026-12-04T01:58:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0155-tvasahi",
-      "seriesId": "muse-series-tvasahi-サクラミーツ",
-      "title": "サクラミーツ",
-      "stationId": "tvasahi",
-      "start": "2026-12-04T01:55:00+09:00",
-      "end": "2026-12-04T02:20:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0156-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-8Kヨーロッパ トラムの旅（7）「ドイツ・ライプチヒ」",
-      "title": "8Kヨーロッパ トラムの旅（7）「ドイツ・ライプチヒ」",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-12-04T01:56:00+09:00",
-      "end": "2026-12-04T02:55:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0200-bs12",
-      "seriesId": "muse-series-bs12-アポカリプスホテル",
-      "title": "アポカリプスホテル",
-      "stationId": "bs12",
-      "start": "2026-12-04T02:00:00+09:00",
-      "end": "2026-12-04T02:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0200-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-北アルプス北アルプス空中散歩",
-      "title": "北アルプス北アルプス空中散歩",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T02:00:00+09:00",
-      "end": "2026-12-04T03:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0205-tvk",
-      "seriesId": "muse-series-tvk-あおほし",
-      "title": "あおほし",
-      "stationId": "tvk",
-      "start": "2026-12-04T02:05:00+09:00",
-      "end": "2026-12-04T02:08:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0207-nhk_g",
-      "seriesId": "muse-series-nhk_g-運転席からの風景",
-      "title": "運転席からの風景",
-      "stationId": "nhk_g",
-      "start": "2026-12-04T02:07:00+09:00",
-      "end": "2026-12-04T03:07:00+09:00",
-      "genreIds": [
-        "railway"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0215-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-FOOT×BRAIN+",
-      "title": "FOOT×BRAIN+",
-      "stationId": "tvtokyo",
-      "start": "2026-12-04T02:15:00+09:00",
-      "end": "2026-12-04T02:45:00+09:00",
-      "genreIds": [
-        "soccer"
-      ],
-      "status": "official_confirmed",
-      "checkedAt": "2026-12-03T19:28:27+09:00",
-      "updatedAt": "2026-12-03T19:28:27+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0220-tvasahi",
-      "seriesId": "muse-series-tvasahi-EBiDAN熱中！ゲンジブハウス メンバーが好き連発！好きっていうゲーム！",
-      "title": "EBiDAN熱中！ゲンジブハウス メンバーが好き連発！好きっていうゲーム！",
-      "stationId": "tvasahi",
-      "start": "2026-12-04T02:20:00+09:00",
-      "end": "2026-12-04T02:45:00+09:00",
-      "genreIds": [
-        "challenge"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0225-fuji",
-      "seriesId": "muse-series-fuji-ボタニカルを愛でたい",
-      "title": "ボタニカルを愛でたい「白金八芳園」",
-      "stationId": "fuji",
-      "start": "2026-12-04T02:25:00+09:00",
-      "end": "2026-12-04T02:55:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T11:47:54+09:00",
-      "updatedAt": "2026-12-03T11:47:54+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0230-bs12",
-      "seriesId": "muse-series-bs12-湯めぐり鉄道 〜温泉といやしの旅〜",
-      "title": "湯めぐり鉄道 〜温泉といやしの旅〜",
-      "stationId": "bs12",
-      "start": "2026-12-04T02:30:00+09:00",
-      "end": "2026-12-04T03:00:00+09:00",
-      "genreIds": [
-        "travel",
-        "onsen",
-        "railway"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0300-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-空からクルージング特別編",
-      "title": "空からクルージング特別編",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T03:00:00+09:00",
-      "end": "2026-12-04T04:00:00+09:00",
-      "genreIds": [
-        "travel",
-        "railway"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0307-nhk_g",
-      "seriesId": "muse-series-nhk_g-空からクルージング特別編イタリア・シチリア島一周の旅※一部地域は放送休止",
-      "title": "空からクルージング特別編イタリア・シチリア島一周の旅※一部地域は放送休止",
-      "stationId": "nhk_g",
-      "start": "2026-12-04T03:07:00+09:00",
-      "end": "2026-12-04T04:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0335-mx",
-      "seriesId": "muse-series-mx-ごりやくさん",
-      "title": "ごりやくさん",
-      "stationId": "mx",
-      "start": "2026-12-04T03:35:00+09:00",
-      "end": "2026-12-04T04:00:00+09:00",
-      "genreIds": [
-        "architecture",
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0400-bsasahi",
-      "seriesId": "muse-series-bsasahi-京の絶景 mini",
-      "title": "京の絶景 mini",
-      "stationId": "bsasahi",
-      "start": "2026-12-04T04:00:00+09:00",
-      "end": "2026-12-04T04:30:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0415-ntv",
-      "seriesId": "muse-series-ntv-10月スタート アニメ『桃源暗鬼』〜日光・華厳の滝編〜見どころ徹底紹介SP！",
-      "title": "10月スタート アニメ『桃源暗鬼』〜日光・華厳の滝編〜見どころ徹底紹介SP！",
-      "stationId": "ntv",
-      "start": "2026-12-04T04:15:00+09:00",
-      "end": "2026-12-04T04:20:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0425-ntv",
-      "seriesId": "muse-series-ntv-劇場版公開記念！5分で分かる『薬屋のひとりごと』",
-      "title": "劇場版公開記念！5分で分かる『薬屋のひとりごと』",
-      "stationId": "ntv",
-      "start": "2026-12-04T04:25:00+09:00",
-      "end": "2026-12-04T04:30:00+09:00",
-      "genreIds": [
-        "movie",
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0425-tvk",
-      "seriesId": "muse-series-tvk-ドロンコロン",
-      "title": "ドロンコロン",
-      "stationId": "tvk",
-      "start": "2026-12-04T04:25:00+09:00",
-      "end": "2026-12-04T04:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0430-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-リマーカブル・リビング",
-      "title": "リマーカブル・リビング",
-      "stationId": "jcom_bs",
-      "start": "2026-12-04T04:30:00+09:00",
-      "end": "2026-12-04T05:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:55:00+09:00",
-      "updatedAt": "2026-12-03T19:55:00+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0430-mx",
-      "seriesId": "muse-series-mx-ビッグフィッシング",
-      "title": "ビッグフィッシング",
-      "stationId": "mx",
-      "start": "2026-12-04T04:30:00+09:00",
-      "end": "2026-12-04T05:00:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0445-bstbs",
-      "seriesId": "muse-series-bstbs-京都はんなり紀行",
-      "title": "京都はんなり紀行",
-      "stationId": "bstbs",
-      "start": "2026-12-04T04:45:00+09:00",
-      "end": "2026-12-04T04:54:00+09:00",
-      "genreIds": [
-        "architecture",
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0445-teletama",
-      "seriesId": "muse-series-teletama-四季 彩の国紀行",
-      "title": "四季 彩の国紀行",
-      "stationId": "teletama",
-      "start": "2026-12-04T04:45:00+09:00",
-      "end": "2026-12-04T05:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0500-mx",
-      "seriesId": "muse-series-mx-てつりょー！meet with 鉄道むすめ（リピート放送）",
-      "title": "てつりょー！meet with 鉄道むすめ（リピート放送）",
-      "stationId": "mx",
-      "start": "2026-12-04T05:00:00+09:00",
-      "end": "2026-12-04T05:30:00+09:00",
-      "genreIds": [
-        "railway",
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0555-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-名曲アルバム",
-      "title": "名曲アルバム",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T05:55:00+09:00",
-      "end": "2026-12-04T06:00:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0600-bs10",
-      "seriesId": "muse-series-bs10-ロングブレス",
-      "title": "ロングブレス",
-      "stationId": "bs10",
-      "start": "2026-12-04T06:00:00+09:00",
-      "end": "2026-12-04T06:30:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:55:00+09:00",
-      "updatedAt": "2026-12-03T19:55:00+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0610-nhk_e",
-      "seriesId": "muse-series-nhk_e-きょうの健康",
-      "title": "きょうの健康",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T06:10:00+09:00",
-      "end": "2026-12-04T06:25:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0625-nhk_e",
-      "seriesId": "muse-series-nhk_e-テレビ体操",
-      "title": "テレビ体操",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T06:25:00+09:00",
-      "end": "2026-12-04T06:35:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0630-bs12",
-      "seriesId": "muse-series-bs12-VS 今平周吾",
-      "title": "VS 今平周吾",
-      "stationId": "bs12",
-      "start": "2026-12-04T06:30:00+09:00",
-      "end": "2026-12-04T07:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0630-tvk",
-      "seriesId": "muse-series-tvk-ごりやくさん",
-      "title": "ごりやくさん",
-      "stationId": "tvk",
-      "start": "2026-12-04T06:30:00+09:00",
-      "end": "2026-12-04T06:55:00+09:00",
-      "genreIds": [
-        "architecture",
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0640-nhk_e",
-      "seriesId": "muse-series-nhk_e-プチプチ・アニメ リヴ＆ベル大きな服屋さんとふしぎなリボン",
-      "title": "プチプチ・アニメ リヴ＆ベル大きな服屋さんとふしぎなリボン",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T06:40:00+09:00",
-      "end": "2026-12-04T06:45:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "syobocal-726602",
-      "seriesId": "syobocal-title-1903",
-      "title": "はなかっぱ",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T07:20:00+09:00",
-      "end": "2026-12-04T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0729-bs10",
-      "seriesId": "muse-series-bs10-鈴木拓とマルコスの釣りわっしょい！",
-      "title": "鈴木拓とマルコスの釣りわっしょい！",
-      "stationId": "bs10",
-      "start": "2026-12-04T07:29:00+09:00",
-      "end": "2026-12-04T07:59:00+09:00",
-      "genreIds": [
-        "fishing"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0730-mx",
-      "seriesId": "muse-series-mx-原田伸郎のめざせパーゴルフⅢ",
-      "title": "原田伸郎のめざせパーゴルフⅢ",
-      "stationId": "mx",
-      "start": "2026-12-04T07:30:00+09:00",
-      "end": "2026-12-04T08:00:00+09:00",
-      "genreIds": [
-        "golf"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0730-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-シナぷしゅ",
-      "title": "シナぷしゅ",
-      "stationId": "tvtokyo",
-      "start": "2026-12-04T07:30:00+09:00",
-      "end": "2026-12-04T07:57:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0745-nhk_bs",
-      "seriesId": "muse-series-nhk_bs-にっぽん縦断 こころ旅",
-      "title": "にっぽん縦断 こころ旅",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T07:45:00+09:00",
-      "end": "2026-12-04T08:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0745-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-にっぽん縦断 こころ旅 おかわり",
-      "title": "にっぽん縦断 こころ旅 おかわり",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-12-04T07:45:00+09:00",
-      "end": "2026-12-04T08:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0757-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-ミャクぷしゅ",
-      "title": "ミャクぷしゅ",
-      "stationId": "tvtokyo",
-      "start": "2026-12-04T07:57:00+09:00",
-      "end": "2026-12-04T08:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0800-mx",
-      "seriesId": "muse-series-mx-クッキングパパ",
-      "title": "クッキングパパ",
-      "stationId": "mx",
-      "start": "2026-12-04T08:00:00+09:00",
-      "end": "2026-12-04T08:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0800-mx2",
-      "seriesId": "muse-series-mx2-クッキングパパ #47",
-      "title": "クッキングパパ #47",
-      "stationId": "mx2",
-      "start": "2026-12-04T08:00:00+09:00",
-      "end": "2026-12-04T08:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0800-tvtokyo",
-      "seriesId": "muse-series-tvtokyo-いい旅、見つかる 教えて！ツアーの達人",
-      "title": "いい旅、見つかる 教えて！ツアーの達人",
-      "stationId": "tvtokyo",
-      "start": "2026-12-04T08:00:00+09:00",
-      "end": "2026-12-04T08:15:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0830-bsntv",
-      "seriesId": "muse-series-bsntv-それいけ！アンパンマンくらぶ",
-      "title": "それいけ！アンパンマンくらぶ",
-      "stationId": "bsntv",
-      "start": "2026-12-04T08:30:00+09:00",
-      "end": "2026-12-04T09:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0830-jcom_bs",
-      "seriesId": "muse-series-jcom_bs-チョイス＠病気になったとき",
-      "title": "チョイス＠病気になったとき",
-      "stationId": "jcom_bs",
-      "start": "2026-12-04T08:30:00+09:00",
-      "end": "2026-12-04T09:30:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0830-tvk",
-      "seriesId": "muse-series-tvk-時代劇荒野の素浪人",
-      "title": "時代劇荒野の素浪人",
-      "stationId": "tvk",
-      "start": "2026-12-04T08:30:00+09:00",
-      "end": "2026-12-04T09:30:00+09:00",
-      "genreIds": [
-        "ghost",
-        "ufo"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0845-nhk_e",
-      "seriesId": "muse-series-nhk_e-プチプチ・アニメ ころがし屋のプンこの子はだあれ？",
-      "title": "プチプチ・アニメ ころがし屋のプンこの子はだあれ？",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T08:45:00+09:00",
-      "end": "2026-12-04T08:50:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0850-nhk_e",
-      "seriesId": "muse-series-nhk_e-まいにちスクスク",
-      "title": "まいにちスクスク",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T08:50:00+09:00",
-      "end": "2026-12-04T08:55:00+09:00",
-      "genreIds": [
-        "health"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0855-bs10",
-      "seriesId": "muse-series-bs10-マネして踊って！DANCE TRAIN 5minutes",
-      "title": "マネして踊って！DANCE TRAIN 5minutes",
-      "stationId": "bs10",
-      "start": "2026-12-04T08:55:00+09:00",
-      "end": "2026-12-04T09:00:00+09:00",
-      "genreIds": [
-        "dance"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0900-bs10",
-      "seriesId": "muse-series-bs10-にっぽん城紀行",
-      "title": "にっぽん城紀行",
-      "stationId": "bs10",
-      "start": "2026-12-04T09:00:00+09:00",
-      "end": "2026-12-04T09:13:00+09:00",
-      "genreIds": [
-        "architecture",
-        "travel"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
-    {
-      "id": "muse-20261130-20261204-0900-nhk_bs",
-      "seriesId": "official-series-darkside",
-      "title": "ダークサイドミステリー「歴史の闇！ヒトラーは生きている？消えた遺体・UFO説」",
-      "stationId": "nhk_bs",
-      "start": "2026-12-04T09:00:00+09:00",
-      "end": "2026-12-04T10:00:00+09:00",
-      "genreIds": [
-        "ufo"
-      ],
-      "status": "provider_confirmed",
-      "checkedAt": "2026-11-30T12:25:55+09:00",
-      "updatedAt": "2026-11-30T12:25:55+09:00"
-    },
-    {
-      "id": "muse-20261203-20261204-0910-nhk_e",
-      "seriesId": "muse-series-nhk_e-銀河銭湯パンタくん「いんせきたまごのひみつ」",
-      "title": "銀河銭湯パンタくん「いんせきたまごのひみつ」",
-      "stationId": "nhk_e",
-      "start": "2026-12-04T09:10:00+09:00",
-      "end": "2026-12-04T09:20:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "status": "provider_reported",
-      "checkedAt": "2026-12-03T19:27:44+09:00",
-      "updatedAt": "2026-12-03T19:27:44+09:00"
-    },
     {
       "id": "muse-20261203-20261204-0955-nhk_g",
       "seriesId": "muse-series-nhk_g-みんなの体操",
@@ -2414,8 +913,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-1759-mx",
@@ -2526,8 +1025,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-1850-bs12",
@@ -2568,8 +1067,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261130-20261204-1900-bs12",
@@ -2907,8 +1406,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-2130-jcom_bs",
@@ -3132,8 +1631,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-715392",
@@ -3146,8 +1645,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-2300-bstbs",
@@ -3216,8 +1715,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-720274",
@@ -3230,8 +1729,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-720011",
@@ -3244,8 +1743,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-2330-bstbs",
@@ -3300,8 +1799,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-722296",
@@ -3314,8 +1813,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261204-2330-tbs",
@@ -3384,8 +1883,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718494",
@@ -3398,8 +1897,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718516",
@@ -3412,8 +1911,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0000-tvk",
@@ -3454,8 +1953,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0030-bstvtokyo",
@@ -3496,8 +1995,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0030-nhk_e",
@@ -3583,8 +2082,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0100-nhk_bs",
@@ -3653,8 +2152,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0125-bsyoshimoto",
@@ -3724,8 +2223,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0200-nhk_bs",
@@ -3780,8 +2279,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0230-teletama",
@@ -3911,8 +2410,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0330-jcom_bs",
@@ -4107,8 +2606,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0525-chiba",
@@ -4379,8 +2878,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0745-mx",
@@ -4691,8 +3190,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-0930-tvk",
@@ -4720,8 +3219,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-722421",
@@ -4734,8 +3233,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-1000-teletama",
@@ -5086,8 +3585,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-1630-tvasahi",
@@ -5242,8 +3741,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261130-20261205-1730-tvtokyo",
@@ -5354,8 +3853,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-1800-tvasahi",
@@ -5411,8 +3910,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-1830-bs11",
@@ -5823,8 +4322,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "chatgpt-bstvtokyo-20261205-2200-kasuga-jibasen",
@@ -5865,8 +4364,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-2200-teletama",
@@ -5935,8 +4434,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-2236-tvtokyo",
@@ -6005,8 +4504,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-2300-mx",
@@ -6089,8 +4588,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717590",
@@ -6103,8 +4602,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-2330-bsntv",
@@ -6146,8 +4645,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718269",
@@ -6160,8 +4659,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-719901",
@@ -6175,8 +4674,8 @@
         "ufo"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261205-2345-ntv",
@@ -6217,8 +4716,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0000-bsntv",
@@ -6245,8 +4744,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-716948",
@@ -6259,8 +4758,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0030-bsasahi",
@@ -6301,8 +4800,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0030-nhk_e",
@@ -6372,8 +4871,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0100-bsfuji",
@@ -6471,8 +4970,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0134-bstvtokyo",
@@ -6541,8 +5040,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0230-bsasahi",
@@ -6922,8 +5421,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0700-bsyoshimoto",
@@ -7190,8 +5689,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0830-chiba",
@@ -7246,8 +5745,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0900-bsfuji",
@@ -7302,8 +5801,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0900-jcom_bs",
@@ -7330,8 +5829,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0915-jcom_bs",
@@ -7358,8 +5857,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-0928-nhk_bsp4k",
@@ -7442,8 +5941,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261130-20261206-1000-bsfuji",
@@ -7526,8 +6025,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-1000-tvtokyo",
@@ -8006,8 +6505,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-1655-bs12",
@@ -8035,8 +6534,8 @@
         "soccer"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717138",
@@ -8049,8 +6548,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261130-20261206-1725-nhk_e",
@@ -8134,8 +6633,8 @@
         "baseball"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-1800-bs12",
@@ -8603,8 +7102,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2130-tvk",
@@ -8659,8 +7158,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2200-teletama",
@@ -8729,8 +7228,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2230-tvk",
@@ -8799,8 +7298,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717842",
@@ -8813,8 +7312,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-722637",
@@ -8827,8 +7326,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718282",
@@ -8841,8 +7340,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2300-tvk",
@@ -8939,8 +7438,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-720727",
@@ -8953,8 +7452,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2330-bsyoshimoto",
@@ -8996,8 +7495,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717092",
@@ -9010,8 +7509,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261206-2350-tvtokyo",
@@ -9094,8 +7593,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0000-tbs",
@@ -9122,8 +7621,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718550",
@@ -9136,8 +7635,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0030-teletama",
@@ -9178,8 +7677,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-716583",
@@ -9192,8 +7691,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0100-bsfuji",
@@ -9220,8 +7719,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-721702",
@@ -9234,8 +7733,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-720339",
@@ -9248,8 +7747,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0110-bs11",
@@ -9291,8 +7790,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718703",
@@ -9305,8 +7804,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0130-teletama",
@@ -9418,8 +7917,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0200-tvk",
@@ -9787,8 +8286,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-0730-mx",
@@ -10932,8 +9431,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2154-tvtokyo",
@@ -11016,8 +9515,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2200-nhk_bsp4k",
@@ -11086,8 +9585,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2245-nhk_bs",
@@ -11142,8 +9641,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718359",
@@ -11156,8 +9655,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2300-bstbs",
@@ -11198,8 +9697,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2300-teletama",
@@ -11255,8 +9754,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-720048",
@@ -11269,8 +9768,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2330-bstbs",
@@ -11297,8 +9796,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261207-2356-tbs",
@@ -11325,8 +9824,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-0000-bsfuji",
@@ -11353,8 +9852,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717790",
@@ -11367,8 +9866,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-0000-tvtokyo",
@@ -11437,8 +9936,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-717413",
@@ -11451,8 +9950,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-0030-mx",
@@ -12007,8 +10506,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-0730-mx",
@@ -13050,8 +11549,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-2130-jcom_bs",
@@ -13148,8 +11647,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-2200-teletama",
@@ -13275,8 +11774,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-726716",
@@ -13289,8 +11788,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-2306-tvtokyo",
@@ -13332,8 +11831,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-719477",
@@ -13346,8 +11845,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-2330-chiba",
@@ -13388,8 +11887,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261208-2330-teletama",
@@ -13501,8 +12000,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-718504",
@@ -13515,8 +12014,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-716450",
@@ -13529,8 +12028,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-0030-chiba",
@@ -13557,8 +12056,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-0030-teletama",
@@ -13642,8 +12141,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "syobocal-722803",
@@ -13656,8 +12155,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-0100-nhk_bs",
@@ -13741,8 +12240,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-0145-fuji",
@@ -14155,8 +12654,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-0730-tvtokyo",
@@ -15295,8 +13794,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-2200-teletama",
@@ -15337,8 +13836,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-2255-bsfuji",
@@ -15407,8 +13906,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-2310-tvasahi",
@@ -15464,8 +13963,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-2330-tvk",
@@ -15507,8 +14006,8 @@
         "anime"
       ],
       "status": "provider_confirmed",
-      "checkedAt": "2026-12-03T20:00:29+09:00",
-      "updatedAt": "2026-12-03T20:00:29+09:00"
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     },
     {
       "id": "muse-20261203-20261209-2350-nhk_g",
@@ -15523,6 +14022,426 @@
       "status": "provider_reported",
       "checkedAt": "2026-12-03T19:27:44+09:00",
       "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-716655",
+      "seriesId": "syobocal-title-8003",
+      "title": "世界最強の魔女、始めました",
+      "stationId": "bs11",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-716679",
+      "seriesId": "syobocal-title-8004",
+      "title": "魔法少女育成計画restart",
+      "stationId": "bsfuji",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-718755",
+      "seriesId": "syobocal-title-7939",
+      "title": "天は赤い河のほとり",
+      "stationId": "bsntv",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-717827",
+      "seriesId": "syobocal-title-8026",
+      "title": "ブラッククローバー 2nd Season",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-715381",
+      "seriesId": "syobocal-title-7981",
+      "title": "転生したら剣でしたⅡ",
+      "stationId": "mx",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0000-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-新テニスの王子様 U-17WC決勝メンバー決定戦",
+      "title": "新テニスの王子様 U-17WC決勝メンバー決定戦",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-722271",
+      "seriesId": "syobocal-title-8044",
+      "title": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": "2026-12-10T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-716251",
+      "seriesId": "syobocal-title-7996",
+      "title": "獣王武神ダンデヴァイン",
+      "stationId": "bs11",
+      "start": "2026-12-10T00:30:00+09:00",
+      "end": "2026-12-10T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-719744",
+      "seriesId": "syobocal-title-8047",
+      "title": "百妖譜 第3期京師篇",
+      "stationId": "bsfuji",
+      "start": "2026-12-10T00:30:00+09:00",
+      "end": "2026-12-10T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-717163",
+      "seriesId": "syobocal-title-8010",
+      "title": "探偵はもう、死んでいる。 Season2",
+      "stationId": "bsntv",
+      "start": "2026-12-10T00:30:00+09:00",
+      "end": "2026-12-10T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-716239",
+      "seriesId": "syobocal-title-7996",
+      "title": "獣王武神ダンデヴァイン",
+      "stationId": "mx",
+      "start": "2026-12-10T00:30:00+09:00",
+      "end": "2026-12-10T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0054-ntv",
+      "seriesId": "muse-series-ntv-金曜ロードショー「薬屋のひとりごと」",
+      "title": "金曜ロードショー「薬屋のひとりごと」",
+      "stationId": "ntv",
+      "start": "2026-12-10T00:54:00+09:00",
+      "end": "2026-12-10T00:59:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-720514",
+      "seriesId": "syobocal-title-8057",
+      "title": "彼女の友達",
+      "stationId": "bs11",
+      "start": "2026-12-10T01:00:00+09:00",
+      "end": "2026-12-10T01:15:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0100-bsntv",
+      "seriesId": "muse-series-bsntv-アニメ 紫禁・御猫房〜紫禁城猫警備室〜",
+      "title": "アニメ 紫禁・御猫房〜紫禁城猫警備室〜",
+      "stationId": "bsntv",
+      "start": "2026-12-10T01:00:00+09:00",
+      "end": "2026-12-10T01:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-722915",
+      "seriesId": "syobocal-title-8078",
+      "title": "紫禁・御猫房～紫禁城猫警備室～",
+      "stationId": "bsntv",
+      "start": "2026-12-10T01:00:00+09:00",
+      "end": "2026-12-10T01:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0100-mx",
+      "seriesId": "muse-series-mx-魔法少女にあこがれて",
+      "title": "魔法少女にあこがれて",
+      "stationId": "mx",
+      "start": "2026-12-10T01:00:00+09:00",
+      "end": "2026-12-10T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0105-tvk",
+      "seriesId": "muse-series-tvk-あおほし",
+      "title": "あおほし",
+      "stationId": "tvk",
+      "start": "2026-12-10T01:05:00+09:00",
+      "end": null,
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-720502",
+      "seriesId": "syobocal-title-8056",
+      "title": "ダークサモナーとデキている",
+      "stationId": "bs11",
+      "start": "2026-12-10T01:15:00+09:00",
+      "end": "2026-12-10T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0125-bsyoshimoto",
+      "seriesId": "muse-series-bsyoshimoto-アニメ ふんばるず",
+      "title": "アニメ ふんばるず",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-10T01:25:00+09:00",
+      "end": "2026-12-10T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0145-fuji",
+      "seriesId": "muse-series-fuji-帰還者の魔法は特別です 第二期＜＋Ultra＞ ＃10",
+      "title": "帰還者の魔法は特別です 第二期＜＋Ultra＞ ＃10",
+      "stationId": "fuji",
+      "start": "2026-12-10T01:45:00+09:00",
+      "end": "2026-12-10T02:15:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0155-tvasahi",
+      "seriesId": "muse-series-tvasahi-ニカゲーム",
+      "title": "ニカゲーム",
+      "stationId": "tvasahi",
+      "start": "2026-12-10T01:55:00+09:00",
+      "end": "2026-12-10T02:20:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0215-fuji",
+      "seriesId": "muse-series-fuji-百妖譜 第3期京師篇＜B8station＞ ＃10",
+      "title": "百妖譜 第3期京師篇＜B8station＞ ＃10",
+      "stationId": "fuji",
+      "start": "2026-12-10T02:15:00+09:00",
+      "end": "2026-12-10T02:45:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0225-tvk",
+      "seriesId": "muse-series-tvk-ドロンコロン",
+      "title": "ドロンコロン",
+      "stationId": "tvk",
+      "start": "2026-12-10T02:25:00+09:00",
+      "end": "2026-12-10T02:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0235-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-推しエンタTV！",
+      "title": "推しエンタTV！",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T02:35:00+09:00",
+      "end": "2026-12-10T02:50:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0420-ntv",
+      "seriesId": "muse-series-ntv-劇場版公開記念！5分で分かる『薬屋のひとりごと』",
+      "title": "劇場版公開記念！5分で分かる『薬屋のひとりごと』",
+      "stationId": "ntv",
+      "start": "2026-12-10T04:20:00+09:00",
+      "end": "2026-12-10T04:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "muse-20261203-20261210-0425-ntv",
+      "seriesId": "muse-series-ntv-『劇場版 薬屋のひとりごと 亡妃の秘宝』の魅力を徹底深掘り！",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』の魅力を徹底深掘り！",
+      "stationId": "ntv",
+      "start": "2026-12-10T04:25:00+09:00",
+      "end": "2026-12-10T04:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_reported",
+      "checkedAt": "2026-12-03T19:27:44+09:00",
+      "updatedAt": "2026-12-03T19:27:44+09:00"
+    },
+    {
+      "id": "syobocal-726606",
+      "seriesId": "syobocal-title-1903",
+      "title": "はなかっぱ",
+      "stationId": "nhk_e",
+      "start": "2026-12-10T07:20:00+09:00",
+      "end": "2026-12-10T07:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-716476",
+      "seriesId": "syobocal-title-7998",
+      "title": "FX戦士くるみちゃん",
+      "stationId": "mx",
+      "start": "2026-12-10T22:30:00+09:00",
+      "end": "2026-12-10T23:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-717878",
+      "seriesId": "syobocal-title-8023",
+      "title": "佐々木とピーちゃん Season2",
+      "stationId": "bsntv",
+      "start": "2026-12-10T23:00:00+09:00",
+      "end": "2026-12-10T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
+    },
+    {
+      "id": "syobocal-716754",
+      "seriesId": "syobocal-title-8008",
+      "title": "氷の城壁(第2期)",
+      "stationId": "tbs",
+      "start": "2026-12-10T23:56:00+09:00",
+      "end": "2026-12-11T00:26:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-04T09:20:29+09:00",
+      "updatedAt": "2026-12-04T09:20:29+09:00"
     }
   ]
 }
