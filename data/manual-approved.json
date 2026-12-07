@@ -46598,6 +46598,151 @@
       "publicationApproved": true,
       "origin": "chatgpt_individual_program_guide_facts",
       "genreBasis": "超能力や信仰治療の真偽を検証する特集。"
+    },
+    {
+      "id": "chatgpt-tvasahi-20261207-2315-showman",
+      "seriesId": "muse-architecture-series-07",
+      "title": "光一＆シゲのSHOWマン!!「劇団四季 リトルマーメイド」",
+      "stationId": "tvasahi",
+      "start": "2026-12-07T23:15:00+09:00",
+      "end": "2026-12-07T23:45:00+09:00",
+      "genreIds": [
+        "disney"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261207_01810.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇団四季のディズニーミュージカルを特集。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261210-1340-city-heat",
+      "seriesId": "manual-series-city-heat",
+      "title": "午後のロードショー「シティヒート」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T13:40:00+09:00",
+      "end": "2026-12-10T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612101340.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画の放送。"
+    },
+    {
+      "id": "chatgpt-tbs-20261210-2200-yakai",
+      "seriesId": "manual-series-yakai",
+      "title": "櫻井・有吉THE夜会「ディズニー・クルーズSP」",
+      "stationId": "tbs",
+      "start": "2026-12-10T22:00:00+09:00",
+      "end": "2026-12-10T22:57:00+09:00",
+      "genreIds": [
+        "disney"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261210_C8CE.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ディズニーのクルーズを特集。"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261210-2230-kenkoba",
+      "seriesId": "chatgpt-series-kenkoba-bizihotels",
+      "title": "ケンコバのほろ酔いビジホ泊 全国版「藤岡市（群馬県）」#150",
+      "stationId": "bsasahi",
+      "start": "2026-12-10T22:30:00+09:00",
+      "end": "2026-12-10T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/business_hotel/",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "群馬藤岡駅周辺の街歩きと宿の紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-0235-footbrain",
+      "seriesId": "muse-series-tvtokyo-FOOT×BRAIN+",
+      "title": "FOOT×BRAIN＋",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T02:35:00+09:00",
+      "end": null,
+      "genreIds": [
+        "soccer"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/footbrain/",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "サッカーを扱う番組の日時指定予告。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-1730-the-fishing",
+      "seriesId": "chatgpt-series-the-fishing",
+      "title": "THEフィッシング「照英が挑む！トラフグ釣り」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T17:30:00+09:00",
+      "end": "2026-12-12T18:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/13037_202612121730.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "伊勢湾でのトラフグ釣り。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-2200-kasuga",
+      "seriesId": "chatgpt-series-kasuga-jibasen",
+      "title": "オードリー春日の知らない街で自腹せんべろ「志木駅・カッパ伝説」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T22:00:00+09:00",
+      "end": "2026-12-12T22:30:00+09:00",
+      "genreIds": [
+        "travel",
+        "ufo"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/28350_202612122200.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "志木の街歩きと、地元のカッパ伝説の紹介。"
+    },
+    {
+      "id": "chatgpt-tbs-20261213-1800-world-heritage",
+      "seriesId": "chatgpt-series-world-heritage",
+      "title": "世界遺産",
+      "stationId": "tbs",
+      "start": "2026-12-13T18:00:00+09:00",
+      "end": null,
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261213_C935.html",
+      "checkedAt": "2026-12-07T03:33:39Z",
+      "updatedAt": "2026-12-07T03:33:39Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "番組の年末回で各地の世界遺産を紹介。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
