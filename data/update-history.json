@@ -1,30 +1,5 @@
 [
   {
-    "at": "2026-11-26T18:30:24+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 576,
-    "aiAccepted": 0,
-    "aiHeld": 60,
-    "batchId": "phase15-interactive-20261029",
-    "researchExecutionContext": "interactive_preflight",
-    "diff": {
-      "added": [],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": []
-    },
-    "counts": {
-      "added": 0,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 0
-    },
-    "publicationVerified": false
-  },
-  {
     "at": "2026-11-26T18:42:25+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -6880,5 +6855,41 @@
       "semanticSha256": "00d71e05d886386f9a5fdcc51e72fb5195fcbd4eb68810659ca4af45c21fed02",
       "programs": 640
     }
+  },
+  {
+    "at": "2026-12-07T16:00:14+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 630,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "chatgpt-bsyoshimoto-20261207-1300-jimotonochikara",
+        "muse-20261203-20261207-1300-nhk_bs",
+        "muse-20261203-20261207-1355-nhk_g",
+        "muse-20261203-20261207-1431-bsntv",
+        "muse-20261203-20261207-1459-bs10",
+        "muse-20261203-20261207-1500-nhk_e",
+        "muse-20261203-20261207-1525-bstvtokyo",
+        "muse-20261203-20261207-1530-nhk_e",
+        "muse-20261203-20261207-1600-bs10",
+        "official-tvtokyo-20261207-1340-flood"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 10
+    },
+    "publicationVerified": false
   }
 ]
