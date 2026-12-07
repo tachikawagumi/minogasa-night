@@ -46743,6 +46743,222 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "番組の年末回で各地の世界遺産を紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261210-0800-tour-guide",
+      "seriesId": "muse-series-tvtokyo-いい旅、見つかる 教えて！ツアーの達人",
+      "title": "いい旅、見つかる 教えて！ツアーの達人",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T08:00:00+09:00",
+      "end": "2026-12-10T08:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/25146_202612100800.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "旅行の行き先や楽しみ方を紹介。"
+    },
+    {
+      "id": "chatgpt-tbs-20261210-1900-prebato",
+      "seriesId": "chatgpt-series-prebato",
+      "title": "プレバト!! 3時間SP",
+      "stationId": "tbs",
+      "start": "2026-12-10T19:00:00+09:00",
+      "end": "2026-12-10T22:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261210_C8CB.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "俳句のグランドチャンピオン決定戦。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-0800-tour-guide",
+      "seriesId": "muse-series-tvtokyo-いい旅、見つかる 教えて！ツアーの達人",
+      "title": "いい旅、見つかる 教えて！ツアーの達人",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T08:00:00+09:00",
+      "end": "2026-12-11T08:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/25146_202612110800.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "旅行の行き先や楽しみ方を紹介。"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261212-1630-sauna-medetai",
+      "seriesId": "chatgpt-series-sauna-wo-medetai",
+      "title": "サウナを愛でたい「神奈川県厚木市 サウナニューカナコ 厚木店」",
+      "stationId": "bsasahi",
+      "start": "2026-12-12T16:30:00+09:00",
+      "end": "2026-12-12T16:56:00+09:00",
+      "genreIds": [
+        "onsen"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/sauna/",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "厚木のサウナ施設を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bsntv-20261212-1800-little-villages-italy",
+      "seriesId": "chatgpt-series-little-villages-italy",
+      "title": "小さな村の物語 イタリア「サン・ジョヴァンニ・デッレ・コンテエ」#480",
+      "stationId": "bsntv",
+      "start": "2026-12-12T18:00:00+09:00",
+      "end": "2026-12-12T18:54:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bs4.jp/italy/",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "トスカーナ州の村と地域の暮らし。"
+    },
+    {
+      "id": "chatgpt-tbs-20261213-0700-genki",
+      "seriesId": "chatgpt-series-genki",
+      "title": "健康カプセル！ゲンキの時間",
+      "stationId": "tbs",
+      "start": "2026-12-13T07:00:00+09:00",
+      "end": "2026-12-13T07:30:00+09:00",
+      "genreIds": [
+        "health"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261213_C923.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "身近な健康問題を扱う情報番組。"
+    },
+    {
+      "id": "chatgpt-tbs-20261213-1430-kamiwaza",
+      "seriesId": "muse-series-tbs-神業チャレンジ",
+      "title": "神業チャレンジ",
+      "stationId": "tbs",
+      "start": "2026-12-13T14:30:00+09:00",
+      "end": "2026-12-13T15:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261213_C92E.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "技に挑戦するバラエティの放送枠。"
+    },
+    {
+      "id": "chatgpt-tbs-20261213-2254-tokyo-sorairo",
+      "seriesId": "chatgpt-series-tokyo-sorairo",
+      "title": "東京空色さんぽ",
+      "stationId": "tbs",
+      "start": "2026-12-13T22:54:00+09:00",
+      "end": "2026-12-13T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261213_C93E.html",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "東京の街を紹介する紀行ミニ番組。"
+    },
+    {
+      "id": "chatgpt-bsasahi152-20261210-1556-figure-gpf",
+      "seriesId": "chatgpt-series-figure-gpf2026",
+      "title": "フィギュアスケート ジュニアGPファイナル 男女ショート",
+      "stationId": "bsasahi152",
+      "start": "2026-12-10T15:56:00+09:00",
+      "end": null,
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/figure2026/",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "152chでジュニア男女ショートを中継。"
+    },
+    {
+      "id": "chatgpt-bsasahi152-20261211-1830-figure-gpf",
+      "seriesId": "chatgpt-series-figure-gpf2026",
+      "title": "フィギュアスケート GPファイナル ペアショート・ジュニア女子フリー",
+      "stationId": "bsasahi152",
+      "start": "2026-12-11T18:30:00+09:00",
+      "end": null,
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/figure2026/",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "152chでペアとジュニア女子の競技を中継。"
+    },
+    {
+      "id": "chatgpt-ntv-20261211-2100-kinro-kusuriya",
+      "seriesId": "chatgpt-series-kinyo-roadshow",
+      "title": "金曜ロードショー「薬屋のひとりごと 偽りの妃と最後の舞台」",
+      "stationId": "ntv",
+      "start": "2026-12-11T21:00:00+09:00",
+      "end": "2026-12-11T22:54:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://kinro.ntv.co.jp/lineup/20261211",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場版そのものではなくTVアニメの特別編集版。"
+    },
+    {
+      "id": "chatgpt-bsasahi152-20261212-1700-figure-gpf",
+      "seriesId": "chatgpt-series-figure-gpf2026",
+      "title": "フィギュアスケート GPファイナル ペアフリー・ジュニア男子フリー",
+      "stationId": "bsasahi152",
+      "start": "2026-12-12T17:00:00+09:00",
+      "end": null,
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/figure2026/",
+      "checkedAt": "2026-12-07T03:42:19Z",
+      "updatedAt": "2026-12-07T03:42:19Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "152chでペアとジュニア男子の競技を中継。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
