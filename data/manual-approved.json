@@ -49420,6 +49420,60 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "ぬいぐるみを題材にしたショートアニメ第11話。"
+    },
+    {
+      "id": "official-bs12-202612111900-kensei",
+      "seriesId": "official-series-bs12-kensei",
+      "title": "拳精",
+      "stationId": "bs12",
+      "start": "2026-12-11T19:00:00+09:00",
+      "end": "2026-12-11T20:55:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.atpress.ne.jp/news/7584315",
+      "checkedAt": "2026-12-08T07:04:58+09:00",
+      "updatedAt": "2026-12-08T07:04:58+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "放送局の発表にあるジャッキー・チェン主演の劇場映画。"
+    },
+    {
+      "id": "official-bsasahi-202612130830-oiso-hiraya",
+      "seriesId": "official-series-bsasahi-tatemono",
+      "title": "渡辺篤史の建もの探訪「庭を包み込んだ大磯の平屋」",
+      "stationId": "bsasahi",
+      "start": "2026-12-13T08:30:00+09:00",
+      "end": "2026-12-13T09:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/tatemono/",
+      "checkedAt": "2026-12-08T07:04:58+09:00",
+      "updatedAt": "2026-12-08T07:04:58+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "中庭を囲む大磯の平屋の設計を紹介。"
+    },
+    {
+      "id": "official-bsasahi-202612131600-genkan-kutsu",
+      "seriesId": "official-series-bsasahi-beforeafter",
+      "title": "大改造!!劇的ビフォーアフター スペシャル「玄関に靴が浮かぶ家」",
+      "stationId": "bsasahi",
+      "start": "2026-12-13T16:00:00+09:00",
+      "end": "2026-12-13T18:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.bs-asahi.co.jp/beforeafter/",
+      "checkedAt": "2026-12-08T07:04:58+09:00",
+      "updatedAt": "2026-12-08T07:04:58+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "築125年のかやぶき民家の改修を紹介。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
