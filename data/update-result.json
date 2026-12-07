@@ -1,53 +1,38 @@
 {
-  "at": "2026-12-07T12:34:08+09:00",
-  "status": "published",
+  "at": "2026-12-07T12:42:36+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 493,
+  "publicPrograms": 505,
   "aiAccepted": 0,
   "aiHeld": 72,
   "batchId": "heartbeat-20261202T061516Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
     "added": [
-      "chatgpt-bsasahi-20261210-2230-kenkoba",
-      "chatgpt-bstvtokyo-20261212-2200-kasuga",
-      "chatgpt-tbs-20261210-2200-yakai",
-      "chatgpt-tbs-20261213-1800-world-heritage",
-      "chatgpt-tvasahi-20261207-2315-showman",
-      "chatgpt-tvtokyo-20261210-1340-city-heat",
-      "chatgpt-tvtokyo-20261211-0235-footbrain",
-      "chatgpt-tvtokyo-20261212-1730-the-fishing"
+      "chatgpt-bsasahi-20261212-1630-sauna-medetai",
+      "chatgpt-bsasahi152-20261210-1556-figure-gpf",
+      "chatgpt-bsasahi152-20261211-1830-figure-gpf",
+      "chatgpt-bsasahi152-20261212-1700-figure-gpf",
+      "chatgpt-bsntv-20261212-1800-little-villages-italy",
+      "chatgpt-ntv-20261211-2100-kinro-kusuriya",
+      "chatgpt-tbs-20261210-1900-prebato",
+      "chatgpt-tbs-20261213-0700-genki",
+      "chatgpt-tbs-20261213-1430-kamiwaza",
+      "chatgpt-tbs-20261213-2254-tokyo-sorairo",
+      "chatgpt-tvtokyo-20261210-0800-tour-guide",
+      "chatgpt-tvtokyo-20261211-0800-tour-guide"
     ],
     "scheduleChanged": [],
     "genreChanged": [],
     "removed": [],
-    "expired": [
-      "muse-20261203-20261207-0955-nhk_g",
-      "muse-20261203-20261207-0955-tvasahi",
-      "muse-20261203-20261207-1000-nhk_bs",
-      "muse-20261203-20261207-1010-tvasahi",
-      "muse-20261203-20261207-1110-nhk_e",
-      "muse-20261203-20261207-1130-nhk_g",
-      "muse-20261203-20261207-1200-nhk_bs",
-      "muse-20261203-20261207-1200-nhk_e",
-      "muse-20261203-20261207-1200-tvtokyo",
-      "muse-20261203-20261207-1230-nhk_bs",
-      "muse-20261203-20261207-1230-ouj_ex"
-    ]
+    "expired": []
   },
   "counts": {
-    "added": 8,
+    "added": 12,
     "scheduleChanged": 0,
     "genreChanged": 0,
     "removed": 0,
-    "expired": 11
+    "expired": 0
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-07T12:34:32+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "02a01c810d89c2566eb8c13c3ec97e34c98952067b57d03eb7f0322c03331235",
-    "programs": 493
-  }
+  "publicationVerified": false
 }
