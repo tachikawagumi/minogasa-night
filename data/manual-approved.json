@@ -47861,6 +47861,1565 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "番組公式の次回告知と番組表が一致。呪物・怪異の体験談と都市伝説の特集。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261207-1300-jimotonochikara",
+      "seriesId": "chatgpt-series-jimotonochikara",
+      "title": "発信Live ジモトノチカラ！(12/7)",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-07T13:00:00+09:00",
+      "end": "2026-12-07T16:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000020953/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地の観光やグルメを紹介。"
+    },
+    {
+      "id": "chatgpt-fuji-20261207-1900-nepleague",
+      "seriesId": "chatgpt-series-nepleague",
+      "title": "ネプリーグ",
+      "stationId": "fuji",
+      "start": "2026-12-07T19:00:00+09:00",
+      "end": "2026-12-07T20:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/nepleague/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "出演者のチーム対抗クイズ。"
+    },
+    {
+      "id": "chatgpt-ntv-20261208-0059-vs-choutokkyu",
+      "seriesId": "chatgpt-series-vs-choutokkyu",
+      "title": "VS.超特急",
+      "stationId": "ntv",
+      "start": "2026-12-08T00:59:00+09:00",
+      "end": "2026-12-08T01:29:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DA4",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "嘘を見破るダウトゲームなどに挑戦。"
+    },
+    {
+      "id": "chatgpt-ntv-20261208-1155-hirunandesu",
+      "seriesId": "chatgpt-series-hirunandesu",
+      "title": "ヒルナンデス！「温泉シーズン到来！箱根出身チョコプラ松尾が案内する箱根旅」",
+      "stationId": "ntv",
+      "start": "2026-12-08T11:55:00+09:00",
+      "end": "2026-12-08T13:55:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DB5",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "箱根の温泉・観光特集。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261208-1300-jimotonochikara",
+      "seriesId": "chatgpt-series-jimotonochikara",
+      "title": "発信Live ジモトノチカラ！(12/8)",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-08T13:00:00+09:00",
+      "end": "2026-12-08T16:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000020953/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地の観光やグルメを紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261208-1540-yojigoji",
+      "seriesId": "muse-series-tvtokyo-よじごじDays",
+      "title": "よじごじDays",
+      "stationId": "tvtokyo",
+      "start": "2026-12-08T15:40:00+09:00",
+      "end": "2026-12-08T16:54:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/24481_202612081540.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "浮世絵を手がかりに東京・富士山周辺の風景を訪ねる。"
+    },
+    {
+      "id": "chatgpt-ntv-20261208-2254-off-the-pitch",
+      "seriesId": "muse-report-series-ntv-17-オフ・ザ・ピッチ",
+      "title": "オフ・ザ・ピッチ",
+      "stationId": "ntv",
+      "start": "2026-12-08T22:54:00+09:00",
+      "end": "2026-12-08T23:00:00+09:00",
+      "genreIds": [
+        "soccer"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DB9",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "FC東京のJリーグ選手を取材。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261209-0705-ohasta",
+      "seriesId": "muse-supp-series-tvtokyo-おはスタ",
+      "title": "おはスタ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-09T07:05:00+09:00",
+      "end": "2026-12-09T07:30:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14189_202612090705.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ロブロックス大会の回。"
+    },
+    {
+      "id": "chatgpt-ntv-20261209-1900-the-floor",
+      "seriesId": "chatgpt-series-the-floor",
+      "title": "THE FLOOR 2時間SP",
+      "stationId": "ntv",
+      "start": "2026-12-09T19:00:00+09:00",
+      "end": "2026-12-09T21:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DD1",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "番組の中心が陣取りクイズ大会。"
+    },
+    {
+      "id": "chatgpt-ntv-20261209-2359-save-money",
+      "seriesId": "chatgpt-series-save-money",
+      "title": "賞金先渡しクイズ SAVE MONEY",
+      "stationId": "ntv",
+      "start": "2026-12-09T23:59:00+09:00",
+      "end": "2026-12-10T00:54:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DD7",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "解答の誤差で賞金が決まるクイズ企画。"
+    },
+    {
+      "id": "chatgpt-ntv-20261210-0135-mystery-baton",
+      "seriesId": "chatgpt-series-mystery-baton",
+      "title": "ミステリーバトン 奇妙な空間…そこで待ち受ける「継承」とは？",
+      "stationId": "ntv",
+      "start": "2026-12-10T01:35:00+09:00",
+      "end": "2026-12-10T02:35:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DDB",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "未知の生物や奇妙な空間を題材にしたミステリー。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261210-1130-yashiki-golf",
+      "seriesId": "muse-series-bsyoshimoto-ニューヨーク屋敷のゴルフ交友録 #17",
+      "title": "ニューヨーク屋敷のゴルフ交友録 #17",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-10T11:30:00+09:00",
+      "end": "2026-12-10T12:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000023931/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフをプレー。"
+    },
+    {
+      "id": "chatgpt-ntv-20261210-1155-hirunandesu",
+      "seriesId": "chatgpt-series-hirunandesu",
+      "title": "ヒルナンデス！「静岡県伊東市で1泊2食付き予算2万5千円絶景&グルメ満喫コスパ旅」",
+      "stationId": "ntv",
+      "start": "2026-12-10T11:55:00+09:00",
+      "end": "2026-12-10T13:55:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DEE",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "伊東の温泉地と宿を訪ねる。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261210-1200-hirumeshi",
+      "seriesId": "muse-series-tvtokyo-昼めし旅",
+      "title": "昼めし旅",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T12:00:00+09:00",
+      "end": "2026-12-10T13:40:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28658_202612101200.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "埼玉・栃木の食卓を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261210-1230-asei-nadal-fishing",
+      "seriesId": "chatgpt-series-asei-nadal-fishing",
+      "title": "亜生とナダルがゆる〜く釣り旅やっちゃってる #86",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-10T12:30:00+09:00",
+      "end": "2026-12-10T13:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000016010/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "釣り旅の第86回。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261210-1300-jimotonochikara",
+      "seriesId": "chatgpt-series-jimotonochikara",
+      "title": "発信Live ジモトノチカラ！(12/10)",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-10T13:00:00+09:00",
+      "end": "2026-12-10T16:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000020953/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地の観光やグルメを紹介。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261210-1730-sanpo-matayoshi",
+      "seriesId": "chatgpt-series-sanpo-matayoshi",
+      "title": "又吉・せきしろのなにもしない散歩 #243",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-10T17:30:00+09:00",
+      "end": "2026-12-10T18:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000016006/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "東北の街を歩く紀行。"
+    },
+    {
+      "id": "chatgpt-fuji-20261210-1900-chin-play",
+      "seriesId": "chatgpt-series-chin-play",
+      "title": "プロ野球珍プレー好プレー大賞2026",
+      "stationId": "fuji",
+      "start": "2026-12-10T19:00:00+09:00",
+      "end": "2026-12-10T21:54:00+09:00",
+      "genreIds": [
+        "baseball"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/sports/chin-play/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "プロ野球の珍プレー・好プレー特集。"
+    },
+    {
+      "id": "chatgpt-ntv-20261210-2054-kenmin",
+      "seriesId": "muse-report-series-ntv-12-秘密のケンミンSHOW極",
+      "title": "秘密のケンミンSHOW極！",
+      "stationId": "ntv",
+      "start": "2026-12-10T20:54:00+09:00",
+      "end": "2026-12-10T21:54:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DF3",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "兵庫・島根などの食や山口の街を紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261210-2154-d-no-senritsu",
+      "seriesId": "muse-series-tvtokyo-Dの旋律〜ダンスと音楽のシンフォニー〜",
+      "title": "Dの旋律〜ダンスと音楽のシンフォニー〜",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T21:54:00+09:00",
+      "end": "2026-12-10T22:00:00+09:00",
+      "genreIds": [
+        "dance"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/26331_202612102154.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "社交ダンスの演技を紹介。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261210-2155-nihon-no-hashi",
+      "seriesId": "chatgpt-series-nihon-no-hashi",
+      "title": "絶景 日本の橋 #15",
+      "stationId": "bsfuji",
+      "start": "2026-12-10T21:55:00+09:00",
+      "end": "2026-12-10T22:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/zekkeinihonnohashi/pub/15.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "橋の歴史と建造物を紹介。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261210-2200-iijima-ippai",
+      "seriesId": "chatgpt-series-iijima-ippai",
+      "title": "飯島直子の今夜一杯いっちゃう？ 東京・湯島",
+      "stationId": "bsfuji",
+      "start": "2026-12-10T22:00:00+09:00",
+      "end": "2026-12-10T22:55:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/iijimanaoko_konyaippai/pub/091.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "湯島の店を訪ねる。"
+    },
+    {
+      "id": "chatgpt-ntv-20261210-2200-mitorizu",
+      "seriesId": "chatgpt-series-mitorizu",
+      "title": "見取り図の間取り図ミステリー！謎の激安＆大家族スペシャル",
+      "stationId": "ntv",
+      "start": "2026-12-10T22:00:00+09:00",
+      "end": "2026-12-10T22:54:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262DF5",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "住宅の間取りを取り上げる。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261211-0125-funbarus",
+      "seriesId": "chatgpt-series-funbarus",
+      "title": "アニメ ふんばるず 第10話",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-11T01:25:00+09:00",
+      "end": "2026-12-11T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000030159/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ぬいぐるみを題材にしたショートアニメ第10話。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261211-0400-worldtour",
+      "seriesId": "chatgpt-series-worldtour",
+      "title": "ワールドツアー2023 東カナダ モントリオール",
+      "stationId": "bsfuji",
+      "start": "2026-12-11T04:00:00+09:00",
+      "end": "2026-12-11T04:25:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/himap/pub/eastcanada3.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "モントリオールの観光を紹介。"
+    },
+    {
+      "id": "chatgpt-ntv-20261211-1055-anpanman",
+      "seriesId": "chatgpt-series-anpanman",
+      "title": "それいけ！アンパンマン「ロールパンナとストーンマン・他」",
+      "stationId": "ntv",
+      "start": "2026-12-11T10:55:00+09:00",
+      "end": "2026-12-11T11:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E07",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『それいけ！アンパンマン』。"
+    },
+    {
+      "id": "chatgpt-ntv-20261211-1155-hirunandesu",
+      "seriesId": "chatgpt-series-hirunandesu",
+      "title": "ヒルナンデス！横浜の即完売グルメを巡る旅▼風間＆生田が東京ディズニーシーへ‼",
+      "stationId": "ntv",
+      "start": "2026-12-11T11:55:00+09:00",
+      "end": "2026-12-11T13:55:00+09:00",
+      "genreIds": [
+        "disney",
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E0B",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "横浜の街歩きとディズニーシーの特集。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-1200-hirumeshi",
+      "seriesId": "chatgpt-series-hirumeshi",
+      "title": "昼めし旅〜あなたのご飯見せてください！〜",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": "2026-12-11T13:40:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28658_202612111200.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地の食卓を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261211-1500-gg-league",
+      "seriesId": "chatgpt-series-gg-league",
+      "title": "GG.LEAGUE2026 presented by TETRIX #9",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-11T15:00:00+09:00",
+      "end": "2026-12-11T15:30:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000030160/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "芸人チームの9ホールのゴルフ対決。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-1540-yojigoji",
+      "seriesId": "chatgpt-series-yojigoji",
+      "title": "よじごじDays「世界が注目！冬の新潟でナンバーワン探し旅」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T15:40:00+09:00",
+      "end": "2026-12-11T16:54:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/24481_202612111540.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "新潟の食と蓬平温泉の紀行。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-1825-aikatsu",
+      "seriesId": "chatgpt-series-aikatsu",
+      "title": "「アイカツ！」アンコール 第10話",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T18:25:00+09:00",
+      "end": "2026-12-11T18:55:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29315_202612111825.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『アイカツ！』の第10話。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-2254-fukei",
+      "seriesId": "muse-series-tvtokyo-風景の足跡",
+      "title": "風景の足跡",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T22:54:00+09:00",
+      "end": "2026-12-11T23:00:00+09:00",
+      "genreIds": [
+        "travel",
+        "railway"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/24526_202612112254.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "島根の旧大社駅を紹介。"
+    },
+    {
+      "id": "chatgpt-fuji-20261211-2300-datsuryoku",
+      "seriesId": "chatgpt-series-datsuryoku",
+      "title": "全力！脱力タイムズ",
+      "stationId": "fuji",
+      "start": "2026-12-11T23:00:00+09:00",
+      "end": "2026-12-11T23:30:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/DNN/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "年末の振り返りクイズ企画がある回。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-0015-thaifood",
+      "seriesId": "muse-series-bstvtokyo-町のタイ料理にコップンカー",
+      "title": "町のタイ料理にコップンカー",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T00:15:00+09:00",
+      "end": "2026-12-12T00:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/29277_202612112415.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "街のタイ料理店を巡る。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-0030-yugioh-go-rush",
+      "seriesId": "chatgpt-series-yugioh-go-rush",
+      "title": "遊戯王ゴーラッシュ！！「開幕！ギャラクシーカップ」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T00:30:00+09:00",
+      "end": "2026-12-12T00:59:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/23145_202612112430.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメのギャラクシーカップ回。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-0123-yugioh-gx",
+      "seriesId": "chatgpt-series-yugioh-gx",
+      "title": "遊戯王デュエルモンスターズGX 20th Remaster #87「がんばれ!おジャマトリオ（前編）」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T01:23:00+09:00",
+      "end": "2026-12-12T01:53:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28431_202612112523.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『遊戯王GX』の第87話。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-0125-funbarus",
+      "seriesId": "chatgpt-series-funbarus",
+      "title": "アニメ ふんばるず 第10話",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T01:25:00+09:00",
+      "end": "2026-12-12T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000030159/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ぬいぐるみを題材にしたショートアニメ第10話。"
+    },
+    {
+      "id": "chatgpt-mx-20261212-0700-yuichimuni",
+      "seriesId": "chatgpt-series-yuichimuni",
+      "title": "原田龍二の日本全国！湯一無二「手作り温泉の魅力！」",
+      "stationId": "mx",
+      "start": "2026-12-12T07:00:00+09:00",
+      "end": "2026-12-12T07:30:00+09:00",
+      "genreIds": [
+        "travel",
+        "onsen"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261212",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "手作り温泉を訪ねる回。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-0730-kotaro-golf",
+      "seriesId": "chatgpt-series-kotaro-golf",
+      "title": "孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！最終戦】",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T07:30:00+09:00",
+      "end": "2026-12-12T08:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/29105_202612120730.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフの対戦。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-0800-vanguard",
+      "seriesId": "chatgpt-series-vanguard",
+      "title": "カードファイト！！ ヴァンガード 15周年リマスター＃27",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T08:00:00+09:00",
+      "end": "2026-12-12T08:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/26481_202612120800.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "カードファイトのテレビアニメ第27話。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-0930-takatoshi-golf",
+      "seriesId": "muse-series-bsyoshimoto-タカトシ&ライオンの!新ゴルフやろうぜ! #39",
+      "title": "タカトシ＆ライオンの！新ゴルフやろうぜ！ #39",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T09:30:00+09:00",
+      "end": "2026-12-12T10:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000020805/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "市原でゴルフ対決を行う回。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-1030-yashiki-golf",
+      "seriesId": "muse-series-bsyoshimoto-ニューヨーク屋敷のゴルフ交友録 #17",
+      "title": "ニューヨーク屋敷のゴルフ交友録 #17",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T10:30:00+09:00",
+      "end": "2026-12-12T11:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000023931/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフをプレー。"
+    },
+    {
+      "id": "chatgpt-fuji-20261212-1030-f1-side",
+      "seriesId": "series-fuji-F1サイドbyサイド",
+      "title": "F1サイドbyサイド",
+      "stationId": "fuji",
+      "start": "2026-12-12T10:30:00+09:00",
+      "end": "2026-12-12T11:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/sports/f1/sidebyside/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "F1のレースやパドック事情を紹介。"
+    },
+    {
+      "id": "chatgpt-ntv-20261212-1030-oh-my-god",
+      "seriesId": "chatgpt-series-oh-my-god",
+      "title": "オー！マイゴッド！（秩父・超とろとろ極上温泉で美肌角質大掃除の旅）",
+      "stationId": "ntv",
+      "start": "2026-12-12T10:30:00+09:00",
+      "end": "2026-12-12T11:25:00+09:00",
+      "genreIds": [
+        "travel",
+        "onsen"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E22",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "秩父の温泉・観光を特集。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-1130-gg-league",
+      "seriesId": "chatgpt-series-gg-league",
+      "title": "GG.LEAGUE2026 presented by TETRIX #9",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T11:30:00+09:00",
+      "end": "2026-12-12T12:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000030160/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "芸人チームの9ホールのゴルフ対決。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-1130-moyasama",
+      "seriesId": "chatgpt-series-moyasama",
+      "title": "モヤモヤさまぁ〜ず2",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T11:30:00+09:00",
+      "end": "2026-12-12T12:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/19521_202612121130.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "埼玉県上尾市を街歩き。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-1730-cruise-katsuno",
+      "seriesId": "chatgpt-series-cruise-katsuno",
+      "title": "マル得！勝野洋＆キャシー中島夫妻魅惑のクルーズ紀行",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T17:30:00+09:00",
+      "end": "2026-12-12T18:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/29368_202612121730.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "北欧のクルーズを紹介。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-1830-torasan",
+      "seriesId": "chatgpt-series-torasan",
+      "title": "土曜は寅さん！『男はつらいよ 口笛を吹く寅次郎』",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T18:30:00+09:00",
+      "end": "2026-12-12T20:54:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/23641_202612121830.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『男はつらいよ』シリーズ第32作。"
+    },
+    {
+      "id": "chatgpt-fuji-20261212-1830-atarashii-kagi",
+      "seriesId": "chatgpt-series-atarashii-kagi",
+      "title": "新しいカギ 全力疾走名曲大好き土八先生！冬の恋うたSP",
+      "stationId": "fuji",
+      "start": "2026-12-12T18:30:00+09:00",
+      "end": "2026-12-12T21:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/newkey/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "学校の生徒とメンバーが対決する。"
+    },
+    {
+      "id": "chatgpt-ntv-20261212-1830-aozora",
+      "seriesId": "chatgpt-series-aozora",
+      "title": "満天☆青空レストラン",
+      "stationId": "ntv",
+      "start": "2026-12-12T18:30:00+09:00",
+      "end": "2026-12-12T19:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E2C",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "食材の産地を訪ねる番組。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-2054-katei-kenko",
+      "seriesId": "muse-series-bstvtokyo-教えて!ドクター 家族の健康",
+      "title": "教えて！ドクター 家族の健康",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T20:54:00+09:00",
+      "end": "2026-12-12T21:00:00+09:00",
+      "genreIds": [
+        "health"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22649_202612122054.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "生活習慣病を扱う健康情報番組。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-2100-kuruma-onsen",
+      "seriesId": "chatgpt-series-kuruma-onsen",
+      "title": "向井長田のくるま温泉ちゃんねる #89",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T21:00:00+09:00",
+      "end": "2026-12-12T21:30:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000018651/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ドライブで温泉や飲食店を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261212-2200-setagaya-base",
+      "seriesId": "chatgpt-series-setagaya-base",
+      "title": "所さんの世田谷ベース第476回「所フェス2026やったよ！」",
+      "stationId": "bsfuji",
+      "start": "2026-12-12T22:00:00+09:00",
+      "end": "2026-12-12T22:55:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/setagaya/pub/476.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "番組内でゴルフ理論を取り上げる。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261212-2200-yoshimoto-mahjong",
+      "seriesId": "chatgpt-series-yoshimoto-mahjong",
+      "title": "東西南北よしもと麻雀リーグ season7 #24",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-12T22:00:00+09:00",
+      "end": "2026-12-12T23:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000024171/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "芸人チームの麻雀リーグ戦。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-2200-shinbi",
+      "seriesId": "chatgpt-series-shinbi",
+      "title": "新美の巨人たちこれぞ日本の原風景！築123年！美しき木造駅舎肥薩線「嘉例川駅」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T22:00:00+09:00",
+      "end": "2026-12-12T22:30:00+09:00",
+      "genreIds": [
+        "architecture",
+        "railway"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14857_202612122200.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "嘉例川駅の現役木造駅舎を特集。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-2300-black-clover",
+      "seriesId": "chatgpt-series-black-clover",
+      "title": "ブラッククローバー",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T23:00:00+09:00",
+      "end": "2026-12-12T23:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29313_202612122300.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『ブラッククローバー』。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261212-2330-shinbi",
+      "seriesId": "chatgpt-series-shinbi",
+      "title": "新美の巨人たち「奈良ホテル」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-12T23:30:00+09:00",
+      "end": "2026-12-13T00:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/14857_202612122330.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "奈良ホテルの建築と設計図を取り上げる。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261212-2330-saturday-j",
+      "seriesId": "muse2-tvtokyo-サタデーナイトJ",
+      "title": "サタデーナイトJ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-12T23:30:00+09:00",
+      "end": "2026-12-13T00:00:00+09:00",
+      "genreIds": [
+        "soccer"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/saturdaynight_j/lineup/202612/27734_202612122330.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "Jリーグを紹介するサッカー番組。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-0000-racing-labo",
+      "seriesId": "chatgpt-series-racing-labo",
+      "title": "RACING LABO SUPER GT+KYOJO「SUPER GT GT300王者決定」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T00:00:00+09:00",
+      "end": "2026-12-13T00:25:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28556_202612122400.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "SUPER GTのGT300クラス最終戦。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261213-0130-d-no-senritsu",
+      "seriesId": "muse-series-bstvtokyo-Dの旋律〜ダンスと音楽のシンフォニー〜",
+      "title": "Dの旋律〜ダンスと音楽のシンフォニー〜",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-13T01:30:00+09:00",
+      "end": "2026-12-13T01:35:00+09:00",
+      "genreIds": [
+        "dance"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/26331_202612122530.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "社交ダンスの演技を紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-0305-satacine",
+      "seriesId": "chatgpt-series-satacine",
+      "title": "サタ☆シネ「きみがぼくを見つけた日」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T03:05:00+09:00",
+      "end": "2026-12-13T04:45:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/10706_202612122705.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『きみがぼくを見つけた日』。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261213-0400-nouberu",
+      "seriesId": "chatgpt-series-nouberu",
+      "title": "クイズ！脳ベルSHOW＃1682",
+      "stationId": "bsfuji",
+      "start": "2026-12-13T04:00:00+09:00",
+      "end": "2026-12-13T04:55:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/noubellshow/pub/1682.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "記憶力などを競うクイズ番組。"
+    },
+    {
+      "id": "chatgpt-fuji-20261213-0510-anne-shirley",
+      "seriesId": "muse-series-fuji-TVアニメ アン・シャーリー",
+      "title": "TVアニメ「アン・シャーリー」",
+      "stationId": "fuji",
+      "start": "2026-12-13T05:10:00+09:00",
+      "end": "2026-12-13T05:40:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/b_hp/anime-ann-e/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『アン・シャーリー』。"
+    },
+    {
+      "id": "chatgpt-ntv-20261213-0630-tooku-e",
+      "seriesId": "muse-series-ntv-遠くへ行きたい",
+      "title": "遠くへ行きたい",
+      "stationId": "ntv",
+      "start": "2026-12-13T06:30:00+09:00",
+      "end": "2026-12-13T07:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E45",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地を訪ねる長寿紀行番組。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-0700-kuruma-onsen",
+      "seriesId": "chatgpt-series-kuruma-onsen",
+      "title": "向井長田のくるま温泉ちゃんねる #89（再）",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T07:00:00+09:00",
+      "end": "2026-12-13T07:30:00+09:00",
+      "genreIds": [
+        "travel",
+        "onsen"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000018651/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ドライブで温泉や飲食店を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261213-0730-golf-koyusho",
+      "seriesId": "official-series-golf-koyusho",
+      "title": "ゴルフ交遊抄",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-13T07:30:00+09:00",
+      "end": "2026-12-13T08:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/24063_202612130730.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフを対戦する回。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-0730-asei-nadal-fishing",
+      "seriesId": "chatgpt-series-asei-nadal-fishing",
+      "title": "亜生とナダルがゆる〜く釣り旅やっちゃってる #86",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T07:30:00+09:00",
+      "end": "2026-12-13T08:00:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000016010/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "釣り旅の第86回。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-0800-tamura-fishing",
+      "seriesId": "chatgpt-series-tamura-fishing",
+      "title": "田村亮の釣りならまかせろ！ 瀬戸内発祥の釣法！和田式船アオリならまかせろ！",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T08:00:00+09:00",
+      "end": "2026-12-13T08:30:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000022811/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "和田式船アオリでアオリイカを狙う。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-0830-nori-nori-times",
+      "seriesId": "chatgpt-series-nori-nori-times",
+      "title": "トミプラワールドのりのりタイムズ！！",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T08:30:00+09:00",
+      "end": "2026-12-13T09:00:00+09:00",
+      "genreIds": [
+        "railway",
+        "car"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28508_202612130830.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "電車や車を扱う子ども向け番組。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261213-0900-kotaro-golf",
+      "seriesId": "muse-series-bstvtokyo-孝太郎の爽快ゴルフバトル!",
+      "title": "孝太郎の爽快ゴルフバトル！",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-13T09:00:00+09:00",
+      "end": "2026-12-13T09:30:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/28541_202612130900.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフの対戦。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-0900-kosuccho",
+      "seriesId": "chatgpt-series-kosuccho",
+      "title": "ブラマヨ小杉の「走れ！こすっちょ」 #243",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T09:00:00+09:00",
+      "end": "2026-12-13T09:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000016002/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "各地を走って街を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-0930-yashiki-golf",
+      "seriesId": "muse-series-bsyoshimoto-ニューヨーク屋敷のゴルフ交友録 #17",
+      "title": "ニューヨーク屋敷のゴルフ交友録 #17",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T09:30:00+09:00",
+      "end": "2026-12-13T10:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000023931/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゲストとゴルフをプレー。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261213-1000-tetsudo-densetsu",
+      "seriesId": "chatgpt-series-tetsudo-densetsu",
+      "title": "鉄道伝説 第197回「JR四国8000系 〜四国電化の主役となれ〜」",
+      "stationId": "bsfuji",
+      "start": "2026-12-13T10:00:00+09:00",
+      "end": "2026-12-13T10:30:00+09:00",
+      "genreIds": [
+        "railway"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/tetsudoudensetsu/pub/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "JR四国8000系の歴史を取り上げる。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-1000-takei-golf",
+      "seriesId": "muse-series-tvtokyo-武井壮のゴルフバッグ担いでください",
+      "title": "武井壮のゴルフバッグ担いでください",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T10:00:00+09:00",
+      "end": "2026-12-13T10:30:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/27933_202612131000.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "プロキャディとゴルフのコース戦略を学ぶ。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-1030-takatoshi-golf",
+      "seriesId": "muse-series-bsyoshimoto-タカトシ&ライオンの!新ゴルフやろうぜ! #39",
+      "title": "タカトシ＆ライオンの！新ゴルフやろうぜ！ #39",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T10:30:00+09:00",
+      "end": "2026-12-13T11:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000020805/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "市原でゴルフ対決を行う回。"
+    },
+    {
+      "id": "chatgpt-ntv-20261213-1145-school-kakumei",
+      "seriesId": "chatgpt-series-school-kakumei",
+      "title": "スクール革命！",
+      "stationId": "ntv",
+      "start": "2026-12-13T11:45:00+09:00",
+      "end": "2026-12-13T12:45:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E4B",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "特別授業とクイズの番組。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-1600-yugioh-high-school",
+      "seriesId": "chatgpt-series-yugioh-high-school",
+      "title": "高校生日本一決定戦！ゲームが繋ぐ青春の輪 〜遊戯王 マスターデュエル〜",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T16:00:00+09:00",
+      "end": "2026-12-13T16:55:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29001_202612131600.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "遊戯王の高校生全国大会を取材。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261213-1745-zun-kissa",
+      "seriesId": "chatgpt-series-zun-kissa",
+      "title": "飯尾和樹の『ずん喫茶』＜千葉松戸＞",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-13T17:45:00+09:00",
+      "end": "2026-12-13T18:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/27017_202612131745.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "千葉県松戸市の喫茶店を訪ねる。"
+    },
+    {
+      "id": "chatgpt-bsfuji-20261213-1800-odoru-final",
+      "seriesId": "chatgpt-series-odoru-final",
+      "title": "踊る大捜査線THE FINAL 新たなる希望（完全ノーカット版）",
+      "stationId": "bsfuji",
+      "start": "2026-12-13T18:00:00+09:00",
+      "end": "2026-12-13T20:30:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.bsfuji.tv/odrmovie/pub/06.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『踊る大捜査線 THE FINAL』の放送。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-1800-yoshimoto-mahjong",
+      "seriesId": "chatgpt-series-yoshimoto-mahjong",
+      "title": "東西南北よしもと麻雀リーグ season7 #24",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T18:00:00+09:00",
+      "end": "2026-12-13T19:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000024171/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "芸人チームの麻雀リーグ戦。"
+    },
+    {
+      "id": "chatgpt-fuji-20261213-1800-chibimaruko",
+      "seriesId": "muse-series-fuji-ちびまる子ちゃん",
+      "title": "ちびまる子ちゃん",
+      "stationId": "fuji",
+      "start": "2026-12-13T18:00:00+09:00",
+      "end": "2026-12-13T18:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/b_hp/maruko/index.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『ちびまる子ちゃん』。"
+    },
+    {
+      "id": "chatgpt-fuji-20261213-1830-sazae",
+      "seriesId": "muse-series-fuji-サザエさん",
+      "title": "サザエさん",
+      "stationId": "fuji",
+      "start": "2026-12-13T18:30:00+09:00",
+      "end": "2026-12-13T19:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://www.fujitv.co.jp/sazaesan/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "テレビアニメ『サザエさん』。"
+    },
+    {
+      "id": "chatgpt-bstvtokyo-20261213-2100-tonari-sugoi-ie",
+      "seriesId": "chatgpt-series-tonari-sugoi-ie",
+      "title": "となりのスゴイ家【大好きな古いモノたちに囲まれて…新築なのに懐かしい家】",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-13T21:00:00+09:00",
+      "end": "2026-12-13T21:55:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/25199_202612132100.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ヴィンテージ建具を使った新築住宅などの紹介。"
+    },
+    {
+      "id": "chatgpt-ntv-20261213-2230-nonrem",
+      "seriesId": "chatgpt-series-nonrem",
+      "title": "バカリズム新作ドラマ「ノンレムの窓 2026・冬」",
+      "stationId": "ntv",
+      "start": "2026-12-13T22:30:00+09:00",
+      "end": "2026-12-13T23:25:00+09:00",
+      "genreIds": [
+        "ghost"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E58",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "新居の幽霊を題材にしたショートドラマを含む。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261213-2320-weekly-golf",
+      "seriesId": "official-series-weekly-women-golf",
+      "title": "Weekly女子ゴルフ",
+      "stationId": "tvtokyo",
+      "start": "2026-12-13T23:20:00+09:00",
+      "end": "2026-12-13T23:45:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/weekly_woman_golf/lineup/202612/28032_202612132320.html",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "女子ゴルフツアーと選手の特集。"
+    },
+    {
+      "id": "chatgpt-bsyoshimoto-20261213-2355-funbarus",
+      "seriesId": "chatgpt-series-funbarus",
+      "title": "アニメ ふんばるず #11",
+      "stationId": "bsyoshimoto",
+      "start": "2026-12-13T23:55:00+09:00",
+      "end": "2026-12-14T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://bsy.co.jp/programs/by0000030159/",
+      "checkedAt": "2026-12-07T03:56:27Z",
+      "updatedAt": "2026-12-07T03:56:27Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ぬいぐるみを題材にしたショートアニメ第11話。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
