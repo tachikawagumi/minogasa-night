@@ -46959,6 +46959,908 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "152chでペアとジュニア男子の競技を中継。"
+    },
+    {
+      "id": "chatgpt-chiba-20261208-1200-neko-wide",
+      "seriesId": "chatgpt-series-neko-wide",
+      "title": "猫のひたいほどワイドNEO",
+      "stationId": "chiba",
+      "start": "2026-12-08T12:00:00+09:00",
+      "end": "2026-12-08T12:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-08",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "厚木の店舗を訪ねるロケ。"
+    },
+    {
+      "id": "chatgpt-chiba-20261210-1530-satozaki-golf",
+      "seriesId": "chatgpt-series-satozaki-golf",
+      "title": "里崎智也のゴルフ直球勝負！",
+      "stationId": "chiba",
+      "start": "2026-12-10T15:30:00+09:00",
+      "end": "2026-12-10T16:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-10",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "女子プロとアマチュアのゴルフ対決。"
+    },
+    {
+      "id": "chatgpt-chiba-20261210-2000-machichuka",
+      "seriesId": "chatgpt-series-machichuka",
+      "title": "町中華で飲ろうぜ▽国分寺編",
+      "stationId": "chiba",
+      "start": "2026-12-10T20:00:00+09:00",
+      "end": "2026-12-10T20:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-10",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "国分寺の中華店をめぐる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261211-0030-viva-short-films",
+      "seriesId": "chatgpt-series-viva-short-films",
+      "title": "VIVA 映画祭受賞の短編映画たち『ヒーローたちの唄』",
+      "stationId": "chiba",
+      "start": "2026-12-11T00:30:00+09:00",
+      "end": "2026-12-11T01:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-10",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "受賞短編映画の放送。"
+    },
+    {
+      "id": "chatgpt-chiba-20261211-1200-ii-izu",
+      "seriesId": "chatgpt-series-ii-izu",
+      "title": "いい伊豆みつけた「三つの温泉で出会う 伊豆の国の風景」",
+      "stationId": "chiba",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": "2026-12-11T12:30:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-11",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "伊豆の国市の温泉をめぐる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261211-2000-sakaba",
+      "seriesId": "chatgpt-series-sakaba",
+      "title": "吉田類の酒場放浪記▽立飛「織田島酒店」",
+      "stationId": "chiba",
+      "start": "2026-12-11T20:00:00+09:00",
+      "end": "2026-12-11T20:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-11",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "立飛の酒場を訪ねる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261211-2015-sakaba",
+      "seriesId": "chatgpt-series-sakaba",
+      "title": "吉田類の酒場放浪記▽町田「初孫」",
+      "stationId": "chiba",
+      "start": "2026-12-11T20:15:00+09:00",
+      "end": "2026-12-11T20:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-11",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "町田の酒場を訪ねる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261211-2200-tekuteku",
+      "seriesId": "chatgpt-series-tekuteku",
+      "title": "市町村てくてく散歩 袖ケ浦市",
+      "stationId": "chiba",
+      "start": "2026-12-11T22:00:00+09:00",
+      "end": "2026-12-11T22:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-11",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "袖ケ浦市の街歩き。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-0030-noda-game",
+      "seriesId": "chatgpt-series-noda-game",
+      "title": "野田クリの野望〜ゲーム天下統一への道〜▽3Dプリンター×ゲーム作り！？",
+      "stationId": "chiba",
+      "start": "2026-12-12T00:30:00+09:00",
+      "end": "2026-12-12T01:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-11",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "学生のゲーム制作を特集。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-0600-yumecho",
+      "seriesId": "chatgpt-series-yumecho",
+      "title": "夢釣行〜一魚一会の旅〜 大分のサーフから狙う極太シロギス",
+      "stationId": "chiba",
+      "start": "2026-12-12T06:00:00+09:00",
+      "end": "2026-12-12T06:30:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "大分の海岸でシロギスを狙う。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1030-ujikoji",
+      "seriesId": "chatgpt-series-ujikoji",
+      "title": "U字工事の旅！発見「那須高原ドライブ②」",
+      "stationId": "chiba",
+      "start": "2026-12-12T10:30:00+09:00",
+      "end": "2026-12-12T11:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "那須高原のドライブで店を訪ねる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1130-kaminari",
+      "seriesId": "chatgpt-series-kaminari",
+      "title": "カミナリのチャリ旅！シーズン10（那須町の旅！前編）",
+      "stationId": "chiba",
+      "start": "2026-12-12T11:30:00+09:00",
+      "end": "2026-12-12T12:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "自転車で那須町を旅する。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1530-okazaki-kyoto",
+      "seriesId": "chatgpt-series-okazaki-kyoto",
+      "title": "岡崎体育の京の観察日記（一乗寺界隈後編）",
+      "stationId": "chiba",
+      "start": "2026-12-12T15:30:00+09:00",
+      "end": "2026-12-12T16:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "京都・一乗寺の街歩き。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1700-fujimori-shinshu",
+      "seriesId": "chatgpt-series-fujimori-shinshu",
+      "title": "藤森慎吾の信州観光協会（歌舞伎の里！秘境・大鹿村へ）",
+      "stationId": "chiba",
+      "start": "2026-12-12T17:00:00+09:00",
+      "end": "2026-12-12T17:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "長野県大鹿村の観光と食。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1805-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん（妙義神社）",
+      "stationId": "chiba",
+      "start": "2026-12-12T18:05:00+09:00",
+      "end": "2026-12-12T18:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "妙義神社と地域の風土を訪ねる。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-1900-bike-tv",
+      "seriesId": "chatgpt-series-bike-tv",
+      "title": "週刊バイクTV #1181",
+      "stationId": "chiba",
+      "start": "2026-12-12T19:00:00+09:00",
+      "end": "2026-12-12T19:30:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "バイクの専門番組。"
+    },
+    {
+      "id": "chatgpt-chiba-20261212-2245-oritaradoko",
+      "seriesId": "chatgpt-series-oritaradoko",
+      "title": "ガレッジセールのオリタラドコ旅（静岡県 小山・裾野・御殿場の旅 後編）",
+      "stationId": "chiba",
+      "start": "2026-12-12T22:45:00+09:00",
+      "end": "2026-12-12T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-12",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "静岡県東部の街を旅する。"
+    },
+    {
+      "id": "chatgpt-chiba-20261213-0600-tamura-fishing",
+      "seriesId": "chatgpt-series-tamura-fishing",
+      "title": "田村亮の釣りならまかせろ！ 瀬戸内発祥の釣法！和田式船アオリならまかせろ！",
+      "stationId": "chiba",
+      "start": "2026-12-13T06:00:00+09:00",
+      "end": "2026-12-13T06:30:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-13",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "船からアオリイカを釣る。"
+    },
+    {
+      "id": "chatgpt-chiba-20261213-2130-makino-golf",
+      "seriesId": "chatgpt-series-makino-golf",
+      "title": "牧野裕のEnjoy Golf #919",
+      "stationId": "chiba",
+      "start": "2026-12-13T21:30:00+09:00",
+      "end": "2026-12-13T22:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-13",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゴルフ番組の第919回。"
+    },
+    {
+      "id": "chatgpt-chiba-20261213-2200-satozaki-golf",
+      "seriesId": "chatgpt-series-satozaki-golf",
+      "title": "里崎智也のゴルフ直球勝負！",
+      "stationId": "chiba",
+      "start": "2026-12-13T22:00:00+09:00",
+      "end": "2026-12-13T22:30:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-13",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "女子プロとアマチュアのゴルフ対決。"
+    },
+    {
+      "id": "chatgpt-chiba-20261213-2230-shioya-bestshot",
+      "seriesId": "chatgpt-series-shioya-bestshot",
+      "title": "塩谷育代のベストショット EP363",
+      "stationId": "chiba",
+      "start": "2026-12-13T22:30:00+09:00",
+      "end": "2026-12-13T23:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-13",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ドライバーとパットを扱うゴルフレッスン。"
+    },
+    {
+      "id": "chatgpt-chiba-20261213-2330-bike-tv",
+      "seriesId": "chatgpt-series-bike-tv",
+      "title": "週刊バイクTV #1181",
+      "stationId": "chiba",
+      "start": "2026-12-13T23:30:00+09:00",
+      "end": "2026-12-14T00:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/timetable/daily?d=2026-12-13",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "バイクの専門番組の再放送。"
+    },
+    {
+      "id": "chatgpt-mx-20261208-0735-kyosanpo",
+      "seriesId": "chatgpt-series-kyosanpo",
+      "title": "原日出子の京さんぽ",
+      "stationId": "mx",
+      "start": "2026-12-08T07:35:00+09:00",
+      "end": "2026-12-08T08:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261208",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "京都・向日町駅周辺の街歩き。"
+    },
+    {
+      "id": "chatgpt-mx-20261209-0730-kissaten",
+      "seriesId": "chatgpt-series-kissaten",
+      "title": "片っ端から喫茶店",
+      "stationId": "mx",
+      "start": "2026-12-09T07:30:00+09:00",
+      "end": "2026-12-09T08:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261209",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ボードゲームカフェを訪ねる回。"
+    },
+    {
+      "id": "chatgpt-mx-20261209-2057-ringaku",
+      "seriesId": "chatgpt-series-ringaku",
+      "title": "RINGAKU！〜アイドル学園バラエティ〜",
+      "stationId": "mx",
+      "start": "2026-12-09T20:57:00+09:00",
+      "end": "2026-12-09T21:25:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261209",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "最終回のMVP決定戦。"
+    },
+    {
+      "id": "chatgpt-mx2-20261210-0708-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 熊野三山",
+      "stationId": "mx2",
+      "start": "2026-12-10T07:08:00+09:00",
+      "end": "2026-12-10T07:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261210",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "熊野三山を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx-20261210-0735-golf-viva",
+      "seriesId": "chatgpt-series-golf-viva",
+      "title": "ごるビバ",
+      "stationId": "mx",
+      "start": "2026-12-10T07:35:00+09:00",
+      "end": "2026-12-10T08:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261210",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "プロとアマチュアのゴルフ対決。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-0100-ujikoji",
+      "seriesId": "chatgpt-series-ujikoji",
+      "title": "U字工事の旅！発見 ★常陸秋そば",
+      "stationId": "mx",
+      "start": "2026-12-11T01:00:00+09:00",
+      "end": "2026-12-11T01:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261210",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "常陸秋そばの産地を訪ねる。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-0335-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 石清水八幡宮",
+      "stationId": "mx",
+      "start": "2026-12-11T03:35:00+09:00",
+      "end": "2026-12-11T04:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261210",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "石清水八幡宮を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-0430-cruise",
+      "seriesId": "chatgpt-series-cruise",
+      "title": "洋上の楽園クルーズ「レトロな外輪蒸気船で航く 神秘のエジプト・ナイル川」",
+      "stationId": "mx",
+      "start": "2026-12-11T04:30:00+09:00",
+      "end": "2026-12-11T04:55:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261210",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ナイル川を蒸気船で旅する。"
+    },
+    {
+      "id": "chatgpt-mx2-20261211-0708-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 総集編（25－29）",
+      "stationId": "mx2",
+      "start": "2026-12-11T07:08:00+09:00",
+      "end": "2026-12-11T07:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "神社を巡る紀行の総集編。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-0730-par-golf",
+      "seriesId": "chatgpt-series-par-golf",
+      "title": "原田伸郎のめざせパーゴルフⅢ",
+      "stationId": "mx",
+      "start": "2026-12-11T07:30:00+09:00",
+      "end": "2026-12-11T08:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "プロゴルファーが出演するゴルフ番組。"
+    },
+    {
+      "id": "chatgpt-mx2-20261211-0800-healingtime",
+      "seriesId": "chatgpt-series-healingtime",
+      "title": "ヒーリングタイム＆ヘッドラインニュース 散歩の風景 墨田・台東・日本橋・東京BAY",
+      "stationId": "mx2",
+      "start": "2026-12-11T08:00:00+09:00",
+      "end": "2026-12-11T08:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "墨田など東京の散歩風景を紹介。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-0930-cruise",
+      "seriesId": "chatgpt-series-cruise",
+      "title": "洋上の楽園クルーズ「潮風とともに旅する カリブ海帆船クルージング」",
+      "stationId": "mx",
+      "start": "2026-12-11T09:30:00+09:00",
+      "end": "2026-12-11T10:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "帆船でカリブ海を旅する。"
+    },
+    {
+      "id": "chatgpt-mx-20261211-1759-yuichimuni",
+      "seriesId": "chatgpt-series-yuichimuni",
+      "title": "湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 第18回「セルフで温冷交互浴！」",
+      "stationId": "mx",
+      "start": "2026-12-11T17:59:00+09:00",
+      "end": "2026-12-11T18:30:00+09:00",
+      "genreIds": [
+        "onsen"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "温泉での温冷交互浴を取り上げる。"
+    },
+    {
+      "id": "chatgpt-mx-20261212-0330-furusato",
+      "seriesId": "chatgpt-series-furusato",
+      "title": "ふるさと百景 城西・城北",
+      "stationId": "mx",
+      "start": "2026-12-12T03:30:00+09:00",
+      "end": "2026-12-12T03:45:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "東京の城西・城北の風景。"
+    },
+    {
+      "id": "chatgpt-mx-20261212-0345-tram",
+      "seriesId": "chatgpt-series-tram",
+      "title": "路面電車のある風景",
+      "stationId": "mx",
+      "start": "2026-12-12T03:45:00+09:00",
+      "end": "2026-12-12T04:00:00+09:00",
+      "genreIds": [
+        "railway"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261211",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "路面電車の風景を紹介。"
+    },
+    {
+      "id": "chatgpt-mx2-20261212-0745-tochibura",
+      "seriesId": "chatgpt-series-tochibura",
+      "title": "魅せます！とちブラ〜とちぎブランド・ぶらり〜",
+      "stationId": "mx2",
+      "start": "2026-12-12T07:45:00+09:00",
+      "end": "2026-12-12T08:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261212",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "栃木の見どころを紹介する地域番組。"
+    },
+    {
+      "id": "chatgpt-mx2-20261212-0930-goodluck",
+      "seriesId": "chatgpt-series-goodluck",
+      "title": "Good Luck！ ★三浦桃香プロ 絶好調！",
+      "stationId": "mx2",
+      "start": "2026-12-12T09:30:00+09:00",
+      "end": "2026-12-12T10:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261212",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "ゴルフのプレーとレッスン。"
+    },
+    {
+      "id": "chatgpt-mx2-20261212-1205-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 橿原神宮",
+      "stationId": "mx2",
+      "start": "2026-12-12T12:05:00+09:00",
+      "end": "2026-12-12T12:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261212",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "橿原神宮を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-0638-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 秩父神社",
+      "stationId": "mx2",
+      "start": "2026-12-13T06:38:00+09:00",
+      "end": "2026-12-13T07:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "秩父神社を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx-20261213-0800-kobe-life",
+      "seriesId": "chatgpt-series-kobe-life",
+      "title": "KOBE LIFE（古道具リサイクラー・小倉考祐さん）",
+      "stationId": "mx",
+      "start": "2026-12-13T08:00:00+09:00",
+      "end": "2026-12-13T08:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "神戸での地域の暮らしを紹介。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-1000-car-xs",
+      "seriesId": "chatgpt-series-car-xs",
+      "title": "Car Xs with NAPAC",
+      "stationId": "mx2",
+      "start": "2026-12-13T10:00:00+09:00",
+      "end": "2026-12-13T10:30:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "自動車専門番組。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-1108-furusato",
+      "seriesId": "chatgpt-series-furusato",
+      "title": "日本ふるさと百景 埼玉編",
+      "stationId": "mx2",
+      "start": "2026-12-13T11:08:00+09:00",
+      "end": "2026-12-13T11:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "埼玉の各地の風景を紹介する。"
+    },
+    {
+      "id": "chatgpt-mx-20261213-1229-love-hokkaido",
+      "seriesId": "chatgpt-series-love-hokkaido",
+      "title": "LOVE HOKKAIDO（今アツい街・恵庭）",
+      "stationId": "mx",
+      "start": "2026-12-13T12:29:00+09:00",
+      "end": "2026-12-13T12:55:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "北海道・恵庭の食と観光。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-1538-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 氷川神社",
+      "stationId": "mx2",
+      "start": "2026-12-13T15:38:00+09:00",
+      "end": "2026-12-13T16:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "氷川神社を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-1638-furusato",
+      "seriesId": "chatgpt-series-furusato",
+      "title": "日本ふるさと百景 兵庫編3",
+      "stationId": "mx2",
+      "start": "2026-12-13T16:38:00+09:00",
+      "end": "2026-12-13T17:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "兵庫の各地の風景を紹介する。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-1838-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 賀茂御祖神社（下鴨神社）",
+      "stationId": "mx2",
+      "start": "2026-12-13T18:38:00+09:00",
+      "end": "2026-12-13T19:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "下鴨神社を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-mx2-20261213-2038-goriyaku",
+      "seriesId": "chatgpt-series-goriyaku",
+      "title": "ごりやくさん 西宮神社",
+      "stationId": "mx2",
+      "start": "2026-12-13T20:38:00+09:00",
+      "end": "2026-12-13T21:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://s.mxtv.jp/bangumi/?date=20261213",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "西宮神社を訪ねる紀行。"
+    },
+    {
+      "id": "chatgpt-nhk_e-20261212-2000-numahama",
+      "seriesId": "chatgpt-series-numahama",
+      "title": "沼にハマってきいてみた「オカルト沼」",
+      "stationId": "nhk_e",
+      "start": "2026-12-12T20:00:00+09:00",
+      "end": "2026-12-12T20:30:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo"
+      ],
+      "sourceUrl": "https://x.com/nhk_hamatta/status/2129173942523113505",
+      "checkedAt": "2026-12-07T03:45:52Z",
+      "updatedAt": "2026-12-07T03:45:52Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "番組公式の次回告知と番組表が一致。呪物・怪異の体験談と都市伝説の特集。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
