@@ -49474,6 +49474,78 @@
       "publicationApproved": true,
       "origin": "manual_official_facts",
       "genreBasis": "築125年のかやぶき民家の改修を紹介。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-1340-executive-decision",
+      "seriesId": "manual-series-executive-decision",
+      "title": "午後のロードショー「エグゼクティブ・デシジョン」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T13:40:00+09:00",
+      "end": "2026-12-11T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612111340.html",
+      "checkedAt": "2026-12-09T22:01:13Z",
+      "updatedAt": "2026-12-09T22:01:13Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『エグゼクティブ・デシジョン』の放送。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261214-1340-double-impact",
+      "seriesId": "manual-series-double-impact",
+      "title": "午後のロードショー「ダブル・インパクト」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-14T13:40:00+09:00",
+      "end": "2026-12-14T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612141340.html",
+      "checkedAt": "2026-12-09T22:01:13Z",
+      "updatedAt": "2026-12-09T22:01:13Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『ダブル・インパクト』の放送。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261215-1340-memphis-belle",
+      "seriesId": "manual-series-memphis-belle",
+      "title": "午後のロードショー「メンフィス・ベル」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-15T13:40:00+09:00",
+      "end": "2026-12-15T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612151340.html",
+      "checkedAt": "2026-12-09T22:01:13Z",
+      "updatedAt": "2026-12-09T22:01:13Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『メンフィス・ベル』の放送。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261216-1340-jewel-of-the-nile",
+      "seriesId": "manual-series-jewel-of-the-nile",
+      "title": "午後のロードショー「ナイルの宝石」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-16T13:40:00+09:00",
+      "end": "2026-12-16T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612161340.html",
+      "checkedAt": "2026-12-09T22:01:13Z",
+      "updatedAt": "2026-12-09T22:01:13Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場映画『ナイルの宝石』の放送。"
     }
   ],
   "updatedAt": "2026-12-03T11:00:06.740Z",
