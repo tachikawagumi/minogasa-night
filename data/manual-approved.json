@@ -49546,8 +49546,26 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "劇場映画『ナイルの宝石』の放送。"
+    },
+    {
+      "id": "chatgpt-nhkbs-20261216-2335-darkside",
+      "seriesId": "official-series-darkside",
+      "title": "ダークサイドミステリー「神秘の力フェイク暴け 超能力者vsマジシャン40年バトル」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-16T23:35:00+09:00",
+      "end": "2026-12-17T00:35:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbwBlfC4AE",
+      "checkedAt": "2026-12-09T23:56:22.548Z",
+      "updatedAt": "2026-12-09T23:56:22.548Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "超能力と信仰治療の真偽を検証する特集。"
     }
   ],
-  "updatedAt": "2026-12-03T11:00:06.740Z",
+  "updatedAt": "2026-12-09T23:56:22.548Z",
   "note": "Muse 11/12-18 reclassification: calendar midnight and inferred anime genre; uncertain composite held."
 }
