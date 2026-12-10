@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-10T16:06:58.485539+09:00",
+  "observedAt": "2026-12-10T16:16:10.604243+09:00",
   "targetWindow": {
     "start": "2026-12-10T00:00:00+09:00",
     "endExclusive": "2026-12-17T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 11,
+    "newPublic": 76,
     "publicationStatus": "published",
-    "hoursSinceResearch": 192.77,
+    "hoursSinceResearch": 192.93,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-10T16:06:22+09:00",
+  "lastAnimeSuccessAt": "2026-12-10T16:15:45+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-10T16:06:22+09:00",
+    "at": "2026-12-10T16:15:45+09:00",
     "counts": {
-      "added": 11,
+      "added": 76,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
-      "expired": 8
+      "expired": 0
     }
   },
   "lastActions": {
-    "runId": "48492779661",
+    "runId": "48494076706",
     "event": "push",
-    "observedAt": "2026-12-10T16:06:58.485539+09:00",
+    "observedAt": "2026-12-10T16:16:10.604243+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-10T16:06:58+09:00",
+    "verifiedAt": "2026-12-10T16:16:10+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "a423ad21b74d53b87f7afa04d9e326ad8d7d232c34e0c952d4bf6eeaf0aacc50"
+    "semanticSha256": "de2b604383c28bc8a4fc0fcc56c45ae50df13a5dc03097004015ee4826ce9931"
   },
   "genreCoverage": [
     {
@@ -106,32 +106,32 @@
     {
       "genreId": "architecture",
       "name": "建物探訪",
-      "programs": 8,
+      "programs": 9,
       "lastStart": "2026-12-15T19:30:00+09:00"
     },
     {
       "genreId": "car",
       "name": "車",
-      "programs": 6,
-      "lastStart": "2026-12-13T23:30:00+09:00"
+      "programs": 11,
+      "lastStart": "2026-12-16T22:30:00+09:00"
     },
     {
       "genreId": "dance",
       "name": "ダンス",
-      "programs": 2,
-      "lastStart": "2026-12-13T01:30:00+09:00"
+      "programs": 3,
+      "lastStart": "2026-12-13T15:00:00+09:00"
     },
     {
       "genreId": "golf",
       "name": "ゴルフ",
-      "programs": 17,
-      "lastStart": "2026-12-13T23:20:00+09:00"
+      "programs": 23,
+      "lastStart": "2026-12-16T22:55:00+09:00"
     },
     {
       "genreId": "soccer",
       "name": "サッカー",
-      "programs": 2,
-      "lastStart": "2026-12-12T23:30:00+09:00"
+      "programs": 3,
+      "lastStart": "2026-12-14T00:58:00+09:00"
     },
     {
       "genreId": "baseball",
@@ -142,31 +142,31 @@
     {
       "genreId": "fishing",
       "name": "釣り",
-      "programs": 6,
+      "programs": 7,
       "lastStart": "2026-12-15T12:00:00+09:00"
     },
     {
       "genreId": "health",
       "name": "健康",
-      "programs": 2,
-      "lastStart": "2026-12-13T07:00:00+09:00"
+      "programs": 4,
+      "lastStart": "2026-12-15T23:59:00+09:00"
     },
     {
       "genreId": "travel",
       "name": "旅",
-      "programs": 54,
+      "programs": 72,
       "lastStart": "2026-12-15T21:00:00+09:00"
     },
     {
       "genreId": "challenge",
       "name": "ゲーム・チャレンジ",
-      "programs": 12,
-      "lastStart": "2026-12-13T19:00:00+09:00"
+      "programs": 24,
+      "lastStart": "2026-12-15T20:57:00+09:00"
     },
     {
       "genreId": "anime",
       "name": "アニメ",
-      "programs": 135,
+      "programs": 167,
       "lastStart": "2026-12-16T23:30:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": "2026-12-12T20:00:00+09:00"
     }
   ],
-  "publicPrograms": 272,
+  "publicPrograms": 348,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
