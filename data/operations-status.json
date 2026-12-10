@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-10T16:38:05.159387+09:00",
+  "observedAt": "2026-12-10T16:44:05.593390+09:00",
   "targetWindow": {
     "start": "2026-12-10T00:00:00+09:00",
     "endExclusive": "2026-12-17T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 1,
+    "newPublic": 2,
     "publicationStatus": "published",
-    "hoursSinceResearch": 193.29,
+    "hoursSinceResearch": 193.39,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,12 +29,12 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-10T16:37:39+09:00",
+  "lastAnimeSuccessAt": "2026-12-10T16:43:30+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-10T16:37:39+09:00",
+    "at": "2026-12-10T16:43:30+09:00",
     "counts": {
-      "added": 1,
+      "added": 2,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
@@ -42,17 +42,17 @@
     }
   },
   "lastActions": {
-    "runId": "48497221167",
+    "runId": "48498056172",
     "event": "push",
-    "observedAt": "2026-12-10T16:38:05.159387+09:00",
+    "observedAt": "2026-12-10T16:44:05.593390+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-10T16:38:05+09:00",
+    "verifiedAt": "2026-12-10T16:44:05+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "67be9285c7b1a955c9a5e692847bf421cc663b1745fcf1f5f0f09146ab0ddd5d"
+    "semanticSha256": "22e0d53a5f6124503669c79a21ee90f9bd3ebd54924d703ec532f982da4910fd"
   },
   "genreCoverage": [
     {
@@ -100,7 +100,7 @@
     {
       "genreId": "onsen",
       "name": "温泉",
-      "programs": 24,
+      "programs": 25,
       "lastStart": "2026-12-16T01:25:00+09:00"
     },
     {
@@ -154,13 +154,13 @@
     {
       "genreId": "travel",
       "name": "旅",
-      "programs": 320,
+      "programs": 321,
       "lastStart": "2026-12-16T22:30:00+09:00"
     },
     {
       "genreId": "challenge",
       "name": "ゲーム・チャレンジ",
-      "programs": 58,
+      "programs": 59,
       "lastStart": "2026-12-16T17:30:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": "2026-12-15T02:08:00+09:00"
     }
   ],
-  "publicPrograms": 927,
+  "publicPrograms": 929,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
