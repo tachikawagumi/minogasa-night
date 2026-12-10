@@ -4,7 +4,7 @@ import json, re, sys
 import unicodedata
 from urllib.parse import urlparse
 from datetime import datetime, timedelta
-from feed import ROOT, JST, GENRE_IDS, STATIONS, Syobocal, read_json, atomic_json, parse_dt, iso, canonical, merge_rows, build_feed, validate_public, window
+from feed import ROOT, JST, GENRE_IDS, STATIONS, Syobocal, read_json, atomic_json, parse_dt, iso, canonical, merge_rows, build_feed, validate_public, window, load_muse_confirmed
 
 from source_rules import policy_error, station_error
 
@@ -258,9 +258,12 @@ def run(now=None, collector=None):
         cancelled = set(cancelled) | canceled_aliases | {"syobocal-" + str(pid) for pid in provider.get("deletedPids", [])}
         overrides={x["id"] for x in auto}|cancelled
         legacy=[x for x in legacy if x["id"] not in overrides]
-        carried = carry_forward_published(previous, previous_rows, legacy + auto + provider["rows"], cancelled, now)
+        muse = [row for row in load_muse_confirmed(ROOT) if not isinstance(row, dict) or row.get("id") not in overrides]
+        # Missing or newly conflicting Muse rows must not be resurrected from the old snapshot.
+        carry_rows = [row for row in previous_rows if row.get("origin") != "muse_confirmed_intake"]
+        carried = carry_forward_published(previous, carry_rows, legacy + auto + provider["rows"], cancelled, now)
         feed,internal=build_feed(legacy + auto + carried, provider, now, True,
-                                 preserved_public_ids={row["id"] for row in carried})
+                                 preserved_public_ids={row["id"] for row in carried}, muse_confirmed=muse)
         diff=protect_last_good(previous,feed,now,cancelled)
         # Stage-safe files only. Git commit and Pages deployment remain separate, atomic actions.
         atomic_json(ROOT/"data/anime-cache.json",raw_provider)

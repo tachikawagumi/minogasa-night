@@ -132,7 +132,7 @@ class Syobocal:
             rows.append(dict(id="syobocal-" + values["PID"], seriesId="syobocal-title-" + values["TID"], title=title, stationId=station_id, start=iso(begin), end=iso(end), genreIds=["anime"], sourceUrl="https://cal.syoboi.jp/" + values["TID"] + "/time?Filter=" + values["ChID"], checkedAt=iso(now), updatedAt=iso(now), sourceUpdatedAt=values.get("LastUpdate"), status="provider_confirmed", publicationApproved=True, origin="syobocal", sourcePid=values["PID"], revision=values.get("Revision")))
         return {"checkedAt": iso(now), "rows": rows, "requests": self.requests, "rawSlots": len(items), "deletedPids": [x.findtext("PID") for x in items if x.findtext("Deleted")=="1"]}
 
-def merge_rows(rows, now, *, preserved_public_ids=()):
+def merge_rows(rows, now, *, preserved_public_ids=(), _muse_without_url=frozenset()):
     begin, finish = window(now)
     groups = {}
     for source in rows:
@@ -152,7 +152,7 @@ def merge_rows(rows, now, *, preserved_public_ids=()):
         for field in ("checkedAt", "updatedAt"):
             if parse_dt(row[field]) > now + timedelta(minutes=5):
                 raise ValueError("確認日時が未来")
-        if not (row.get("sourceUrl") or "").startswith("https://") and row["id"] not in preserved_public_ids:
+        if not (row.get("sourceUrl") or "").startswith("https://") and row["id"] not in preserved_public_ids and row["id"] not in _muse_without_url:
             if not (row.get("status") == "provider_reported" and row.get("acquisitionMethod") == "external_ai_report" and row.get("sourcePolicyId") == "user_approved_include_uncertain"):
                 raise ValueError("出典URLが不足")
         if any(key in row for key in ("description", "cast", "image", "apiKey", "token")):
@@ -175,8 +175,79 @@ def merge_rows(rows, now, *, preserved_public_ids=()):
         raise ValueError("異なる枠で同じ番組IDが使われている")
     return result
 
-def build_feed(manual, anime, now, anime_ok, *, preserved_public_ids=()):
+MUSE_APPROVED_PATH = "config/muse-approved.json"
+MUSE_CONFIRMED_STATUSES = frozenset(("official_confirmed", "provider_confirmed"))
+MUSE_FIELDS = frozenset(("id", "seriesId", "title", "stationId", "start", "end",
+                         "genreIds", "checkedAt", "updatedAt", "status",
+                         "publicationApproved", "origin", "museDeliveryDate"))
+MUSE_JST_TIME = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\+09:00")
+
+
+def select_muse_confirmed(rows, published, now):
+    """Only the curated Muse intake may omit URLs; existing airings win."""
+    if not isinstance(rows, list):
+        raise ValueError("Muse承認済み納品の形式が不正")
+    begin, finish = window(now)
+    prepared = []
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != MUSE_FIELDS:
+            raise ValueError("Muse承認済み納品の項目が不正")
+        if (row["origin"] != "muse_confirmed_intake" or row["publicationApproved"] is not True
+                or row["status"] not in MUSE_CONFIRMED_STATUSES):
+            raise ValueError("Muse確定・公開承認のない行")
+        if (not all(isinstance(row[k], str) and row[k].strip()
+                    for k in ("id", "seriesId", "title", "stationId"))
+                or not isinstance(row["genreIds"], list)
+                or not row["genreIds"] or not set(row["genreIds"]) <= set(GENRE_IDS)
+                or row["stationId"] not in STATIONS):
+            raise ValueError("Museの局、題名、ジャンルまたはIDが不正")
+        if not all(isinstance(row[k], str) and MUSE_JST_TIME.fullmatch(row[k])
+                   for k in ("start", "end")):
+            raise ValueError("Museの開始・終了はJSTの確定日時が必要")
+        start, end = parse_dt(row["start"]), parse_dt(row["end"])
+        delivery = datetime.strptime(row["museDeliveryDate"], "%Y-%m-%d").replace(tzinfo=JST)
+        expected_id = f"muse-intake-{start:%Y%m%d-%H%M}-{row['stationId']}"
+        if (not delivery.date().isoformat() == row["museDeliveryDate"]
+                or not delivery <= start < delivery + timedelta(days=7)
+                or start >= end or row["id"] != expected_id):
+            raise ValueError("Muse納品期間、終了または放送枠IDが不正")
+        if any(parse_dt(row[k]) > now + timedelta(minutes=5) for k in ("checkedAt", "updatedAt")):
+            raise ValueError("Museの確認日時が未来")
+        if begin <= start < finish and start > now:
+            prepared.append((row, start, end))
+    existing = {}
+    ids = {row["id"] for row in published}
+    for row in published:
+        start = parse_dt(row["start"])
+        existing.setdefault(row["stationId"], []).append(
+            (start, parse_dt(row["end"]) if row.get("end") else start))
+    new_slots = {}
+    for row, start, end in prepared:
+        new_slots.setdefault(row["stationId"], []).append((start, end))
+    selected = []
+    for row, start, end in prepared:
+        def overlaps(a, b):
+            return start == a or (start < b and a < end)
+        if row["id"] in ids or any(overlaps(a,b) for a,b in existing.get(row["stationId"], ())):
+            continue
+        if sum(overlaps(a,b) for a,b in new_slots[row["stationId"]]) != 1:
+            continue
+        selected.append(row)
+    return selected
+
+
+def load_muse_confirmed(root):
+    payload = read_json(root / MUSE_APPROVED_PATH, {"records": []})
+    if not isinstance(payload, dict) or not isinstance(payload.get("records"), list):
+        raise ValueError("Muse承認済みファイルの形式が不正")
+    return payload["records"]
+
+
+def build_feed(manual, anime, now, anime_ok, *, preserved_public_ids=(), muse_confirmed=()):
     rows = merge_rows(manual + anime.get("rows", []), now, preserved_public_ids=preserved_public_ids)
+    muse = select_muse_confirmed(list(muse_confirmed), rows, now)
+    rows += merge_rows(muse, now, _muse_without_url={x["id"] for x in muse})
+    rows.sort(key=lambda x: (x["start"], x["stationId"], x["id"]))
     start, end = window(now)
     coverage = []
     for station_id, (name, chid) in STATIONS.items():
@@ -238,7 +309,7 @@ def main():
             error = type(exc).__name__ + ": " + str(exc)[:240]
             print("ANIME_UPDATE_FAILED; last good cache preserved:", error)
     manual = read_json(ROOT / "data/manual-approved.json", {"records": []})["records"]
-    feed, internal = build_feed(manual, old, now, ok)
+    feed, internal = build_feed(manual, old, now, ok, muse_confirmed=load_muse_confirmed(ROOT))
     validate_public(feed)
     atomic_json(ROOT / "data/current-db.json", {"generatedAt": iso(now), "records": internal})
     atomic_json(public_path, feed)
