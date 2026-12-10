@@ -49564,6 +49564,205 @@
       "publicationApproved": true,
       "origin": "chatgpt_individual_program_guide_facts",
       "genreBasis": "超能力と信仰治療の真偽を検証する特集。"
+    },
+    {
+      "id": "chatgpt-tvasahi-20261210-1900-muse-1210",
+      "seriesId": "muse-series-tvasahi-フィギュアスケート グランプリファイナル2026 男女ショート",
+      "title": "フィギュアグランプリファイナル2026 男女ショート",
+      "stationId": "tvasahi",
+      "start": "2026-12-10T19:00:00+09:00",
+      "end": "2026-12-10T21:00:00+09:00",
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261210_02590.html",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "フィギュアスケートの男女ショート。番組枠冒頭4分は別番組。"
+    },
+    {
+      "id": "chatgpt-tvasahi-20261211-2030-muse-1210",
+      "seriesId": "muse-series-tvasahi-フィギュアスケート グランプリファイナル2026 男子フリー",
+      "title": "フィギュアグランプリファイナル2026 男子フリー",
+      "stationId": "tvasahi",
+      "start": "2026-12-11T20:30:00+09:00",
+      "end": "2026-12-11T21:54:00+09:00",
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261211_02859.html",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "フィギュアスケートの男子フリー。"
+    },
+    {
+      "id": "chatgpt-tvasahi-20261212-2000-muse-1210",
+      "seriesId": "muse-series-tvasahi-フィギュアスケート グランプリファイナル2026 女子フリー（生）",
+      "title": "フィギュアグランプリファイナル2026 女子フリー",
+      "stationId": "tvasahi",
+      "start": "2026-12-12T20:00:00+09:00",
+      "end": "2026-12-12T21:24:00+09:00",
+      "genreIds": [
+        "winter_sports"
+      ],
+      "sourceUrl": "https://www.tv-asahi.co.jp/pr/contents/20261212_03116.html",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "フィギュアスケートの女子フリー。"
+    },
+    {
+      "id": "chatgpt-bs12-20261212-1900-muse-1210",
+      "seriesId": "muse-series-bs12-土曜洋画劇場 「夕陽のガンマン」（字幕）",
+      "title": "夕陽のガンマン",
+      "stationId": "bs12",
+      "start": "2026-12-12T19:00:00+09:00",
+      "end": "2026-12-12T21:30:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1019210/",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "劇場用西部劇の放送。"
+    },
+    {
+      "id": "chatgpt-nhk_g-20261213-1100-muse-1210",
+      "seriesId": "muse-series-nhk_g-高専ロボコン2026全国大会「その一投に夢を託せ!」",
+      "title": "高専ロボコン2026全国大会「その一投に夢を託せ！」",
+      "stationId": "nhk_g",
+      "start": "2026-12-13T11:00:00+09:00",
+      "end": "2026-12-13T11:54:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://official-robocon.com/kosen-infor/",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "高専生が製作したロボットの競技大会。"
+    },
+    {
+      "id": "chatgpt-bstbs-20261213-1900-muse-1210",
+      "seriesId": "muse-series-bstbs-SASUKE甲子園2026",
+      "title": "SASUKE甲子園2026",
+      "stationId": "bstbs",
+      "start": "2026-12-13T19:00:00+09:00",
+      "end": "2026-12-13T20:54:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbAChHRUAE",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "高校生が挑む障害物競技。"
+    },
+    {
+      "id": "chatgpt-nhk_bs-20261215-1000-muse-1210",
+      "seriesId": "muse-series-nhk_bs-フロンティア「臨死体験とは何か」",
+      "title": "フロンティア「臨死体験とは何か」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-15T10:00:00+09:00",
+      "end": "2026-12-15T11:00:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbgBlen8AE",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "臨死体験を脳科学から検証する回。"
+    },
+    {
+      "id": "chatgpt-nhk_bs-20261215-1200-muse-1210",
+      "seriesId": "muse-series-nhk_bs-釣りびと万歳 ポイント選びでヒメマスを攻略！〜美村里江 十和田湖〜",
+      "title": "釣りびと万歳「ポイント選びでヒメマスを攻略！」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-15T12:00:00+09:00",
+      "end": "2026-12-15T12:30:00+09:00",
+      "genreIds": [
+        "fishing"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbgBleoMAE",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "十和田湖のヒメマス釣り。"
+    },
+    {
+      "id": "chatgpt-nhk_bs-20261215-1300-muse-1210",
+      "seriesId": "muse-series-nhk_bs-シネマ「ブロードキャスト・ニュース」",
+      "title": "ブロードキャスト・ニュース",
+      "stationId": "nhk_bs",
+      "start": "2026-12-15T13:00:00+09:00",
+      "end": "2026-12-15T15:14:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbgBleogAE",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "劇場映画の放送。"
+    },
+    {
+      "id": "chatgpt-nhk_bs-20261215-1930-muse-1210",
+      "seriesId": "muse-series-nhk_bs-美の壺「暮らしてつなぐ 古民家」",
+      "title": "美の壺「暮らしてつなぐ 古民家」",
+      "stationId": "nhk_bs",
+      "start": "2026-12-15T19:30:00+09:00",
+      "end": "2026-12-15T20:00:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmbgBlepgAE",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "日本の古民家を扱う回。"
+    },
+    {
+      "id": "chatgpt-bsntv-20261215-2100-muse-1210",
+      "seriesId": "muse-series-bsntv-友近・礼二の妄想トレイン #170 特急かんぱち・いちろく福岡＆大分①",
+      "title": "友近・礼二の妄想トレイン #170 福岡＆大分 満喫旅①",
+      "stationId": "bsntv",
+      "start": "2026-12-15T21:00:00+09:00",
+      "end": "2026-12-15T21:54:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://www.bs4.jp/mousou-train/",
+      "checkedAt": "2026-12-10T07:05:57Z",
+      "updatedAt": "2026-12-10T07:05:57Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "特急列車で福岡と大分を巡る回。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
