@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-10T16:16:10.604243+09:00",
+  "observedAt": "2026-12-10T16:24:35.743448+09:00",
   "targetWindow": {
     "start": "2026-12-10T00:00:00+09:00",
     "endExclusive": "2026-12-17T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 76,
+    "newPublic": 387,
     "publicationStatus": "published",
-    "hoursSinceResearch": 192.93,
+    "hoursSinceResearch": 193.07,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,12 +29,12 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-10T16:15:45+09:00",
+  "lastAnimeSuccessAt": "2026-12-10T16:24:08+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-10T16:15:45+09:00",
+    "at": "2026-12-10T16:24:08+09:00",
     "counts": {
-      "added": 76,
+      "added": 387,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
@@ -42,35 +42,35 @@
     }
   },
   "lastActions": {
-    "runId": "48494076706",
+    "runId": "48495279740",
     "event": "push",
-    "observedAt": "2026-12-10T16:16:10.604243+09:00",
+    "observedAt": "2026-12-10T16:24:35.743448+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-10T16:16:10+09:00",
+    "verifiedAt": "2026-12-10T16:24:35+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "de2b604383c28bc8a4fc0fcc56c45ae50df13a5dc03097004015ee4826ce9931"
+    "semanticSha256": "df7ae33d08c26a1362d385d5bea9f64952a18e60a2b1e861eb054900d2175f8a"
   },
   "genreCoverage": [
     {
       "genreId": "ghost",
       "name": "心霊・怪談",
-      "programs": 3,
-      "lastStart": "2026-12-13T22:30:00+09:00"
+      "programs": 4,
+      "lastStart": "2026-12-15T22:42:00+09:00"
     },
     {
       "genreId": "ufo",
       "name": "UFO・都市伝説",
-      "programs": 6,
+      "programs": 7,
       "lastStart": "2026-12-16T23:35:00+09:00"
     },
     {
       "genreId": "movie",
       "name": "映画",
-      "programs": 11,
+      "programs": 19,
       "lastStart": "2026-12-16T13:40:00+09:00"
     },
     {
@@ -100,89 +100,89 @@
     {
       "genreId": "onsen",
       "name": "温泉",
-      "programs": 8,
-      "lastStart": "2026-12-13T07:00:00+09:00"
+      "programs": 19,
+      "lastStart": "2026-12-16T01:25:00+09:00"
     },
     {
       "genreId": "architecture",
       "name": "建物探訪",
-      "programs": 9,
-      "lastStart": "2026-12-15T19:30:00+09:00"
+      "programs": 24,
+      "lastStart": "2026-12-16T08:00:00+09:00"
     },
     {
       "genreId": "car",
       "name": "車",
-      "programs": 11,
+      "programs": 21,
       "lastStart": "2026-12-16T22:30:00+09:00"
     },
     {
       "genreId": "dance",
       "name": "ダンス",
-      "programs": 3,
-      "lastStart": "2026-12-13T15:00:00+09:00"
+      "programs": 11,
+      "lastStart": "2026-12-16T14:59:00+09:00"
     },
     {
       "genreId": "golf",
       "name": "ゴルフ",
-      "programs": 23,
-      "lastStart": "2026-12-16T22:55:00+09:00"
+      "programs": 62,
+      "lastStart": "2026-12-16T23:00:00+09:00"
     },
     {
       "genreId": "soccer",
       "name": "サッカー",
-      "programs": 3,
+      "programs": 13,
       "lastStart": "2026-12-14T00:58:00+09:00"
     },
     {
       "genreId": "baseball",
       "name": "野球",
-      "programs": 1,
-      "lastStart": "2026-12-10T19:00:00+09:00"
+      "programs": 7,
+      "lastStart": "2026-12-14T22:45:00+09:00"
     },
     {
       "genreId": "fishing",
       "name": "釣り",
-      "programs": 7,
-      "lastStart": "2026-12-15T12:00:00+09:00"
+      "programs": 18,
+      "lastStart": "2026-12-15T22:00:00+09:00"
     },
     {
       "genreId": "health",
       "name": "健康",
-      "programs": 4,
-      "lastStart": "2026-12-15T23:59:00+09:00"
+      "programs": 45,
+      "lastStart": "2026-12-16T23:50:00+09:00"
     },
     {
       "genreId": "travel",
       "name": "旅",
-      "programs": 72,
-      "lastStart": "2026-12-15T21:00:00+09:00"
+      "programs": 227,
+      "lastStart": "2026-12-16T21:45:00+09:00"
     },
     {
       "genreId": "challenge",
       "name": "ゲーム・チャレンジ",
-      "programs": 24,
+      "programs": 41,
       "lastStart": "2026-12-15T20:57:00+09:00"
     },
     {
       "genreId": "anime",
       "name": "アニメ",
-      "programs": 167,
+      "programs": 235,
       "lastStart": "2026-12-16T23:30:00+09:00"
     },
     {
       "genreId": "railway",
       "name": "電車・鉄道",
-      "programs": 6,
-      "lastStart": "2026-12-15T21:00:00+09:00"
+      "programs": 49,
+      "lastStart": "2026-12-16T20:00:00+09:00"
     },
     {
       "genreId": "winter_sports",
       "name": "冬季スポーツ",
-      "programs": 5,
-      "lastStart": "2026-12-12T20:00:00+09:00"
+      "programs": 9,
+      "lastStart": "2026-12-14T17:00:00+09:00"
     }
   ],
-  "publicPrograms": 348,
+  "publicPrograms": 735,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
