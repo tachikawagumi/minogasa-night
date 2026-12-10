@@ -1,43 +1,6 @@
 [
   {
     "at": "2026-11-30T12:28:36+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 319,
-    "aiAccepted": 3,
-    "aiHeld": 60,
-    "batchId": "heartbeat-20261128T042441Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [
-        "muse-20261130-20261204-1930-nhk_bs",
-        "muse-20261130-20261205-2130-bsntv",
-        "muse-20261130-20261205-2300-nhk_bs",
-        "muse-20261130-20261205-2330-bstvtokyo",
-        "muse-20261130-20261206-1900-bs12",
-        "muse-20261130-20261206-2100-bstvtokyo"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [
-        "syobocal-718257",
-        "syobocal-718638",
-        "syobocal-718738",
-        "syobocal-720248"
-      ],
-      "removed": [],
-      "expired": []
-    },
-    "counts": {
-      "added": 6,
-      "scheduleChanged": 0,
-      "genreChanged": 4,
-      "removed": 0,
-      "expired": 0
-    },
-    "publicationVerified": false
-  },
-  {
-    "at": "2026-11-30T12:28:36+09:00",
     "status": "published",
     "animeSuccess": true,
     "publicPrograms": 319,
@@ -6809,5 +6772,51 @@
       "semanticSha256": "0ad535db79b126894f1ff83e1ba233abfb9a031c7877503da17847268fbc595b",
       "programs": 269
     }
+  },
+  {
+    "at": "2026-12-10T16:06:22+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 272,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "chatgpt-bs12-20261212-1900-muse-1210",
+        "chatgpt-bsntv-20261215-2100-muse-1210",
+        "chatgpt-bstbs-20261213-1900-muse-1210",
+        "chatgpt-nhk_bs-20261215-1000-muse-1210",
+        "chatgpt-nhk_bs-20261215-1200-muse-1210",
+        "chatgpt-nhk_bs-20261215-1300-muse-1210",
+        "chatgpt-nhk_bs-20261215-1930-muse-1210",
+        "chatgpt-nhk_g-20261213-1100-muse-1210",
+        "chatgpt-tvasahi-20261210-1900-muse-1210",
+        "chatgpt-tvasahi-20261211-2030-muse-1210",
+        "chatgpt-tvasahi-20261212-2000-muse-1210"
+      ],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "chatgpt-bsasahi152-20261210-1556-figure-gpf",
+        "chatgpt-bsyoshimoto-20261210-1130-yashiki-golf",
+        "chatgpt-bsyoshimoto-20261210-1230-asei-nadal-fishing",
+        "chatgpt-bsyoshimoto-20261210-1300-jimotonochikara",
+        "chatgpt-chiba-20261210-1530-satozaki-golf",
+        "chatgpt-ntv-20261210-1155-hirunandesu",
+        "chatgpt-tvtokyo-20261210-1200-hirumeshi",
+        "chatgpt-tvtokyo-20261210-1340-city-heat"
+      ]
+    },
+    "counts": {
+      "added": 11,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 8
+    },
+    "publicationVerified": false
   }
 ]
