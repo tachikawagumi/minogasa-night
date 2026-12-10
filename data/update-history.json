@@ -1,35 +1,6 @@
 [
   {
     "at": "2026-12-03T09:04:50+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 189,
-    "aiAccepted": 9,
-    "aiHeld": 63,
-    "batchId": "heartbeat-20261202T061516Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [
-        "chatgpt-nhkbs-20261209-2335-darkside"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": [
-        "syobocal-726601"
-      ]
-    },
-    "counts": {
-      "added": 1,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 1
-    },
-    "publicationVerified": false
-  },
-  {
-    "at": "2026-12-03T09:04:50+09:00",
     "status": "published",
     "animeSuccess": true,
     "publicPrograms": 189,
@@ -7651,5 +7622,77 @@
       "expired": 39
     },
     "publicationVerified": false
+  },
+  {
+    "at": "2026-12-10T22:43:39+09:00",
+    "status": "published",
+    "animeSuccess": true,
+    "publicPrograms": 890,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "chatgpt-bsasahi-20261210-2230-kenkoba",
+        "chatgpt-bsfuji-20261210-2155-nihon-no-hashi",
+        "chatgpt-bsfuji-20261210-2200-iijima-ippai",
+        "chatgpt-bsyoshimoto-20261210-1730-sanpo-matayoshi",
+        "chatgpt-chiba-20261210-2000-machichuka",
+        "chatgpt-fuji-20261210-1900-chin-play",
+        "chatgpt-mx-20261210-1853-muse-1210-batch",
+        "chatgpt-mx-20261210-1919-muse-1210-batch",
+        "chatgpt-ntv-20261210-2054-kenmin",
+        "chatgpt-ntv-20261210-2200-mitorizu",
+        "chatgpt-tbs-20261210-1900-prebato",
+        "chatgpt-tbs-20261210-2200-yakai",
+        "chatgpt-tvasahi-20261210-1900-muse-1210",
+        "chatgpt-tvtokyo-20261210-2154-d-no-senritsu",
+        "muse-intake-20261210-1700-nhk_bs",
+        "muse-intake-20261210-1700-nhk_e",
+        "muse-intake-20261210-1730-nhk_e",
+        "muse-intake-20261210-1828-mx",
+        "muse-intake-20261210-1830-teletama",
+        "muse-intake-20261210-1850-nhk_e",
+        "muse-intake-20261210-1900-nhk_bs",
+        "muse-intake-20261210-1900-nhk_bsp4k",
+        "muse-intake-20261210-1900-nhk_e",
+        "muse-intake-20261210-1920-nhk_e",
+        "muse-intake-20261210-1930-nhk_bs",
+        "muse-intake-20261210-1930-nhk_bsp4k",
+        "muse-intake-20261210-1930-nhk_g",
+        "muse-intake-20261210-2000-bs10",
+        "muse-intake-20261210-2000-nhk_bs",
+        "muse-intake-20261210-2030-nhk_e",
+        "muse-intake-20261210-2100-bstbs",
+        "muse-intake-20261210-2100-nhk_bs",
+        "muse-intake-20261210-2100-tvk",
+        "muse-intake-20261210-2200-mx",
+        "muse-intake-20261210-2200-nhk_bsp4k",
+        "muse-intake-20261210-2200-teletama",
+        "muse-intake-20261210-2230-nhk_bsp4k",
+        "official-20261210-1825-tvtokyo-takuuma",
+        "syobocal-716476"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 39
+    },
+    "publicationVerified": true,
+    "verification": {
+      "verifiedAt": "2026-12-10T22:44:06+09:00",
+      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+      "httpStatus": 200,
+      "semanticSha256": "2cb1cd964425e2a5afb127131949f1d12f5811777e0fbd73003f58bf937c8c77",
+      "programs": 890
+    }
   }
 ]
