@@ -51134,6 +51134,24 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "減量企画の結果を紹介する回。"
+    },
+    {
+      "id": "chatgpt-tvtokyo-20261211-0926-jewelry-travel",
+      "seriesId": "manual-series-tvtokyo-nanairo-biyori",
+      "title": "なないろ日和！「宝石のまちジュエリー旅」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-11T09:26:00+09:00",
+      "end": "2026-12-11T11:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/17763_202612110926.html",
+      "checkedAt": "2026-12-10T07:37:20Z",
+      "updatedAt": "2026-12-10T07:37:20Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "宝石の産地を訪ねる旅企画。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
