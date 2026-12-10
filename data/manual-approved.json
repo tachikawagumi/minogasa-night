@@ -51152,6 +51152,43 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "宝石の産地を訪ねる旅企画。"
+    },
+    {
+      "id": "official-20261210-1825-tvtokyo-takuuma",
+      "seriesId": "official-series-tvtokyo-takuuma",
+      "title": "タクうま「冬の温泉地 鬼怒川VS銀山」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-10T18:25:00+09:00",
+      "end": "2026-12-10T20:58:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/taxi_umaimise/lineup/202612/26705_202612101825.html",
+      "checkedAt": "2026-12-10T07:43:03Z",
+      "updatedAt": "2026-12-10T07:43:03Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "温泉地を訪れる旅企画。公式番組表の連続した2枠を通算。"
+    },
+    {
+      "id": "official-20261211-1900-ntv-mystery-club",
+      "seriesId": "official-series-ntv-mystery-club",
+      "title": "金曜ミステリークラブ!!! 三億円事件スペシャル",
+      "stationId": "ntv",
+      "start": "2026-12-11T19:00:00+09:00",
+      "end": "2026-12-11T20:54:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://www.ntv.co.jp/program/detail/?programid=20262E0E",
+      "checkedAt": "2026-12-10T07:43:03Z",
+      "updatedAt": "2026-12-10T07:43:03Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "実際の未解決事件を題材にした推理企画。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
