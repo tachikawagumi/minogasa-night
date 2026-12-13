@@ -10334,6 +10334,25 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-2100-ntv",
+      "seriesId": "muse-series-ntv-金曜ロードショー「ミッキーのクリスマススペシャル」★全5作を地上波初放送",
+      "title": "金曜ロードショー「ミッキーのクリスマススペシャル」",
+      "stationId": "ntv",
+      "start": "2026-12-18T21:00:00+09:00",
+      "end": "2026-12-18T22:54:00+09:00",
+      "genreIds": [
+        "disney",
+        "movie",
+        "anime"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
     }
   ]
 }
