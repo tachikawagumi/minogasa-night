@@ -9897,6 +9897,443 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-10"
+    },
+    {
+      "id": "muse-intake-20261214-2000-bs10",
+      "seriesId": "muse-series-bs10-今泊まりたい！いいふろ温泉宿 #75 石川・小松&片山津温泉",
+      "title": "今泊まりたい！いいふろ温泉宿 #75 石川・小松&片山津温泉",
+      "stationId": "bs10",
+      "start": "2026-12-14T20:00:00+09:00",
+      "end": "2026-12-14T21:00:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel",
+        "architecture"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261214-2155-chiba",
+      "seriesId": "muse-series-chiba-Rising Reysol！",
+      "title": "Rising Reysol！",
+      "stationId": "chiba",
+      "start": "2026-12-14T21:55:00+09:00",
+      "end": "2026-12-14T22:25:00+09:00",
+      "genreIds": [
+        "soccer"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261216-2000-bsntv",
+      "seriesId": "muse-series-bsntv-わが家の最寄りは秘境駅 JR指宿枕崎線",
+      "title": "わが家の最寄りは秘境駅 JR指宿枕崎線",
+      "stationId": "bsntv",
+      "start": "2026-12-16T20:00:00+09:00",
+      "end": "2026-12-16T21:00:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261217-2000-chiba",
+      "seriesId": "muse-series-chiba-町中華で飲ろうぜ▽新丸子編",
+      "title": "町中華で飲ろうぜ▽新丸子編",
+      "stationId": "chiba",
+      "start": "2026-12-17T20:00:00+09:00",
+      "end": "2026-12-17T20:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261217-2100-bs12",
+      "seriesId": "muse-series-bs12-世にも奇妙な物語「歩く死体」「離れません」「8時50分」",
+      "title": "世にも奇妙な物語「歩く死体」「離れません」「8時50分」",
+      "stationId": "bs12",
+      "start": "2026-12-17T21:00:00+09:00",
+      "end": "2026-12-17T21:55:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261217-2100-chiba",
+      "seriesId": "muse-series-chiba-学生、現場へ！ 土木っておもしろい",
+      "title": "学生、現場へ！ 土木っておもしろい",
+      "stationId": "chiba",
+      "start": "2026-12-17T21:00:00+09:00",
+      "end": "2026-12-17T21:30:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261217-2230-bsasahi",
+      "seriesId": "muse-series-bsasahi-ケンコバのほろ酔いビジホ泊 全国版 「泉佐野市（大阪府）」",
+      "title": "ケンコバのほろ酔いビジホ泊 全国版 「泉佐野市（大阪府）」",
+      "stationId": "bsasahi",
+      "start": "2026-12-17T22:30:00+09:00",
+      "end": "2026-12-17T23:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-1200-chiba",
+      "seriesId": "muse-series-chiba-いい伊豆みつけた▽来て！見て！伊豆！ 2026－2027 わがまち観光案内 冬号",
+      "title": "いい伊豆みつけた▽来て！見て！伊豆！ 2026－2027 わがまち観光案内 冬号",
+      "stationId": "chiba",
+      "start": "2026-12-18T12:00:00+09:00",
+      "end": "2026-12-18T12:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-1830-tbs",
+      "seriesId": "muse-series-tbs-それSnow Manにやらせて下さいSP",
+      "title": "それSnow Manにやらせて下さいSP",
+      "stationId": "tbs",
+      "start": "2026-12-18T18:30:00+09:00",
+      "end": "2026-12-18T22:00:00+09:00",
+      "genreIds": [
+        "dance",
+        "challenge"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-2000-chiba",
+      "seriesId": "muse-series-chiba-吉田類の酒場放浪記▽岸根公園「麺処・呑処 あじ福」",
+      "title": "吉田類の酒場放浪記▽岸根公園「麺処・呑処 あじ福」",
+      "stationId": "chiba",
+      "start": "2026-12-18T20:00:00+09:00",
+      "end": "2026-12-18T20:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-2015-chiba",
+      "seriesId": "muse-series-chiba-吉田類の酒場放浪記▽小田急線・経堂駅「百姓亭」",
+      "title": "吉田類の酒場放浪記▽小田急線・経堂駅「百姓亭」",
+      "stationId": "chiba",
+      "start": "2026-12-18T20:15:00+09:00",
+      "end": "2026-12-18T20:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261218-2100-bs12",
+      "seriesId": "muse-series-bs12-世にも奇妙な物語「屋上風景」「坂道の女」「誰かに似た人」",
+      "title": "世にも奇妙な物語「屋上風景」「坂道の女」「誰かに似た人」",
+      "stationId": "bs12",
+      "start": "2026-12-18T21:00:00+09:00",
+      "end": "2026-12-18T21:55:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-0030-chiba",
+      "seriesId": "muse-series-chiba-野田クリの野望〜ゲーム天下統一への道〜 「パドルパドルパドる」で絆を試す！",
+      "title": "野田クリの野望〜ゲーム天下統一への道〜 「パドルパドルパドる」で絆を試す！",
+      "stationId": "chiba",
+      "start": "2026-12-19T00:30:00+09:00",
+      "end": "2026-12-19T01:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-0300-tvasahi",
+      "seriesId": "muse-series-tvasahi-秘湯ロマン",
+      "title": "秘湯ロマン",
+      "stationId": "tvasahi",
+      "start": "2026-12-19T03:00:00+09:00",
+      "end": "2026-12-19T03:30:00+09:00",
+      "genreIds": [
+        "onsen",
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-0600-chiba",
+      "seriesId": "muse-series-chiba-夢釣行〜一魚一会の旅〜 オリカラのエギで誘う旬のマイカ",
+      "title": "夢釣行〜一魚一会の旅〜 オリカラのエギで誘う旬のマイカ",
+      "stationId": "chiba",
+      "start": "2026-12-19T06:00:00+09:00",
+      "end": "2026-12-19T06:30:00+09:00",
+      "genreIds": [
+        "fishing",
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-0925-ntv",
+      "seriesId": "muse-series-ntv-ぶらり途中下車の旅「都営大江戸線」（旅人 石井正則）",
+      "title": "ぶらり途中下車の旅「都営大江戸線」（旅人 石井正則）",
+      "stationId": "ntv",
+      "start": "2026-12-19T09:25:00+09:00",
+      "end": "2026-12-19T10:30:00+09:00",
+      "genreIds": [
+        "travel",
+        "railway"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-1030-chiba",
+      "seriesId": "muse-series-chiba-U字工事の旅！発見 常陸秋そば",
+      "title": "U字工事の旅！発見 常陸秋そば",
+      "stationId": "chiba",
+      "start": "2026-12-19T10:30:00+09:00",
+      "end": "2026-12-19T11:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-1130-chiba",
+      "seriesId": "muse-series-chiba-カミナリのチャリ旅！シーズン10 那須町の旅！後編",
+      "title": "カミナリのチャリ旅！シーズン10 那須町の旅！後編",
+      "stationId": "chiba",
+      "start": "2026-12-19T11:30:00+09:00",
+      "end": "2026-12-19T12:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-1730-bsntv",
+      "seriesId": "muse-series-bsntv-ゴルフの翼 NEXT AGE 「1日有村智恵塾」ラウンドレッスン前半",
+      "title": "ゴルフの翼 NEXT AGE 「1日有村智恵塾」ラウンドレッスン前半",
+      "stationId": "bsntv",
+      "start": "2026-12-19T17:30:00+09:00",
+      "end": "2026-12-19T18:00:00+09:00",
+      "genreIds": [
+        "golf"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-2000-bsntv",
+      "seriesId": "muse-series-bsntv-おぎやはぎの愛車遍歴 NO CAR, NO LIFE! 〜ガレージのぞき見スペシャル in 愛知〜",
+      "title": "おぎやはぎの愛車遍歴 NO CAR, NO LIFE! 〜ガレージのぞき見スペシャル in 愛知〜",
+      "stationId": "bsntv",
+      "start": "2026-12-19T20:00:00+09:00",
+      "end": "2026-12-19T21:54:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-2200-bstvtokyo",
+      "seriesId": "muse-series-bstvtokyo-オードリー春日の知らない街で自腹せんべろ「西武池袋線・江古田駅」",
+      "title": "オードリー春日の知らない街で自腹せんべろ「西武池袋線・江古田駅」",
+      "stationId": "bstvtokyo",
+      "start": "2026-12-19T22:00:00+09:00",
+      "end": "2026-12-19T22:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-2200-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-新美の巨人たち 絶品！アートな宿！！伊豆・おちあいろう×田中卓志",
+      "title": "新美の巨人たち 絶品！アートな宿！！伊豆・おちあいろう×田中卓志",
+      "stationId": "tvtokyo",
+      "start": "2026-12-19T22:00:00+09:00",
+      "end": "2026-12-19T22:30:00+09:00",
+      "genreIds": [
+        "architecture",
+        "onsen"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261219-2345-nhk_g",
+      "seriesId": "muse-series-nhk_g-恐怖コレクター 第11話「孤独ナ旅路」",
+      "title": "恐怖コレクター 第11話「孤独ナ旅路」",
+      "stationId": "nhk_g",
+      "start": "2026-12-19T23:45:00+09:00",
+      "end": "2026-12-20T00:15:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo",
+        "anime"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261220-0700-chiba",
+      "seriesId": "muse-series-chiba-どすこいすしずもう ＃7",
+      "title": "どすこいすしずもう ＃7",
+      "stationId": "chiba",
+      "start": "2026-12-20T07:00:00+09:00",
+      "end": "2026-12-20T07:15:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "muse-intake-20261220-2330-chiba",
+      "seriesId": "muse-series-chiba-週刊バイクTV [再]",
+      "title": "週刊バイクTV [再]",
+      "stationId": "chiba",
+      "start": "2026-12-20T23:30:00+09:00",
+      "end": "2026-12-21T00:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-14T06:11:55+09:00",
+      "updatedAt": "2026-12-14T06:11:55+09:00",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-14"
     }
   ]
 }
