@@ -51207,6 +51207,43 @@
       "publicationApproved": true,
       "origin": "manual_official_facts",
       "genreBasis": "正式な回の題名に「悪魔」を含む。題名ルールによる登録で、実話のオカルト番組ではない。"
+    },
+    {
+      "id": "provider-20261215-1900-bs12-truck-yaro-furusato",
+      "seriesId": "provider-series-bs12-truck-yaro-furusato",
+      "title": "トラック野郎 故郷特急便",
+      "stationId": "bs12",
+      "start": "2026-12-15T19:00:00+09:00",
+      "end": "2026-12-15T21:00:00+09:00",
+      "genreIds": [
+        "movie",
+        "car"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1019465/",
+      "checkedAt": "2026-12-14T21:59:47.424Z",
+      "updatedAt": "2026-12-14T21:59:47.424Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "トラック運転手を主人公にした劇場映画。"
+    },
+    {
+      "id": "provider-20261216-1900-bs12-nidaime-christian",
+      "seriesId": "provider-series-bs12-nidaime-christian",
+      "title": "二代目はクリスチャン",
+      "stationId": "bs12",
+      "start": "2026-12-16T19:00:00+09:00",
+      "end": "2026-12-16T21:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1019602/",
+      "checkedAt": "2026-12-14T21:59:47.424Z",
+      "updatedAt": "2026-12-14T21:59:47.424Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "劇場公開された邦画。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
