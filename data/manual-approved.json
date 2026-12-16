@@ -51244,6 +51244,60 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "劇場公開された邦画。"
+    },
+    {
+      "id": "provider-20261221-1300-nhk_bs-wonderful-journey",
+      "seriesId": "provider-series-nhk_bs-wonderful-journey",
+      "title": "僕のワンダフル・ジャーニー",
+      "stationId": "nhk_bs",
+      "start": "2026-12-21T13:00:00+09:00",
+      "end": "2026-12-21T14:50:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://tvguide.myjcom.jp/program/1020516/",
+      "checkedAt": "2026-12-16T22:03:07.744Z",
+      "updatedAt": "2026-12-16T22:03:07.744Z",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "放送を確認した劇場映画。"
+    },
+    {
+      "id": "official-20261221-1340-tvtokyo-argo",
+      "seriesId": "official-series-tvtokyo-argo",
+      "title": "午後ロー「アルゴ」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-21T13:40:00+09:00",
+      "end": "2026-12-21T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612211340.html",
+      "checkedAt": "2026-12-16T22:03:07.744Z",
+      "updatedAt": "2026-12-16T22:03:07.744Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "放送を確認した劇場映画。"
+    },
+    {
+      "id": "official-20261223-1340-tvtokyo-sleeping-with-the-enemy",
+      "seriesId": "official-series-tvtokyo-sleeping-with-the-enemy",
+      "title": "午後ロー「愛がこわれるとき」",
+      "stationId": "tvtokyo",
+      "start": "2026-12-23T13:40:00+09:00",
+      "end": "2026-12-23T15:40:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28486_202612231340.html",
+      "checkedAt": "2026-12-16T22:03:07.744Z",
+      "updatedAt": "2026-12-16T22:03:07.744Z",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_schedule_facts",
+      "genreBasis": "放送を確認した劇場映画。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
