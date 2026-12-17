@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-03T19:37:28+09:00",
-    "status": "published",
-    "animeSuccess": true,
-    "publicPrograms": 1016,
-    "aiAccepted": 9,
-    "aiHeld": 63,
-    "batchId": "heartbeat-20261202T061516Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [
-        "muse-20261203-20261208-0105-tvk"
-      ],
-      "expired": [
-        "muse-20261203-20261203-1930-bs11",
-        "muse-20261203-20261203-1930-nhk_bs",
-        "muse-20261203-20261203-1930-nhk_bsp4k",
-        "muse-20261203-20261203-1930-nhk_g",
-        "muse-20261203-20261203-1931-mx"
-      ]
-    },
-    "counts": {
-      "added": 0,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 1,
-      "expired": 5
-    },
-    "publicationVerified": true,
-    "verification": {
-      "verifiedAt": "2026-12-03T19:37:56+09:00",
-      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-      "httpStatus": 200,
-      "semanticSha256": "8278730464b7dd6d28d200054e5023b47e8aa3e3290ae61a8541244f7a2a43d4",
-      "programs": 1016
-    }
-  },
-  {
     "at": "2026-12-03T20:00:29+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -11632,5 +11592,53 @@
       "expired": 3
     },
     "publicationVerified": false
+  },
+  {
+    "at": "2026-12-17T12:51:07+09:00",
+    "status": "published",
+    "animeSuccess": true,
+    "publicPrograms": 1428,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "chatgpt-bs10-20261218-1800-hold-1217",
+        "chatgpt-bs12-20261218-0230-hold-1217",
+        "chatgpt-bs12-20261218-1700-majonosenritsu",
+        "chatgpt-bsasahi-20261218-0400-hold-1217",
+        "chatgpt-bsasahi-20261219-1200-hold-1217",
+        "chatgpt-bstbs-20261217-1830-hold-1217",
+        "chatgpt-bstbs-20261218-2254-hold-1217",
+        "chatgpt-chiba-20261217-1700-hold-1217",
+        "chatgpt-chiba-20261218-2200-hold-1217",
+        "chatgpt-mx-20261218-0930-hold-1217",
+        "chatgpt-nhk_g-20261218-1105-hold-1217"
+      ],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-intake-20261217-1230-bsyoshimoto",
+        "muse-intake-20261217-1230-nhk_bs",
+        "muse-intake-20261217-1230-nhk_bsp4k"
+      ]
+    },
+    "counts": {
+      "added": 11,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 3
+    },
+    "publicationVerified": true,
+    "verification": {
+      "verifiedAt": "2026-12-17T12:51:36+09:00",
+      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+      "httpStatus": 200,
+      "semanticSha256": "5def4593adb300bb18f8f0779e10f93233251f1931c28db790614987678fdfc3",
+      "programs": 1428
+    }
   }
 ]

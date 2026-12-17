@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-17T12:12:00.416524+09:00",
+  "observedAt": "2026-12-17T12:51:36.924047+09:00",
   "targetWindow": {
     "start": "2026-12-17T00:00:00+09:00",
     "endExclusive": "2026-12-24T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 675,
+    "newPublic": 11,
     "publicationStatus": "published",
-    "hoursSinceResearch": 356.86,
+    "hoursSinceResearch": 357.52,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-17T12:11:32+09:00",
+  "lastAnimeSuccessAt": "2026-12-17T12:51:07+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-17T12:11:32+09:00",
+    "at": "2026-12-17T12:51:07+09:00",
     "counts": {
-      "added": 675,
+      "added": 11,
       "scheduleChanged": 0,
       "genreChanged": 0,
       "removed": 0,
-      "expired": 24
+      "expired": 3
     }
   },
   "lastActions": {
-    "runId": "49965455200",
+    "runId": "49970935292",
     "event": "push",
-    "observedAt": "2026-12-17T12:12:00.416524+09:00",
+    "observedAt": "2026-12-17T12:51:36.924047+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-17T12:12:00+09:00",
+    "verifiedAt": "2026-12-17T12:51:36+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "a5c9e358f4c9b96b1fd10d06ce0bab66d763af7daa635bdc12b021f471729393"
+    "semanticSha256": "5def4593adb300bb18f8f0779e10f93233251f1931c28db790614987678fdfc3"
   },
   "genreCoverage": [
     {
@@ -64,13 +64,13 @@
     {
       "genreId": "ufo",
       "name": "UFO・都市伝説",
-      "programs": 47,
+      "programs": 48,
       "lastStart": "2026-12-23T23:35:00+09:00"
     },
     {
       "genreId": "movie",
       "name": "映画",
-      "programs": 43,
+      "programs": 44,
       "lastStart": "2026-12-23T19:00:00+09:00"
     },
     {
@@ -100,13 +100,13 @@
     {
       "genreId": "onsen",
       "name": "温泉",
-      "programs": 36,
+      "programs": 37,
       "lastStart": "2026-12-23T20:00:00+09:00"
     },
     {
       "genreId": "architecture",
       "name": "建物探訪",
-      "programs": 130,
+      "programs": 132,
       "lastStart": "2026-12-23T22:00:00+09:00"
     },
     {
@@ -142,7 +142,7 @@
     {
       "genreId": "fishing",
       "name": "釣り",
-      "programs": 31,
+      "programs": 30,
       "lastStart": "2026-12-23T21:30:00+09:00"
     },
     {
@@ -154,7 +154,7 @@
     {
       "genreId": "travel",
       "name": "旅",
-      "programs": 503,
+      "programs": 507,
       "lastStart": "2026-12-23T23:00:00+09:00"
     },
     {
@@ -166,13 +166,13 @@
     {
       "genreId": "anime",
       "name": "アニメ",
-      "programs": 367,
+      "programs": 368,
       "lastStart": "2026-12-23T23:30:00+09:00"
     },
     {
       "genreId": "railway",
       "name": "電車・鉄道",
-      "programs": 79,
+      "programs": 81,
       "lastStart": "2026-12-23T20:00:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": "2026-12-23T00:15:00+09:00"
     }
   ],
-  "publicPrograms": 1420,
+  "publicPrograms": 1428,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
