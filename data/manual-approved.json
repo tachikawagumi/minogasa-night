@@ -51298,6 +51298,209 @@
       "publicationApproved": true,
       "origin": "manual_schedule_facts",
       "genreBasis": "放送を確認した劇場映画。"
+    },
+    {
+      "id": "chatgpt-chiba-20261217-1700-hold-1217",
+      "seriesId": "muse-series-chiba-SPY×FAMILY 「星」",
+      "title": "SPY×FAMILY 「星」",
+      "stationId": "chiba",
+      "start": "2026-12-17T17:00:00+09:00",
+      "end": "2026-12-17T17:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcGw4T-8AM",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "アニメ本編。"
+    },
+    {
+      "id": "chatgpt-bstbs-20261217-1830-hold-1217",
+      "seriesId": "muse-series-bstbs-水戸黄門 第24部 第36回 嫁を認めた天明茶釜（佐野）",
+      "title": "水戸黄門 第24部 第36回 嫁を認めた天明茶釜（佐野）",
+      "stationId": "bstbs",
+      "start": "2026-12-17T18:30:00+09:00",
+      "end": "2026-12-17T19:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcAChHnMAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "佐野の天明鋳物の仕事場が登場する回。"
+    },
+    {
+      "id": "chatgpt-bs12-20261218-0230-hold-1217",
+      "seriesId": "muse-series-bs12-湯めぐり鉄道 〜温泉といやしの旅〜 ＃32「伊豆急行で行く 熱川温泉」",
+      "title": "湯めぐり鉄道 〜温泉といやしの旅〜 ＃32「伊豆急行で行く 熱川温泉」",
+      "stationId": "bs12",
+      "start": "2026-12-18T02:30:00+09:00",
+      "end": "2026-12-18T03:00:00+09:00",
+      "genreIds": [
+        "onsen",
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDeFRkAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "伊豆急行で巡る熱川温泉。"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261218-0400-hold-1217",
+      "seriesId": "muse-series-bsasahi-とっておき 車窓紀行 mini #4",
+      "title": "とっておき 車窓紀行 mini #4",
+      "stationId": "bsasahi",
+      "start": "2026-12-18T04:00:00+09:00",
+      "end": "2026-12-18T04:30:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQCXMG0AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "車窓の風景を扱う鉄道番組。"
+    },
+    {
+      "id": "chatgpt-mx-20261218-0930-hold-1217",
+      "seriesId": "muse-series-mx-洋上の楽園クルーズ",
+      "title": "洋上の楽園クルーズ",
+      "stationId": "mx",
+      "start": "2026-12-18T09:30:00+09:00",
+      "end": "2026-12-18T10:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcVw4uSEAM?overwrite_area=23",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "船で巡るハワイ4島の旅。"
+    },
+    {
+      "id": "chatgpt-nhk_g-20261218-1105-hold-1217",
+      "seriesId": "muse-series-nhk_g-小さな旅「私の鉄路 どこまでも 〜広島県 庄原市〜」",
+      "title": "小さな旅「私の鉄路 どこまでも 〜広島県 庄原市〜」",
+      "stationId": "nhk_g",
+      "start": "2026-12-18T11:05:00+09:00",
+      "end": "2026-12-18T11:30:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQQAf14AM?overwrite_area=23",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "広島県庄原市の芸備線を訪ねる回。"
+    },
+    {
+      "id": "chatgpt-bs10-20261218-1800-hold-1217",
+      "seriesId": "muse-series-bs10-シネマ「ウインド・リバー」",
+      "title": "舘ひろし シネマラウンジ『ウインド・リバー』",
+      "stationId": "bs10",
+      "start": "2026-12-18T18:00:00+09:00",
+      "end": "2026-12-18T20:20:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDIUD0AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "劇場映画の無料放送。"
+    },
+    {
+      "id": "chatgpt-chiba-20261218-2200-hold-1217",
+      "seriesId": "muse-series-chiba-市町村てくてく散歩 印西市",
+      "title": "市町村てくてく散歩 印西市",
+      "stationId": "chiba",
+      "start": "2026-12-18T22:00:00+09:00",
+      "end": "2026-12-18T22:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/program/detail/1134",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "千葉県印西市の散策。"
+    },
+    {
+      "id": "chatgpt-bstbs-20261218-2254-hold-1217",
+      "seriesId": "muse-series-bstbs-世界の窓",
+      "title": "世界の窓 トルコ／ブルサ「伝統の架け橋」",
+      "stationId": "bstbs",
+      "start": "2026-12-18T22:54:00+09:00",
+      "end": "2026-12-18T23:00:00+09:00",
+      "genreIds": [
+        "architecture",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQChHtMAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "店や工房を載せたトルコの橋を紹介。"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261219-1200-hold-1217",
+      "seriesId": "muse-series-bsasahi-辰巳琢郎の家物語「30代で都内に持ち家 アイデア溢れる建築家夫妻の家」",
+      "title": "辰巳琢郎の家物語「30代で都内に持ち家 アイデア溢れる建築家夫妻の家」",
+      "stationId": "bsasahi",
+      "start": "2026-12-19T12:00:00+09:00",
+      "end": "2026-12-19T12:30:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcgCXMK8AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "建築家夫妻による中古マンションの改修。"
+    },
+    {
+      "id": "chatgpt-bs12-20261218-1700-majonosenritsu",
+      "seriesId": "chatgpt-kindaichi-furuya-tv",
+      "title": "金田一耕助シリーズ「魔女の旋律」",
+      "stationId": "bs12",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2026-12-18T18:50:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDeFSsAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "奇怪な事件を題材にした怪奇ミステリー。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
