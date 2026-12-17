@@ -1,48 +1,32 @@
 {
-  "at": "2026-12-17T12:51:07+09:00",
-  "status": "published",
+  "at": "2026-12-17T14:06:09+09:00",
+  "status": "prepared",
   "animeSuccess": true,
-  "publicPrograms": 1428,
+  "publicPrograms": 1422,
   "aiAccepted": 0,
   "aiHeld": 72,
   "batchId": "heartbeat-20261202T061516Z",
   "researchExecutionContext": "scheduled_heartbeat",
   "diff": {
-    "added": [
-      "chatgpt-bs10-20261218-1800-hold-1217",
-      "chatgpt-bs12-20261218-0230-hold-1217",
-      "chatgpt-bs12-20261218-1700-majonosenritsu",
-      "chatgpt-bsasahi-20261218-0400-hold-1217",
-      "chatgpt-bsasahi-20261219-1200-hold-1217",
-      "chatgpt-bstbs-20261217-1830-hold-1217",
-      "chatgpt-bstbs-20261218-2254-hold-1217",
-      "chatgpt-chiba-20261217-1700-hold-1217",
-      "chatgpt-chiba-20261218-2200-hold-1217",
-      "chatgpt-mx-20261218-0930-hold-1217",
-      "chatgpt-nhk_g-20261218-1105-hold-1217"
-    ],
+    "added": [],
     "scheduleChanged": [],
     "genreChanged": [],
     "removed": [],
     "expired": [
-      "muse-intake-20261217-1230-bsyoshimoto",
-      "muse-intake-20261217-1230-nhk_bs",
-      "muse-intake-20261217-1230-nhk_bsp4k"
+      "muse-intake-20261217-1300-nhk_bs",
+      "muse-intake-20261217-1300-nhk_e",
+      "muse-intake-20261217-1340-nhk_e",
+      "muse-intake-20261217-1340-tvtokyo",
+      "muse-intake-20261217-1355-nhk_g",
+      "muse-intake-20261217-1400-chiba"
     ]
   },
   "counts": {
-    "added": 11,
+    "added": 0,
     "scheduleChanged": 0,
     "genreChanged": 0,
     "removed": 0,
-    "expired": 3
+    "expired": 6
   },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-17T12:51:36+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "5def4593adb300bb18f8f0779e10f93233251f1931c28db790614987678fdfc3",
-    "programs": 1428
-  }
+  "publicationVerified": false
 }
