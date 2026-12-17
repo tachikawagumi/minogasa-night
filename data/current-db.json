@@ -1,59 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:11:32+09:00",
+  "generatedAt": "2026-12-17T12:51:07+09:00",
   "records": [
-    {
-      "seriesId": "muse-series-bsyoshimoto-亜生とナダルがゆる〜く釣りとかやっちゃいます #87",
-      "title": "亜生とナダルがゆる〜く釣りとかやっちゃいます #87",
-      "stationId": "bsyoshimoto",
-      "start": "2026-12-17T12:30:00+09:00",
-      "end": "2026-12-17T13:00:00+09:00",
-      "genreIds": [
-        "fishing",
-        "travel"
-      ],
-      "checkedAt": "2026-12-14T06:11:55+09:00",
-      "updatedAt": "2026-12-14T06:11:55+09:00",
-      "status": "provider_confirmed",
-      "id": "muse-intake-20261217-1230-bsyoshimoto",
-      "publicationApproved": true,
-      "origin": "muse_confirmed_intake",
-      "museDeliveryDate": "2026-12-14"
-    },
-    {
-      "seriesId": "muse-series-nhk_bs-にっぽん縦断 こころ旅 ゴール！ 1412日目 山梨県4日目",
-      "title": "にっぽん縦断 こころ旅 ゴール！ 1412日目 山梨県4日目",
-      "stationId": "nhk_bs",
-      "start": "2026-12-17T12:30:00+09:00",
-      "end": "2026-12-17T13:00:00+09:00",
-      "genreIds": [
-        "travel"
-      ],
-      "checkedAt": "2026-12-14T06:11:55+09:00",
-      "updatedAt": "2026-12-14T06:11:55+09:00",
-      "status": "provider_confirmed",
-      "id": "muse-intake-20261217-1230-nhk_bs",
-      "publicationApproved": true,
-      "origin": "muse_confirmed_intake",
-      "museDeliveryDate": "2026-12-14"
-    },
-    {
-      "id": "muse-intake-20261217-1230-nhk_bsp4k",
-      "seriesId": "muse-series-nhk_bsp4k-地球鉄道（33）ウズベク→カザフ 国境を越えてカスピ海へ！[再放送]",
-      "title": "地球鉄道（33）ウズベク→カザフ 国境を越えてカスピ海へ！[再放送]",
-      "stationId": "nhk_bsp4k",
-      "start": "2026-12-17T12:30:00+09:00",
-      "end": "2026-12-17T12:59:00+09:00",
-      "genreIds": [
-        "railway",
-        "travel"
-      ],
-      "checkedAt": "2026-12-17T10:43:16+09:00",
-      "updatedAt": "2026-12-17T10:43:16+09:00",
-      "status": "official_confirmed",
-      "publicationApproved": true,
-      "origin": "muse_confirmed_intake",
-      "museDeliveryDate": "2026-12-17"
-    },
     {
       "seriesId": "muse-series-nhk_bs-シネマ「愛と哀しみの旅路」",
       "title": "シネマ「愛と哀しみの旅路」",
@@ -382,6 +329,24 @@
       "museDeliveryDate": "2026-12-17"
     },
     {
+      "id": "chatgpt-chiba-20261217-1700-hold-1217",
+      "seriesId": "muse-series-chiba-SPY×FAMILY 「星」",
+      "title": "SPY×FAMILY 「星」",
+      "stationId": "chiba",
+      "start": "2026-12-17T17:00:00+09:00",
+      "end": "2026-12-17T17:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcGw4T-8AM",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "アニメ本編。"
+    },
+    {
       "id": "muse-intake-20261217-1700-mx",
       "seriesId": "muse-series-mx-5時に夢中！（神戸の絶品グルメ＆有馬温泉を満喫旅）",
       "title": "5時に夢中！（神戸の絶品グルメ＆有馬温泉を満喫旅）",
@@ -692,6 +657,24 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "chatgpt-bstbs-20261217-1830-hold-1217",
+      "seriesId": "muse-series-bstbs-水戸黄門 第24部 第36回 嫁を認めた天明茶釜（佐野）",
+      "title": "水戸黄門 第24部 第36回 嫁を認めた天明茶釜（佐野）",
+      "stationId": "bstbs",
+      "start": "2026-12-17T18:30:00+09:00",
+      "end": "2026-12-17T19:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcAChHnMAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "佐野の天明鋳物の仕事場が登場する回。"
     },
     {
       "seriesId": "muse-series-bsyoshimoto-東野・岡村の旅猿27 プライベートでごめんなさい… #5 「千葉県でグランピングの旅」",
@@ -1532,8 +1515,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7998/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:01:39",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -1638,8 +1621,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8023/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-12 03:39:08",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -1883,8 +1866,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8008/time?Filter=5",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-04 02:12:29",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -1903,8 +1886,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7998/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:21:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -1923,8 +1906,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8038/time?Filter=17",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-17 00:15:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -1960,8 +1943,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8038/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-16 23:14:47",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -2031,8 +2014,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7878/time?Filter=5",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-10 22:48:51",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -2223,8 +2206,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8107/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-11 00:13:25",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -2297,8 +2280,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8037/time?Filter=5",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-16 22:59:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -2427,6 +2410,26 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "chatgpt-bs12-20261218-0230-hold-1217",
+      "seriesId": "muse-series-bs12-湯めぐり鉄道 〜温泉といやしの旅〜 ＃32「伊豆急行で行く 熱川温泉」",
+      "title": "湯めぐり鉄道 〜温泉といやしの旅〜 ＃32「伊豆急行で行く 熱川温泉」",
+      "stationId": "bs12",
+      "start": "2026-12-18T02:30:00+09:00",
+      "end": "2026-12-18T03:00:00+09:00",
+      "genreIds": [
+        "onsen",
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDeFRkAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "伊豆急行で巡る熱川温泉。"
     },
     {
       "seriesId": "muse-series-tvtokyo-FOOT×BRAIN＋",
@@ -2582,6 +2585,25 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-17"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261218-0400-hold-1217",
+      "seriesId": "muse-series-bsasahi-とっておき 車窓紀行 mini #4",
+      "title": "とっておき 車窓紀行 mini #4",
+      "stationId": "bsasahi",
+      "start": "2026-12-18T04:00:00+09:00",
+      "end": "2026-12-18T04:30:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQCXMG0AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "車窓の風景を扱う鉄道番組。"
     },
     {
       "seriesId": "muse-series-bsfuji-ワールドツアー完璧MAPシリーズ 2018 メキシコ",
@@ -3023,8 +3045,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-14 01:39:36",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -3396,6 +3418,24 @@
       "museDeliveryDate": "2026-12-17"
     },
     {
+      "id": "chatgpt-mx-20261218-0930-hold-1217",
+      "seriesId": "muse-series-mx-洋上の楽園クルーズ",
+      "title": "洋上の楽園クルーズ",
+      "stationId": "mx",
+      "start": "2026-12-18T09:30:00+09:00",
+      "end": "2026-12-18T10:00:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcVw4uSEAM?overwrite_area=23",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "船で巡るハワイ4島の旅。"
+    },
+    {
       "id": "muse-intake-20261218-0930-nhk_bsp4k",
       "seriesId": "muse-series-nhk_bsp4k-4Kプレミアムカフェ 選 関口知宏が行く ヨーロッパ鉄道の旅 スイス",
       "title": "4Kプレミアムカフェ 選 関口知宏が行く ヨーロッパ鉄道の旅 スイス",
@@ -3583,6 +3623,25 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-17"
+    },
+    {
+      "id": "chatgpt-nhk_g-20261218-1105-hold-1217",
+      "seriesId": "muse-series-nhk_g-小さな旅「私の鉄路 どこまでも 〜広島県 庄原市〜」",
+      "title": "小さな旅「私の鉄路 どこまでも 〜広島県 庄原市〜」",
+      "stationId": "nhk_g",
+      "start": "2026-12-18T11:05:00+09:00",
+      "end": "2026-12-18T11:30:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQQAf14AM?overwrite_area=23",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "広島県庄原市の芸備線を訪ねる回。"
     },
     {
       "id": "muse-intake-20261218-1125-nhk_bsp4k",
@@ -4086,6 +4145,24 @@
       "museDeliveryDate": "2026-12-17"
     },
     {
+      "id": "chatgpt-bs12-20261218-1700-majonosenritsu",
+      "seriesId": "chatgpt-kindaichi-furuya-tv",
+      "title": "金田一耕助シリーズ「魔女の旋律」",
+      "stationId": "bs12",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": "2026-12-18T18:50:00+09:00",
+      "genreIds": [
+        "ufo"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDeFSsAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "奇怪な事件を題材にした怪奇ミステリー。"
+    },
+    {
       "id": "muse-intake-20261218-1700-chiba",
       "seriesId": "muse-series-chiba-ルパン三世 PARTIII",
       "title": "ルパン三世 PARTIII",
@@ -4216,14 +4293,32 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6236/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-25 17:27:42",
       "status": "provider_confirmed",
       "publicationApproved": true,
       "origin": "syobocal",
       "sourcePid": "720626",
       "revision": "0"
+    },
+    {
+      "id": "chatgpt-bs10-20261218-1800-hold-1217",
+      "seriesId": "muse-series-bs10-シネマ「ウインド・リバー」",
+      "title": "舘ひろし シネマラウンジ『ウインド・リバー』",
+      "stationId": "bs10",
+      "start": "2026-12-18T18:00:00+09:00",
+      "end": "2026-12-18T20:20:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQDIUD0AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "劇場映画の無料放送。"
     },
     {
       "seriesId": "muse-series-chiba-ルパン三世 PARTⅢ▽34話 マンハッタン・クライシス",
@@ -4392,8 +4487,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8043/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-20 03:38:54",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -4446,8 +4541,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6694/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-25 17:25:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -4954,8 +5049,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8058/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-11 00:36:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5034,6 +5129,24 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-14"
+    },
+    {
+      "id": "chatgpt-chiba-20261218-2200-hold-1217",
+      "seriesId": "muse-series-chiba-市町村てくてく散歩 印西市",
+      "title": "市町村てくてく散歩 印西市",
+      "stationId": "chiba",
+      "start": "2026-12-18T22:00:00+09:00",
+      "end": "2026-12-18T22:15:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "sourceUrl": "https://www.chiba-tv.com/program/detail/1134",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "official_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_official_facts",
+      "genreBasis": "千葉県印西市の散策。"
     },
     {
       "seriesId": "muse-series-mx-イナズマイレブンGO ＃1「雷門に吹く新しい風！」",
@@ -5210,6 +5323,25 @@
       "museDeliveryDate": "2026-12-14"
     },
     {
+      "id": "chatgpt-bstbs-20261218-2254-hold-1217",
+      "seriesId": "muse-series-bstbs-世界の窓",
+      "title": "世界の窓 トルコ／ブルサ「伝統の架け橋」",
+      "stationId": "bstbs",
+      "start": "2026-12-18T22:54:00+09:00",
+      "end": "2026-12-18T23:00:00+09:00",
+      "genreIds": [
+        "architecture",
+        "travel"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcQChHtMAE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "店や工房を載せたトルコの橋を紹介。"
+    },
+    {
       "id": "syobocal-718728",
       "seriesId": "syobocal-title-8037",
       "title": "冰剣の魔術師が世界を統べるⅡ",
@@ -5220,8 +5352,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8037/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-17 00:11:04",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5240,8 +5372,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7981/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-08-17 00:54:55",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5312,8 +5444,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8025/time?Filter=4",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:59:09",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5367,8 +5499,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8055/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:05:01",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5387,8 +5519,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8051/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-22 22:21:56",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5407,8 +5539,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8040/time?Filter=3",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-17 22:43:57",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5427,8 +5559,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8055/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:04:45",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5447,8 +5579,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8052/time?Filter=4",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-11 00:29:36",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5484,8 +5616,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7906/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-12 00:10:40",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5556,8 +5688,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7906/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-12 00:24:39",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5611,8 +5743,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8000/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-09 01:44:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5666,8 +5798,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8000/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-09 23:49:24",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5790,8 +5922,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/350/time?Filter=17",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-29 01:00:16",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -5964,8 +6096,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7878/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-17 02:11:18",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -6001,8 +6133,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8001/time?Filter=16",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-04 00:01:15",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -6125,8 +6257,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8007/time?Filter=16",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-31 00:33:38",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -6456,8 +6588,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/4152/time?Filter=3",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-12 05:02:40",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -7000,8 +7132,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6212/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-04 17:59:48",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -7467,8 +7599,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8063/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-26 23:45:26",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -7539,8 +7671,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8033/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-15 14:05:35",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -7559,8 +7691,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/3732/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-21 22:16:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -7963,6 +8095,24 @@
       "publicationApproved": true,
       "origin": "muse_confirmed_intake",
       "museDeliveryDate": "2026-12-17"
+    },
+    {
+      "id": "chatgpt-bsasahi-20261219-1200-hold-1217",
+      "seriesId": "muse-series-bsasahi-辰巳琢郎の家物語「30代で都内に持ち家 アイデア溢れる建築家夫妻の家」",
+      "title": "辰巳琢郎の家物語「30代で都内に持ち家 アイデア溢れる建築家夫妻の家」",
+      "stationId": "bsasahi",
+      "start": "2026-12-19T12:00:00+09:00",
+      "end": "2026-12-19T12:30:00+09:00",
+      "genreIds": [
+        "architecture"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmcgCXMK8AE",
+      "checkedAt": "2026-12-17T12:48:32+09:00",
+      "updatedAt": "2026-12-17T12:48:32+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "chatgpt_individual_program_guide_facts",
+      "genreBasis": "建築家夫妻による中古マンションの改修。"
     },
     {
       "seriesId": "muse-series-nhk_bs-絶対行きたくなる！ニッポン不滅の名城 松江城",
@@ -8630,8 +8780,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8074/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-02 18:37:50",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -9030,8 +9180,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8076/time?Filter=4",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-03 01:17:25",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -9152,8 +9302,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/518/time?Filter=4",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-21 18:32:08",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -9206,8 +9356,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8048/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-05 19:38:18",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10067,8 +10217,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8014/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-10 22:08:24",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10121,8 +10271,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8014/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-10 22:44:36",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10300,8 +10450,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8021/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-12 00:30:56",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10406,8 +10556,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8025/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:24:53",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10494,8 +10644,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8026/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-05 15:54:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10565,8 +10715,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7626/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-26 00:20:37",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10585,8 +10735,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8020/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:27:29",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10642,8 +10792,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8020/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:05:54",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10696,8 +10846,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8028/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-26 21:34:57",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10733,8 +10883,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8049/time?Filter=1",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-22 01:45:22",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10753,8 +10903,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8006/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-04 21:18:24",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10790,8 +10940,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8006/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-04 01:45:33",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10861,8 +11011,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8005/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-25 23:53:24",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10898,8 +11048,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8005/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-25 23:45:49",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -10986,8 +11136,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8028/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-26 07:08:39",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -11126,8 +11276,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7999/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:00:39",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -11180,8 +11330,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8031/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-13 00:12:34",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -11957,8 +12107,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6694/time?Filter=15",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-08 00:33:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12356,8 +12506,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7442/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-27 01:46:09",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12496,8 +12646,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7731/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-04 12:58:42",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12635,8 +12785,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8064/time?Filter=3",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-01 12:57:03",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12725,8 +12875,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7055/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-04 18:00:47",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12745,8 +12895,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8065/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-27 09:07:19",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -12902,8 +13052,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7782/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-04 02:00:13",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -13077,8 +13227,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8075/time?Filter=6",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-25 09:03:52",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -14254,8 +14404,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8007/time?Filter=5",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-25 21:48:45",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -14433,8 +14583,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8029/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-13 20:16:46",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -14453,8 +14603,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8011/time?Filter=5",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-06 01:39:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -14579,8 +14729,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8054/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-24 20:48:06",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -15821,8 +15971,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8035/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-16 22:34:24",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -15909,8 +16059,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8018/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:41:55",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16155,8 +16305,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8002/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:40:16",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16316,8 +16466,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8035/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-17 00:05:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16336,8 +16486,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8021/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-13 00:47:45",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16356,8 +16506,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8076/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-04 00:27:34",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16394,8 +16544,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8027/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:50:22",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16550,8 +16700,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8024/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-12 03:44:17",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16570,8 +16720,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7943/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-13 00:48:26",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16607,8 +16757,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7943/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-13 00:05:57",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16661,8 +16811,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8016/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-10 01:31:27",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16716,8 +16866,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8032/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-16 00:30:34",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16787,8 +16937,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8027/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:28:56",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16807,8 +16957,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8036/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:59:52",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16934,8 +17084,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7999/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:26:12",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16971,8 +17121,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8057/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-14 00:37:57",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -16991,8 +17141,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8056/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:55:07",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -17028,8 +17178,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8036/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:25:30",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -17150,8 +17300,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8018/time?Filter=18",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:32:50",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -17607,8 +17757,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-30 02:12:01",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19218,8 +19368,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8060/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-26 12:17:32",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19290,8 +19440,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8015/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-06 01:17:43",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19347,8 +19497,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8030/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 01:02:05",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19419,8 +19569,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8053/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-26 23:28:51",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19439,8 +19589,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8030/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:26:33",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19495,8 +19645,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8053/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-24 00:45:03",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19584,8 +19734,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8042/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:30:47",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19604,8 +19754,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8052/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-11 00:16:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19641,8 +19791,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8042/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:49:33",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19696,8 +19846,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8015/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-06 00:37:52",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19716,8 +19866,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8024/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-12 01:36:55",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19839,8 +19989,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8002/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:33:15",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -19859,8 +20009,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8016/time?Filter=15",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-10 01:47:23",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -20088,8 +20238,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8004/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:48:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -20575,8 +20725,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-30 02:12:01",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22017,8 +22167,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7997/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-03 21:41:27",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22106,8 +22256,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8045/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:47:42",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22263,8 +22413,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8039/time?Filter=3",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:44:59",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22283,8 +22433,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8046/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-01 01:08:58",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22321,8 +22471,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8046/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-12-01 01:02:32",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22341,8 +22491,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8045/time?Filter=16",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:29:28",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22361,8 +22511,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8051/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-23 00:40:10",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22484,8 +22634,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8017/time?Filter=7",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:46:50",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22521,8 +22671,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8022/time?Filter=128",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:28:33",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22541,8 +22691,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8034/time?Filter=17",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-16 21:53:45",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22561,8 +22711,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7997/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-03 16:42:54",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22598,8 +22748,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8022/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:51:53",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -22669,8 +22819,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8011/time?Filter=71",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-26 00:06:33",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -23141,8 +23291,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-30 02:12:01",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -24518,8 +24668,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8003/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:44:26",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -24607,8 +24757,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8010/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-09-23 22:51:42",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -24695,8 +24845,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8023/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-11-11 00:51:28",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -24783,8 +24933,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8078/time?Filter=19",
-      "checkedAt": "2026-12-17T12:11:32+09:00",
-      "updatedAt": "2026-12-17T12:11:32+09:00",
+      "checkedAt": "2026-12-17T12:51:07+09:00",
+      "updatedAt": "2026-12-17T12:51:07+09:00",
       "sourceUpdatedAt": "2026-10-05 23:57:07",
       "status": "provider_confirmed",
       "publicationApproved": true,
