@@ -50249,6 +50249,298 @@
       "origin": "muse_confirmed_intake",
       "publicationApproved": true,
       "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261224-1853-mx",
+      "seriesId": "muse-series-mx-アイカツオンパレード！ ＃18「君のエントランス」",
+      "title": "アイカツオンパレード！ ＃19「踊る♪バレンタインスイーツ」",
+      "stationId": "mx",
+      "start": "2026-12-24T18:53:00+09:00",
+      "end": "2026-12-24T19:19:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261224-2330-bsntv",
+      "seriesId": "muse-series-bsntv-アニメ 真・侍伝 YAIBA 第15話",
+      "title": "真・侍伝 YAIBA 第16話「巨大決戦」",
+      "stationId": "bsntv",
+      "start": "2026-12-24T23:30:00+09:00",
+      "end": "2026-12-25T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261225-0000-bsntv",
+      "seriesId": "muse-series-bsntv-バンドリ！ ゆめ∞みた ＃13「夢限大みゅーたいぷ」",
+      "title": "バンドリ！ ゆめ∞みた ＃13「夢限大みゅーたいぷ」",
+      "stationId": "bsntv",
+      "start": "2026-12-25T00:00:00+09:00",
+      "end": "2026-12-25T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261225-0030-bsntv",
+      "seriesId": "muse-series-bsntv-牙狼〈GARO〉〜MAKAISENKI〜 第13話『仙水』",
+      "title": "牙狼〈GARO〉〜MAKAISENKI〜 第13話『仙水』",
+      "stationId": "bsntv",
+      "start": "2026-12-25T00:30:00+09:00",
+      "end": "2026-12-25T01:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261225-0056-tbs",
+      "seriesId": "muse-series-tbs-氷の城壁 第27話 解氷",
+      "title": "氷の城壁 第27話 解氷",
+      "stationId": "tbs",
+      "start": "2026-12-25T00:56:00+09:00",
+      "end": "2026-12-25T01:26:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261225-0228-tbs",
+      "seriesId": "muse-series-tbs-冰剣の魔術師が世界を統べるⅡ ＃12",
+      "title": "冰剣の魔術師が世界を統べるⅡ ＃12",
+      "stationId": "tbs",
+      "start": "2026-12-25T02:28:00+09:00",
+      "end": "2026-12-25T02:58:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261226-0000-bs11",
+      "seriesId": "muse-series-bs11-アニメ「リラックマ」セレクション放送スペシャル 〜ごゆるりメリークリスマス〜",
+      "title": "アニメ「リラックマ」セレクション放送スペシャル 〜ごゆるりメリークリスマス〜",
+      "stationId": "bs11",
+      "start": "2026-12-26T00:00:00+09:00",
+      "end": "2026-12-26T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261226-1745-nhk_e",
+      "seriesId": "muse-series-nhk_e-アニメ パンどろぼう「パンどろぼうとかくれんぼ」",
+      "title": "アニメ パンどろぼう「パンどろぼうとかくれんぼ」",
+      "stationId": "nhk_e",
+      "start": "2026-12-26T17:45:00+09:00",
+      "end": "2026-12-26T17:55:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261226-1820-nhk_e",
+      "seriesId": "muse-series-nhk_e-ミニアニメ のりものまんモービルランドのカークン「ミニビーおっきくなったぞ」",
+      "title": "ミニアニメ のりものまんモービルランドのカークン「ミニビーおっきくなったぞ」",
+      "stationId": "nhk_e",
+      "start": "2026-12-26T18:20:00+09:00",
+      "end": "2026-12-26T18:25:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261226-2330-mx",
+      "seriesId": "muse-series-mx-上伊那ぼたん、酔へる姿は百合の花 ＃12",
+      "title": "上伊那ぼたん、酔へる姿は百合の花 ＃12",
+      "stationId": "mx",
+      "start": "2026-12-26T23:30:00+09:00",
+      "end": "2026-12-27T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261227-0000-bsntv",
+      "seriesId": "muse-series-bsntv-アニメ ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第12話",
+      "title": "アニメ ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第12話",
+      "stationId": "bsntv",
+      "start": "2026-12-27T00:00:00+09:00",
+      "end": "2026-12-27T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261227-0230-bsasahi",
+      "seriesId": "muse-series-bsasahi-メダリスト ＃13「朝が来る」",
+      "title": "メダリスト ＃13「朝が来る」",
+      "stationId": "bsasahi",
+      "start": "2026-12-27T02:30:00+09:00",
+      "end": "2026-12-27T03:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261228-0000-mx",
+      "seriesId": "muse-series-mx-信者ゼロの女神サマと始める異世界攻略 ＃12",
+      "title": "信者ゼロの女神サマと始める異世界攻略 ＃12",
+      "stationId": "mx",
+      "start": "2026-12-28T00:00:00+09:00",
+      "end": "2026-12-28T00:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261229-2200-mx",
+      "seriesId": "muse-series-mx-ずんパラ投稿祭ふぉ〜すっ♥〜ニコニコ動画をTVで放送しちゃうのだ",
+      "title": "ずんパラ投稿祭ふぉ〜すっ♥〜ニコニコ動画をTVで放送しちゃうのだ",
+      "stationId": "mx",
+      "start": "2026-12-29T22:00:00+09:00",
+      "end": "2026-12-29T22:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261230-1800-bs11",
+      "seriesId": "muse-series-bs11-劇場版 ソードアート・オンライン -プログレッシブ- 星なき夜のアリア",
+      "title": "劇場版 ソードアート・オンライン -プログレッシブ- 星なき夜のアリア",
+      "stationId": "bs11",
+      "start": "2026-12-30T18:00:00+09:00",
+      "end": "2026-12-30T20:00:00+09:00",
+      "genreIds": [
+        "anime",
+        "movie"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261230-2000-bs11",
+      "seriesId": "muse-series-bs11-劇場版 ソードアート・オンライン -プログレッシブ- 冥き夕闇のスケルツォ",
+      "title": "劇場版 ソードアート・オンライン -プログレッシブ- 冥き夕闇のスケルツォ",
+      "stationId": "bs11",
+      "start": "2026-12-30T20:00:00+09:00",
+      "end": "2026-12-30T22:00:00+09:00",
+      "genreIds": [
+        "anime",
+        "movie"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
+    },
+    {
+      "id": "muse-intake-20261230-2000-teletama",
+      "seriesId": "muse-series-teletama-年末アニメスペシャル・劇場版 あしたのジョー2",
+      "title": "年末アニメスペシャル・劇場版 あしたのジョー2",
+      "stationId": "teletama",
+      "start": "2026-12-30T20:00:00+09:00",
+      "end": "2026-12-30T22:00:00+09:00",
+      "genreIds": [
+        "anime",
+        "movie"
+      ],
+      "checkedAt": "2026-12-24T12:23:40+09:00",
+      "updatedAt": "2026-12-24T12:23:40+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "muse_confirmed_intake",
+      "museDeliveryDate": "2026-12-24"
     }
   ]
 }
