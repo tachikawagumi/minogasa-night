@@ -1,38 +1,6 @@
 [
   {
     "at": "2026-12-10T08:56:50+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 269,
-    "aiAccepted": 0,
-    "aiHeld": 72,
-    "batchId": "heartbeat-20261202T061516Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [
-        "chatgpt-nhkbs-20261216-2335-darkside"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": [
-        "chatgpt-mx-20261210-0735-golf-viva",
-        "chatgpt-mx2-20261210-0708-goriyaku",
-        "chatgpt-tvtokyo-20261210-0800-tour-guide",
-        "syobocal-726606"
-      ]
-    },
-    "counts": {
-      "added": 1,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 4
-    },
-    "publicationVerified": false
-  },
-  {
-    "at": "2026-12-10T08:56:50+09:00",
     "status": "published",
     "animeSuccess": true,
     "publicPrograms": 269,
@@ -14812,5 +14780,45 @@
       "expired": 0
     },
     "publicationVerified": false
+  },
+  {
+    "at": "2026-12-24T19:41:28+09:00",
+    "status": "published",
+    "animeSuccess": true,
+    "publicPrograms": 1492,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [
+        "provider-20261226-1830-nhk_bs-ultra-heavy-10"
+      ],
+      "scheduleChanged": [
+        "muse-intake-20261226-1900-nhk_bs",
+        "muse-intake-20261226-1930-nhk_bs",
+        "muse-intake-20261226-2000-nhk_bs",
+        "muse-intake-20261226-2215-nhk_bs",
+        "muse-intake-20261227-0015-nhk_bs"
+      ],
+      "genreChanged": [],
+      "removed": [],
+      "expired": []
+    },
+    "counts": {
+      "added": 1,
+      "scheduleChanged": 5,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 0
+    },
+    "publicationVerified": true,
+    "verification": {
+      "verifiedAt": "2026-12-24T19:41:59+09:00",
+      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
+      "httpStatus": 200,
+      "semanticSha256": "4966700c51c7183479d75ba2700ab438dcac61513d2b14664fdc0bebddc7a951",
+      "programs": 1492
+    }
   }
 ]

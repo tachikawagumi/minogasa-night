@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-24T19:40:15.075088+09:00",
+  "observedAt": "2026-12-24T19:41:59.920514+09:00",
   "targetWindow": {
     "start": "2026-12-24T00:00:00+09:00",
     "endExclusive": "2026-12-31T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 0,
+    "newPublic": 1,
     "publicationStatus": "published",
-    "hoursSinceResearch": 532.33,
+    "hoursSinceResearch": 532.36,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-24T19:39:41+09:00",
+  "lastAnimeSuccessAt": "2026-12-24T19:41:28+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-24T19:39:41+09:00",
+    "at": "2026-12-24T19:41:28+09:00",
     "counts": {
-      "added": 0,
-      "scheduleChanged": 1,
+      "added": 1,
+      "scheduleChanged": 5,
       "genreChanged": 0,
       "removed": 0,
-      "expired": 55
+      "expired": 0
     }
   },
   "lastActions": {
-    "runId": "51567447205",
+    "runId": "51567747928",
     "event": "push",
-    "observedAt": "2026-12-24T19:40:15.075088+09:00",
+    "observedAt": "2026-12-24T19:41:59.920514+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-24T19:40:14+09:00",
+    "verifiedAt": "2026-12-24T19:41:59+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "a4bca0e3d7efd5adc5eea22c6c6eb97ed25fb72a1be1691f3cad74e4251058f1"
+    "semanticSha256": "4966700c51c7183479d75ba2700ab438dcac61513d2b14664fdc0bebddc7a951"
   },
   "genreCoverage": [
     {
@@ -112,7 +112,7 @@
     {
       "genreId": "car",
       "name": "車",
-      "programs": 52,
+      "programs": 53,
       "lastStart": "2026-12-30T22:00:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": "2026-12-30T17:00:00+09:00"
     }
   ],
-  "publicPrograms": 1491,
+  "publicPrograms": 1492,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
