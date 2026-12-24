@@ -1,48 +1,5 @@
 [
   {
-    "at": "2026-12-07T16:00:14+09:00",
-    "status": "published",
-    "animeSuccess": true,
-    "publicPrograms": 630,
-    "aiAccepted": 0,
-    "aiHeld": 72,
-    "batchId": "heartbeat-20261202T061516Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": [
-        "chatgpt-bsyoshimoto-20261207-1300-jimotonochikara",
-        "muse-20261203-20261207-1300-nhk_bs",
-        "muse-20261203-20261207-1355-nhk_g",
-        "muse-20261203-20261207-1431-bsntv",
-        "muse-20261203-20261207-1459-bs10",
-        "muse-20261203-20261207-1500-nhk_e",
-        "muse-20261203-20261207-1525-bstvtokyo",
-        "muse-20261203-20261207-1530-nhk_e",
-        "muse-20261203-20261207-1600-bs10",
-        "official-tvtokyo-20261207-1340-flood"
-      ]
-    },
-    "counts": {
-      "added": 0,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 10
-    },
-    "publicationVerified": true,
-    "verification": {
-      "verifiedAt": "2026-12-07T16:00:42+09:00",
-      "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-      "httpStatus": 200,
-      "semanticSha256": "cbcbf482828fef6deb1d81f20150834f05c6bb6c4902c1039353ebf318ccbf2d",
-      "programs": 630
-    }
-  },
-  {
     "at": "2026-12-08T07:05:22+09:00",
     "status": "prepared",
     "animeSuccess": true,
@@ -15620,5 +15577,39 @@
       "semanticSha256": "22634868e34cda6abe97932ca66d838f74ce4007956e0a470516d78de6a5e897",
       "programs": 1554
     }
+  },
+  {
+    "at": "2026-12-24T14:23:49+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 1546,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-intake-20261224-1300-bsyoshimoto",
+        "muse-intake-20261224-1300-nhk_bs",
+        "muse-intake-20261224-1300-tvk",
+        "muse-intake-20261224-1310-nhk_e",
+        "muse-intake-20261224-1355-nhk_g",
+        "muse-intake-20261224-1405-nhk_g",
+        "muse-intake-20261224-1410-nhk_bsp4k",
+        "muse-intake-20261224-1415-nhk_e"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 8
+    },
+    "publicationVerified": false
   }
 ]
