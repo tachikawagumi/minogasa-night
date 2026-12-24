@@ -51573,6 +51573,117 @@
       "publicationApproved": true,
       "origin": "manual_provider_facts",
       "genreBasis": "既存の建設分類を維持。東京の個別番組表で新東名の橋梁架設設備解体回の開始時刻を訂正。"
+    },
+    {
+      "id": "muse-intake-20261226-1900-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-滝藤賢一が行く マダガスカル珍奇植物紀行",
+      "title": "滝藤賢一が行く マダガスカル珍奇植物紀行",
+      "stationId": "nhk_bs",
+      "start": "2026-12-26T20:00:00+09:00",
+      "end": "2026-12-26T21:30:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://bangumi.org/tv_events/AmeQBlCHEAE",
+      "genreBasis": "NHK BSの個別番組表・日別編成の照合で放送時刻を訂正。既存分類とIDを維持。"
+    },
+    {
+      "id": "muse-intake-20261226-1930-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-MLB2026ハイライト 日本選手 戦いの軌跡",
+      "title": "MLB2026ハイライト 日本選手 戦いの軌跡",
+      "stationId": "nhk_bs",
+      "start": "2026-12-26T21:30:00+09:00",
+      "end": "2026-12-26T22:59:00+09:00",
+      "genreIds": [
+        "baseball"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://www.sf-dream.com/cgi/radiobangumi/nhk/index.php/program/340/s1/2026-12-26",
+      "genreBasis": "NHK BSの個別番組表・日別編成の照合で放送時刻を訂正。既存分類とIDを維持。"
+    },
+    {
+      "id": "muse-intake-20261226-2000-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-時空鉄道 デラックス 〜もっと、あの頃に途中下車〜 京王井の頭線",
+      "title": "時空鉄道 デラックス 〜もっと、あの頃に途中下車〜 京王井の頭線",
+      "stationId": "nhk_bs",
+      "start": "2026-12-26T23:00:00+09:00",
+      "end": "2026-12-27T00:00:00+09:00",
+      "genreIds": [
+        "railway",
+        "travel"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://bangumi.org/tv_events/AmeQBlCHUAE",
+      "genreBasis": "NHK BSの個別番組表・日別編成の照合で放送時刻を訂正。既存分類とIDを維持。"
+    },
+    {
+      "id": "muse-intake-20261226-2215-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-空からクルージング特別編 マルタ 歴史をさかのぼって",
+      "title": "空からクルージング特別編 マルタ 歴史をさかのぼって",
+      "stationId": "nhk_bs",
+      "start": "2026-12-27T01:15:00+09:00",
+      "end": "2026-12-27T02:15:00+09:00",
+      "genreIds": [
+        "travel",
+        "architecture"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://bangumi.org/tv_events/AmegBlFSIAE",
+      "genreBasis": "NHK BSの個別番組表・日別編成の照合で放送時刻を訂正。既存分類とIDを維持。"
+    },
+    {
+      "id": "muse-intake-20261227-0015-nhk_bs",
+      "seriesId": "muse-series-nhk_bs-絶景YOGA 小笠原 父島",
+      "title": "絶景YOGA 小笠原 父島",
+      "stationId": "nhk_bs",
+      "start": "2026-12-27T03:15:00+09:00",
+      "end": "2026-12-27T04:15:00+09:00",
+      "genreIds": [
+        "health",
+        "travel"
+      ],
+      "status": "provider_confirmed",
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://bangumi.org/tv_events/AmegBlFSUAE",
+      "genreBasis": "NHK BSの個別番組表・日別編成の照合で放送時刻を訂正。既存分類とIDを維持。"
+    },
+    {
+      "id": "provider-20261226-1830-nhk_bs-ultra-heavy-10",
+      "seriesId": "provider-series-nhk_bs-ultra-heavy-machinery",
+      "title": "ウルトラ重機10 広大な大地で働く重機たち",
+      "stationId": "nhk_bs",
+      "start": "2026-12-26T18:30:00+09:00",
+      "end": "2026-12-26T20:00:00+09:00",
+      "genreIds": [
+        "car"
+      ],
+      "checkedAt": "2026-12-24T10:42:00Z",
+      "updatedAt": "2026-12-24T10:42:00Z",
+      "publicationApproved": true,
+      "status": "provider_confirmed",
+      "origin": "manual_provider_facts",
+      "sourceUrl": "https://bangumi.org/tv_events/AmeQBlCG8AE",
+      "genreBasis": "豪州の無人鉱山機械など大型車両・重機を紹介。既存シリーズと同じ車分類。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
