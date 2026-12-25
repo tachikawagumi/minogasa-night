@@ -51778,6 +51778,116 @@
       "publicationApproved": true,
       "origin": "manual_provider_facts",
       "genreBasis": "確認できた放送枠に時刻を訂正。既存IDと分類は維持。"
+    },
+    {
+      "id": "muse-intake-20261230-1555-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-世界！職人ワゴン ヨーロッパの子ども歓喜！学校＆文化遺産修道院を奇跡の改修",
+      "title": "世界！職人ワゴン ヨーロッパの子ども歓喜！学校＆文化遺産修道院を奇跡の改修",
+      "stationId": "tvtokyo",
+      "start": "2026-12-30T17:55:00+09:00",
+      "end": "2026-12-30T22:00:00+09:00",
+      "genreIds": [
+        "architecture",
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/24449_202612301755.html",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "id": "muse-intake-20261230-1700-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-キテレツキテル！ 年末SP",
+      "title": "キテレツキテル！ 年末SP",
+      "stationId": "tvtokyo",
+      "start": "2026-12-30T22:00:00+09:00",
+      "end": "2026-12-30T23:00:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29224_202612302200.html",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "id": "muse-intake-20261230-1855-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-DAN！DAN！EBiDAN！忘年会スペシャル",
+      "title": "DAN！DAN！EBiDAN！忘年会スペシャル",
+      "stationId": "tvtokyo",
+      "start": "2026-12-30T23:55:00+09:00",
+      "end": "2026-12-31T00:55:00+09:00",
+      "genreIds": [
+        "dance"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/27893_202612302355.html",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "id": "muse-intake-20261230-1955-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-たべるししゃべるし 長谷川あかり＆鎮西寿々歌",
+      "title": "たべるししゃべるし 長谷川あかり＆鎮西寿々歌",
+      "stationId": "tvtokyo",
+      "start": "2026-12-31T00:55:00+09:00",
+      "end": "2026-12-31T01:40:00+09:00",
+      "genreIds": [
+        "travel"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29135_202612302455.html",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "id": "muse-intake-20261230-2040-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-笑ゥせぇるすまん 第11話〜最終話「ホワイト上司」他",
+      "title": "笑ゥせぇるすまん 第11話〜最終話「ホワイト上司」他",
+      "stationId": "tvtokyo",
+      "start": "2026-12-31T01:40:00+09:00",
+      "end": "2026-12-31T02:40:00+09:00",
+      "genreIds": [
+        "ghost",
+        "ufo"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/warausalesman/",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "id": "muse-intake-20261230-2240-tvtokyo",
+      "seriesId": "muse-series-tvtokyo-「地検のS」放送記念！井ノ原快彦・主演映画『461個のおべんとう』",
+      "title": "「地検のS」放送記念！井ノ原快彦・主演映画『461個のおべんとう』",
+      "stationId": "tvtokyo",
+      "start": "2026-12-31T02:40:00+09:00",
+      "end": "2026-12-31T05:00:00+09:00",
+      "genreIds": [
+        "movie"
+      ],
+      "status": "official_confirmed",
+      "checkedAt": "2026-12-25T10:43:46.246Z",
+      "updatedAt": "2026-12-25T10:43:46.246Z",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29486_202612302640.html",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
