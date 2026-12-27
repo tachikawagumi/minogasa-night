@@ -51888,6 +51888,44 @@
       "publicationApproved": true,
       "origin": "manual_provider_facts",
       "genreBasis": "テレ東公式で放送時刻を照合。深夜枠は翌日に換算し、既存IDと分類を維持。"
+    },
+    {
+      "checkedAt": "2026-12-28T07:07:00+09:00",
+      "updatedAt": "2026-12-28T07:07:00+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "id": "muse-intake-20261230-2340-tbs",
+      "seriesId": "muse-series-tbs-クイズ☆正解は一年後",
+      "title": "クイズ☆正解は一年後 2026",
+      "stationId": "tbs",
+      "start": "2026-12-30T23:40:00+09:00",
+      "end": "2026-12-31T01:50:00+09:00",
+      "genreIds": [
+        "challenge"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmfQQYzJsAM",
+      "genreBasis": "年末のクイズ対決。2026年版の個別番組表で終了時刻を確認。"
+    },
+    {
+      "checkedAt": "2026-12-28T07:07:00+09:00",
+      "updatedAt": "2026-12-28T07:07:00+09:00",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "manual_provider_facts",
+      "id": "manual-tvasahi-20270102-1700-sports-king",
+      "seriesId": "manual-series-tvasahi-sports-king",
+      "title": "新春ドリームバトル2027 木梨憲武のスポーツKING！",
+      "stationId": "tvasahi",
+      "start": "2027-01-02T17:00:00+09:00",
+      "end": "2027-01-02T23:00:00+09:00",
+      "genreIds": [
+        "challenge",
+        "soccer",
+        "golf"
+      ],
+      "sourceUrl": "https://bangumi.org/tv_events/AmgAQoYisAM",
+      "genreBasis": "異種競技の対決番組。サッカーとゴルフの実技対決あり。"
     }
   ],
   "updatedAt": "2026-12-09T23:56:22.548Z",
