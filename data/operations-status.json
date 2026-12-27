@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-28T07:01:04.655195+09:00",
+  "observedAt": "2026-12-28T07:08:14.496348+09:00",
   "targetWindow": {
     "start": "2026-12-28T00:00:00+09:00",
     "endExclusive": "2027-01-04T00:00:00+09:00"
@@ -14,9 +14,9 @@
     "currentWindowQueries": 0,
     "searchResult": "executed_search_logs",
     "newCandidates": 9,
-    "newPublic": 942,
+    "newPublic": 1,
     "publicationStatus": "published",
-    "hoursSinceResearch": 615.68,
+    "hoursSinceResearch": 615.8,
     "targetWindowStart": "2026-12-02T00:00:00+09:00",
     "targetWindowEndExclusive": "2026-12-09T00:00:00+09:00",
     "evidence": "candidate search logs; does not establish scheduler timing"
@@ -29,30 +29,30 @@
     "status": "not_observed",
     "platformExecutionId": null
   },
-  "lastAnimeSuccessAt": "2026-12-28T07:00:34+09:00",
+  "lastAnimeSuccessAt": "2026-12-28T07:07:42+09:00",
   "lastUpdate": {
     "status": "published",
-    "at": "2026-12-28T07:00:34+09:00",
+    "at": "2026-12-28T07:07:42+09:00",
     "counts": {
-      "added": 942,
-      "scheduleChanged": 0,
+      "added": 1,
+      "scheduleChanged": 1,
       "genreChanged": 0,
-      "removed": 3,
-      "expired": 634
+      "removed": 0,
+      "expired": 0
     }
   },
   "lastActions": {
-    "runId": "52177807242",
+    "runId": "52178742455",
     "event": "push",
-    "observedAt": "2026-12-28T07:01:04.655195+09:00",
+    "observedAt": "2026-12-28T07:08:14.496348+09:00",
     "startTime": null,
     "note": "observation time is not workflow start time"
   },
   "lastPages": {
-    "verifiedAt": "2026-12-28T07:01:04+09:00",
+    "verifiedAt": "2026-12-28T07:08:14+09:00",
     "verified": true,
     "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "semanticSha256": "0a1d356ce1f09f5820b260769aba9cbdc97e80f3e119e7e7d04cc5f030b93df6"
+    "semanticSha256": "c5b83847ccf6a6249159b074152cdc381b735aac54e19e51faa9db01edbd2aa1"
   },
   "genreCoverage": [
     {
@@ -124,13 +124,13 @@
     {
       "genreId": "golf",
       "name": "ゴルフ",
-      "programs": 106,
+      "programs": 107,
       "lastStart": "2027-01-03T23:30:00+09:00"
     },
     {
       "genreId": "soccer",
       "name": "サッカー",
-      "programs": 57,
+      "programs": 58,
       "lastStart": "2027-01-03T17:00:00+09:00"
     },
     {
@@ -160,7 +160,7 @@
     {
       "genreId": "challenge",
       "name": "ゲーム・チャレンジ",
-      "programs": 101,
+      "programs": 102,
       "lastStart": "2027-01-03T23:55:00+09:00"
     },
     {
@@ -182,7 +182,7 @@
       "lastStart": "2027-01-01T15:56:00+09:00"
     }
   ],
-  "publicPrograms": 1584,
+  "publicPrograms": 1585,
   "limitations": [
     "GitHub Actions does not perform AI Web search.",
     "No observed heartbeat is not proof of why it did not start.",
