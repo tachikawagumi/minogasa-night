@@ -1,36 +1,7 @@
 {
-  "at": "2026-12-28T07:07:42+09:00",
-  "status": "published",
-  "animeSuccess": true,
-  "publicPrograms": 1585,
-  "aiAccepted": 0,
-  "aiHeld": 72,
-  "batchId": "heartbeat-20261202T061516Z",
-  "researchExecutionContext": "scheduled_heartbeat",
-  "diff": {
-    "added": [
-      "manual-tvasahi-20270102-1700-sports-king"
-    ],
-    "scheduleChanged": [
-      "muse-intake-20261230-2340-tbs"
-    ],
-    "genreChanged": [],
-    "removed": [],
-    "expired": []
-  },
-  "counts": {
-    "added": 1,
-    "scheduleChanged": 1,
-    "genreChanged": 0,
-    "removed": 0,
-    "expired": 0
-  },
-  "publicationVerified": true,
-  "verification": {
-    "verifiedAt": "2026-12-28T07:08:14+09:00",
-    "url": "https://tachikawagumi.github.io/minogasa-night/v1/programs.json",
-    "httpStatus": 200,
-    "semanticSha256": "c5b83847ccf6a6249159b074152cdc381b735aac54e19e51faa9db01edbd2aa1",
-    "programs": 1585
-  }
+  "at": "2026-12-28T14:21:10+09:00",
+  "status": "failed",
+  "publicationVerified": false,
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
+  "previousPublicPreserved": true
 }
