@@ -1,406 +1,6 @@
 {
-  "checkedAt": "2026-12-28T07:07:42+09:00",
+  "checkedAt": "2026-12-31T08:51:04+09:00",
   "rows": [
-    {
-      "id": "syobocal-731745",
-      "seriesId": "syobocal-title-1903",
-      "title": "はなかっぱ",
-      "stationId": "nhk_e",
-      "start": "2026-12-28T07:20:00+09:00",
-      "end": "2026-12-28T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-28 02:14:34",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "731745",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-720897",
-      "seriesId": "syobocal-title-8060",
-      "title": "ふんばるず",
-      "stationId": "mx",
-      "start": "2026-12-28T21:54:00+09:00",
-      "end": "2026-12-28T21:59:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8060/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-09-26 12:17:32",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "720897",
-      "revision": "0"
-    },
-    {
-      "id": "syobocal-717352",
-      "seriesId": "syobocal-title-8015",
-      "title": "転生ゴブリンだけど質問ある？",
-      "stationId": "mx",
-      "start": "2026-12-28T22:00:00+09:00",
-      "end": "2026-12-28T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8015/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-11-11 00:52:49",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "717352",
-      "revision": "2"
-    },
-    {
-      "id": "syobocal-720061",
-      "seriesId": "syobocal-title-8053",
-      "title": "PSYREN -サイレン-",
-      "stationId": "bs11",
-      "start": "2026-12-28T23:00:00+09:00",
-      "end": "2026-12-28T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8053/time?Filter=128",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-28 00:55:54",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "720061",
-      "revision": "4"
-    },
-    {
-      "id": "syobocal-720092",
-      "seriesId": "syobocal-title-8053",
-      "title": "PSYREN -サイレン-",
-      "stationId": "mx",
-      "start": "2026-12-28T23:00:00+09:00",
-      "end": "2026-12-28T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8053/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-21 00:30:51",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "720092",
-      "revision": "4"
-    },
-    {
-      "id": "syobocal-717390",
-      "seriesId": "syobocal-title-8015",
-      "title": "転生ゴブリンだけど質問ある？",
-      "stationId": "bs11",
-      "start": "2026-12-29T00:00:00+09:00",
-      "end": "2026-12-29T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8015/time?Filter=128",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-11-11 00:57:42",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "717390",
-      "revision": "2"
-    },
-    {
-      "id": "syobocal-717793",
-      "seriesId": "syobocal-title-8024",
-      "title": "信者ゼロの女神サマと始める異世界攻略",
-      "stationId": "mx",
-      "start": "2026-12-29T00:00:00+09:00",
-      "end": "2026-12-29T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8024/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-11-11 00:43:22",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "717793",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-717416",
-      "seriesId": "syobocal-title-8016",
-      "title": "ホテル・インヒューマンズ(第2期)",
-      "stationId": "bstvtokyo",
-      "start": "2026-12-29T00:30:00+09:00",
-      "end": "2026-12-29T00:59:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8016/time?Filter=15",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-11-11 00:55:29",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "717416",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-731746",
-      "seriesId": "syobocal-title-1903",
-      "title": "はなかっぱ",
-      "stationId": "nhk_e",
-      "start": "2026-12-29T07:20:00+09:00",
-      "end": "2026-12-29T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-28 02:14:34",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "731746",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-719503",
-      "seriesId": "syobocal-title-8046",
-      "title": "Battle Spirits [Re] 絶界の空",
-      "stationId": "mx",
-      "start": "2026-12-29T23:00:00+09:00",
-      "end": "2026-12-29T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8046/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-22 00:03:14",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "719503",
-      "revision": "2"
-    },
-    {
-      "id": "syobocal-719455",
-      "seriesId": "syobocal-title-8046",
-      "title": "Battle Spirits [Re] 絶界の空",
-      "stationId": "bsntv",
-      "start": "2026-12-29T23:30:00+09:00",
-      "end": "2026-12-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8046/time?Filter=71",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-22 00:12:51",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "719455",
-      "revision": "2"
-    },
-    {
-      "id": "syobocal-730090",
-      "seriesId": "syobocal-title-8051",
-      "title": "幻想水滸伝",
-      "stationId": "mx",
-      "start": "2026-12-29T23:30:00+09:00",
-      "end": "2026-12-30T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8051/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-22 00:04:55",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "730090",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-726876",
-      "seriesId": "syobocal-title-8034",
-      "title": "DARK MACHINE THE ANIMATION",
-      "stationId": "bsfuji",
-      "start": "2026-12-30T00:30:00+09:00",
-      "end": "2026-12-30T01:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8034/time?Filter=17",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-16 00:19:19",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "726876",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-720652",
-      "seriesId": "syobocal-title-8011",
-      "title": "夜桜さんちの大作戦(第2期)第2クール",
-      "stationId": "bsntv",
-      "start": "2026-12-30T01:00:00+09:00",
-      "end": "2026-12-30T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8011/time?Filter=71",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-09-26 00:06:33",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "720652",
-      "revision": "0"
-    },
-    {
-      "id": "syobocal-731747",
-      "seriesId": "syobocal-title-1903",
-      "title": "はなかっぱ",
-      "stationId": "nhk_e",
-      "start": "2026-12-30T07:20:00+09:00",
-      "end": "2026-12-30T07:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/1903/time?Filter=2",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-28 02:14:34",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "731747",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-730544",
-      "seriesId": "syobocal-title-8003",
-      "title": "世界最強の魔女、始めました",
-      "stationId": "mx",
-      "start": "2026-12-30T22:00:00+09:00",
-      "end": "2026-12-30T22:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8003/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-23 22:55:53",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "730544",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-725250",
-      "seriesId": "syobocal-title-8010",
-      "title": "探偵はもう、死んでいる。 Season2",
-      "stationId": "mx",
-      "start": "2026-12-30T22:30:00+09:00",
-      "end": "2026-12-30T23:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8010/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-23 23:01:42",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "725250",
-      "revision": "2"
-    },
-    {
-      "id": "syobocal-722905",
-      "seriesId": "syobocal-title-8078",
-      "title": "紫禁・御猫房～紫禁城猫警備室～",
-      "stationId": "mx",
-      "start": "2026-12-30T23:30:00+09:00",
-      "end": "2026-12-31T00:00:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8078/time?Filter=19",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-23 00:20:35",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "722905",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-730545",
-      "seriesId": "syobocal-title-8026",
-      "title": "ブラッククローバー 2nd Season",
-      "stationId": "bstvtokyo",
-      "start": "2026-12-31T00:00:00+09:00",
-      "end": "2026-12-31T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8026/time?Filter=15",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-24 12:42:01",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "730545",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-730703",
-      "seriesId": "syobocal-title-8003",
-      "title": "世界最強の魔女、始めました",
-      "stationId": "bs11",
-      "start": "2026-12-31T00:00:00+09:00",
-      "end": "2026-12-31T00:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8003/time?Filter=128",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-25 00:27:26",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "730703",
-      "revision": "1"
-    },
     {
       "id": "syobocal-719747",
       "seriesId": "syobocal-title-8047",
@@ -412,33 +12,13 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8047/time?Filter=17",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
       "sourceUpdatedAt": "2026-11-28 01:11:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
       "origin": "syobocal",
       "sourcePid": "719747",
-      "revision": "1"
-    },
-    {
-      "id": "syobocal-730324",
-      "seriesId": "syobocal-title-8078",
-      "title": "紫禁・御猫房～紫禁城猫警備室～",
-      "stationId": "bsntv",
-      "start": "2026-12-31T01:00:00+09:00",
-      "end": "2026-12-31T01:30:00+09:00",
-      "genreIds": [
-        "anime"
-      ],
-      "sourceUrl": "https://cal.syoboi.jp/8078/time?Filter=71",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
-      "sourceUpdatedAt": "2026-12-23 00:48:22",
-      "status": "provider_confirmed",
-      "publicationApproved": true,
-      "origin": "syobocal",
-      "sourcePid": "730324",
       "revision": "1"
     },
     {
@@ -452,8 +32,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8043/time?Filter=2",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
       "sourceUpdatedAt": "2026-12-25 00:37:53",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -472,8 +52,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/350/time?Filter=17",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
       "sourceUpdatedAt": "2026-12-26 01:07:48",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -492,8 +72,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7626/time?Filter=71",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
       "sourceUpdatedAt": "2026-12-25 02:58:49",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -512,24 +92,65 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6694/time?Filter=15",
-      "checkedAt": "2026-12-28T07:07:42+09:00",
-      "updatedAt": "2026-12-28T07:07:42+09:00",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
       "sourceUpdatedAt": "2026-11-08 00:33:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
       "origin": "syobocal",
       "sourcePid": "720583",
       "revision": "2"
+    },
+    {
+      "id": "syobocal-731023",
+      "seriesId": "syobocal-title-8051",
+      "title": "幻想水滸伝",
+      "stationId": "mx",
+      "start": "2027-01-05T23:30:00+09:00",
+      "end": "2027-01-06T00:00:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://cal.syoboi.jp/8051/time?Filter=19",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "sourceUpdatedAt": "2026-12-25 22:14:31",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "syobocal",
+      "sourcePid": "731023",
+      "revision": "0"
+    },
+    {
+      "id": "syobocal-720653",
+      "seriesId": "syobocal-title-8011",
+      "title": "夜桜さんちの大作戦(第2期)第2クール",
+      "stationId": "bsntv",
+      "start": "2027-01-06T01:00:00+09:00",
+      "end": "2027-01-06T01:30:00+09:00",
+      "genreIds": [
+        "anime"
+      ],
+      "sourceUrl": "https://cal.syoboi.jp/8011/time?Filter=71",
+      "checkedAt": "2026-12-31T08:51:04+09:00",
+      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "sourceUpdatedAt": "2026-12-11 01:20:16",
+      "status": "provider_confirmed",
+      "publicationApproved": true,
+      "origin": "syobocal",
+      "sourcePid": "720653",
+      "revision": "1"
     }
   ],
   "requests": [
     "https://cal.syoboi.jp/db.php?Command=ChLookup&Fields=ChID%2CChName",
-    "https://cal.syoboi.jp/db.php?Command=ProgLookup&Range=20261228_000000-20270104_000000&ChID=1%2C2%2C3%2C4%2C5%2C6%2C7%2C13%2C15%2C16%2C17%2C18%2C19%2C71%2C128%2C129%2C187&Fields=PID%2CTID%2CChID%2CStTime%2CEdTime%2CLastUpdate%2CDeleted%2CWarn%2CRevision",
-    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=1615%2C1903%2C192%2C1941%2C2171%2C222%2C2326%2C2672%2C2968%2C3271%2C350%2C3519%2C3953%2C4095%2C4130%2C4307%2C4543%2C4567%2C4651%2C4738%2C477%2C4899%2C5312%2C5607%2C567%2C5892%2C6049%2C6071%2C6150%2C6230%2C6310%2C64%2C6416%2C6465%2C6500%2C6505%2C6581%2C6662%2C6680%2C6694%2C6709%2C6716%2C6805%2C6897%2C6919%2C6945%2C6973%2C7146%2C7180%2C7272%2C7343%2C7430%2C7532%2C7626%2C7632%2C7645%2C7648%2C7656%2C7668%2C7765%2C7809%2C7854%2C7863%2C7869%2C7905%2C7986%2C8001%2C8003%2C8010%2C8011%2C8015%2C8016%2C8024%2C8026%2C8029%2C8034%2C8043%2C8046%2C8047%2C8048%2C8051%2C8053%2C8055%2C8060%2C8061%2C8078%2C8116%2C8118%2C8123%2C8160%2C8161%2C8165%2C8175%2C939&Fields=TID%2CTitle%2CCat%2CLastUpdate"
+    "https://cal.syoboi.jp/db.php?Command=ProgLookup&Range=20261231_000000-20270107_000000&ChID=1%2C2%2C3%2C4%2C5%2C6%2C7%2C13%2C15%2C16%2C17%2C18%2C19%2C71%2C128%2C129%2C187&Fields=PID%2CTID%2CChID%2CStTime%2CEdTime%2CLastUpdate%2CDeleted%2CWarn%2CRevision",
+    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=1292%2C1615%2C192%2C1941%2C214%2C2171%2C222%2C2326%2C2519%2C256%2C2968%2C3271%2C350%2C3519%2C3953%2C4095%2C4130%2C4307%2C4543%2C4651%2C477%2C4899%2C5312%2C5607%2C567%2C5892%2C6049%2C6061%2C6150%2C6230%2C6310%2C64%2C6416%2C6452%2C6465%2C6500%2C6581%2C6694%2C6709%2C6716%2C6805%2C6897%2C6919%2C7033%2C7180%2C7272%2C7343%2C7364%2C7423%2C7430%2C7516%2C7619%2C7626%2C7632%2C7645%2C7648%2C7656%2C7668%2C7765%2C7809%2C781%2C7854%2C7863%2C7986%2C7997%2C8001%2C8003%2C8010%2C8011%2C8019%2C8026%2C8029%2C8032%2C8043%2C8047%2C8048%2C8051%2C8061%2C8078%2C8080%2C8099%2C8106%2C8116%2C8118%2C8119%2C8123%2C8131%2C8132%2C8135%2C8142%2C8144%2C8153%2C8157%2C8164%2C8165%2C8171%2C8172%2C8175%2C8180%2C8181&Fields=TID%2CTitle%2CCat%2CLastUpdate",
+    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=8182%2C8183%2C8187%2C8188%2C8189%2C939&Fields=TID%2CTitle%2CCat%2CLastUpdate"
   ],
-  "rawSlots": 179,
+  "rawSlots": 186,
   "deletedPids": [
-    "720342",
-    "720316"
+    "726933",
+    "720062"
   ]
 }
