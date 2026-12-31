@@ -1,34 +1,6 @@
 [
   {
     "at": "2026-12-10T16:43:30+09:00",
-    "status": "prepared",
-    "animeSuccess": true,
-    "publicPrograms": 929,
-    "aiAccepted": 0,
-    "aiHeld": 72,
-    "batchId": "heartbeat-20261202T061516Z",
-    "researchExecutionContext": "scheduled_heartbeat",
-    "diff": {
-      "added": [
-        "official-20261210-1825-tvtokyo-takuuma",
-        "official-20261211-1900-ntv-mystery-club"
-      ],
-      "scheduleChanged": [],
-      "genreChanged": [],
-      "removed": [],
-      "expired": []
-    },
-    "counts": {
-      "added": 2,
-      "scheduleChanged": 0,
-      "genreChanged": 0,
-      "removed": 0,
-      "expired": 0
-    },
-    "publicationVerified": false
-  },
-  {
-    "at": "2026-12-10T16:43:30+09:00",
     "status": "published",
     "animeSuccess": true,
     "publicPrograms": 929,
@@ -20920,5 +20892,70 @@
       "semanticSha256": "f7752bad50c12403d1af91eb003f6dab7410c34c95592114755c025e8161685f",
       "programs": 1891
     }
+  },
+  {
+    "at": "2026-12-31T14:33:32+09:00",
+    "status": "prepared",
+    "animeSuccess": true,
+    "publicPrograms": 1852,
+    "aiAccepted": 0,
+    "aiHeld": 72,
+    "batchId": "heartbeat-20261202T061516Z",
+    "researchExecutionContext": "scheduled_heartbeat",
+    "diff": {
+      "added": [],
+      "scheduleChanged": [],
+      "genreChanged": [],
+      "removed": [],
+      "expired": [
+        "muse-intake-20261231-0855-bs10",
+        "muse-intake-20261231-0900-bs10",
+        "muse-intake-20261231-0900-bsyoshimoto",
+        "muse-intake-20261231-0900-chiba",
+        "muse-intake-20261231-0900-nhk_bsp4k",
+        "muse-intake-20261231-0900-nhk_e",
+        "muse-intake-20261231-0900-tvasahi",
+        "muse-intake-20261231-0900-tvk",
+        "muse-intake-20261231-0930-mx2",
+        "muse-intake-20261231-0930-teletama",
+        "muse-intake-20261231-0930-tvtokyo",
+        "muse-intake-20261231-0956-bstvtokyo",
+        "muse-intake-20261231-0958-bs10",
+        "muse-intake-20261231-1000-chiba",
+        "muse-intake-20261231-1000-tvasahi",
+        "muse-intake-20261231-1015-nhk_g",
+        "muse-intake-20261231-1030-nhk_bsp4k",
+        "muse-intake-20261231-1100-chiba",
+        "muse-intake-20261231-1100-nhk_e",
+        "muse-intake-20261231-1130-tvasahi",
+        "muse-intake-20261231-1131-nhk_bs",
+        "muse-intake-20261231-1150-fuji",
+        "muse-intake-20261231-1155-ntv",
+        "muse-intake-20261231-1200-chiba",
+        "muse-intake-20261231-1200-nhk_bsp4k",
+        "muse-intake-20261231-1200-tbs",
+        "muse-intake-20261231-1200-teletama",
+        "muse-intake-20261231-1200-tvk",
+        "muse-intake-20261231-1215-nhk_g",
+        "muse-intake-20261231-1244-bstvtokyo",
+        "muse-intake-20261231-1305-nhk_g",
+        "muse-intake-20261231-1313-bstvtokyo",
+        "muse-intake-20261231-1325-bsasahi",
+        "muse-intake-20261231-1330-nhk_bsp4k",
+        "muse-intake-20261231-1400-tbs",
+        "muse-intake-20261231-1405-chiba",
+        "muse-intake-20261231-1405-ntv",
+        "muse-intake-20261231-1405-teletama",
+        "muse-intake-20261231-1430-nhk_e"
+      ]
+    },
+    "counts": {
+      "added": 0,
+      "scheduleChanged": 0,
+      "genreChanged": 0,
+      "removed": 0,
+      "expired": 39
+    },
+    "publicationVerified": false
   }
 ]

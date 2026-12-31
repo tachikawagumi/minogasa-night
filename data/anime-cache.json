@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T08:51:04+09:00",
+  "checkedAt": "2026-12-31T14:33:32+09:00",
   "rows": [
     {
       "id": "syobocal-719747",
@@ -12,8 +12,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8047/time?Filter=17",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-11-28 01:11:20",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -32,8 +32,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8043/time?Filter=2",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-12-25 00:37:53",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -52,8 +52,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/350/time?Filter=17",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-12-26 01:07:48",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -72,8 +72,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/7626/time?Filter=71",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-12-25 02:58:49",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -92,8 +92,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/6694/time?Filter=15",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-11-08 00:33:21",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -112,8 +112,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8051/time?Filter=19",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-12-25 22:14:31",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -132,8 +132,8 @@
         "anime"
       ],
       "sourceUrl": "https://cal.syoboi.jp/8011/time?Filter=71",
-      "checkedAt": "2026-12-31T08:51:04+09:00",
-      "updatedAt": "2026-12-31T08:51:04+09:00",
+      "checkedAt": "2026-12-31T14:33:32+09:00",
+      "updatedAt": "2026-12-31T14:33:32+09:00",
       "sourceUpdatedAt": "2026-12-11 01:20:16",
       "status": "provider_confirmed",
       "publicationApproved": true,
@@ -145,10 +145,10 @@
   "requests": [
     "https://cal.syoboi.jp/db.php?Command=ChLookup&Fields=ChID%2CChName",
     "https://cal.syoboi.jp/db.php?Command=ProgLookup&Range=20261231_000000-20270107_000000&ChID=1%2C2%2C3%2C4%2C5%2C6%2C7%2C13%2C15%2C16%2C17%2C18%2C19%2C71%2C128%2C129%2C187&Fields=PID%2CTID%2CChID%2CStTime%2CEdTime%2CLastUpdate%2CDeleted%2CWarn%2CRevision",
-    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=1292%2C1615%2C192%2C1941%2C214%2C2171%2C222%2C2326%2C2519%2C256%2C2968%2C3271%2C350%2C3519%2C3953%2C4095%2C4130%2C4307%2C4543%2C4651%2C477%2C4899%2C5312%2C5607%2C567%2C5892%2C6049%2C6061%2C6150%2C6230%2C6310%2C64%2C6416%2C6452%2C6465%2C6500%2C6581%2C6694%2C6709%2C6716%2C6805%2C6897%2C6919%2C7033%2C7180%2C7272%2C7343%2C7364%2C7423%2C7430%2C7516%2C7619%2C7626%2C7632%2C7645%2C7648%2C7656%2C7668%2C7765%2C7809%2C781%2C7854%2C7863%2C7986%2C7997%2C8001%2C8003%2C8010%2C8011%2C8019%2C8026%2C8029%2C8032%2C8043%2C8047%2C8048%2C8051%2C8061%2C8078%2C8080%2C8099%2C8106%2C8116%2C8118%2C8119%2C8123%2C8131%2C8132%2C8135%2C8142%2C8144%2C8153%2C8157%2C8164%2C8165%2C8171%2C8172%2C8175%2C8180%2C8181&Fields=TID%2CTitle%2CCat%2CLastUpdate",
-    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=8182%2C8183%2C8187%2C8188%2C8189%2C939&Fields=TID%2CTitle%2CCat%2CLastUpdate"
+    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=1292%2C1615%2C192%2C1941%2C2098%2C214%2C2171%2C222%2C2326%2C2519%2C256%2C2968%2C3271%2C350%2C3519%2C3953%2C4095%2C4130%2C4307%2C4543%2C4651%2C477%2C4899%2C5312%2C5607%2C567%2C5892%2C6049%2C6061%2C6150%2C6230%2C6310%2C64%2C6416%2C6452%2C6465%2C6500%2C6581%2C6694%2C6709%2C6716%2C6805%2C6897%2C6919%2C7033%2C7180%2C7272%2C7343%2C7364%2C7423%2C7430%2C7516%2C7619%2C7626%2C7632%2C7645%2C7648%2C7656%2C7668%2C7765%2C7809%2C781%2C7854%2C7863%2C7986%2C7997%2C8001%2C8003%2C8010%2C8011%2C8019%2C8026%2C8029%2C8032%2C8043%2C8047%2C8048%2C8051%2C8061%2C8078%2C8080%2C8099%2C8106%2C8116%2C8118%2C8119%2C8123%2C8131%2C8132%2C8135%2C8142%2C8144%2C8153%2C8157%2C8164%2C8165%2C8171%2C8172%2C8175%2C8180&Fields=TID%2CTitle%2CCat%2CLastUpdate",
+    "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=8181%2C8182%2C8183%2C8187%2C8188%2C8189%2C939&Fields=TID%2CTitle%2CCat%2CLastUpdate"
   ],
-  "rawSlots": 186,
+  "rawSlots": 188,
   "deletedPids": [
     "726933",
     "720062"
